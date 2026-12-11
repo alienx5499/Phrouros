@@ -1,0 +1,98 @@
+{
+  "pattern.digital_arrest": {
+    "en": "This looks like a 'digital arrest' scam. Police, CBI or courts never arrest anyone on a video call, and never ask for money to close a case. Hang up now and do not pay. If you have already paid, call 1930 now.",
+    "or": "ଏହା 'ଡିଜିଟାଲ ଆରେଷ୍ଟ' ଠକେଇ ପରି ଲାଗୁଛି। ପୋଲିସ, ସିବିଆଇ କିମ୍ବା କୋର୍ଟ କେବେ ବି ଭିଡିଓ କଲରେ କାହାକୁ ଗିରଫ କରନ୍ତି ନାହିଁ, ମାମଲା ବନ୍ଦ କରିବାକୁ ଟଙ୍କା ମାଗନ୍ତି ନାହିଁ। ଏବେ ଫୋନ କାଟି ଦିଅନ୍ତୁ, ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha 'digital arrest' thakei pari laguchhi. Police, CBI kimba court kebe bi video call re kahaku giraf karanti nahin, mamala bandha karibaku tanka maganti nahin. Ebe phone kati diantu, tanka diantu nahin. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.kyc_bank_block": {
+    "en": "This looks like a fake KYC or bank block message. Your bank never asks for your OTP, PIN or password. Do not click the link; call the number printed on your passbook or card yourself. If you have already paid, call 1930 now.",
+    "or": "ଏହା ନକଲି KYC ବା ବ୍ୟାଙ୍କ ଖାତା ବନ୍ଦ ମେସେଜ ପରି ଲାଗୁଛି। ବ୍ୟାଙ୍କ କେବେ ବି ଆପଣଙ୍କ OTP, PIN ବା ପାସୱାର୍ଡ ମାଗେ ନାହିଁ। ଲିଙ୍କରେ କ୍ଲିକ କରନ୍ତୁ ନାହିଁ; ଆପଣଙ୍କ ପାସବୁକ ବା କାର୍ଡରେ ଥିବା ନମ୍ବରକୁ ନିଜେ ଫୋନ କରନ୍ତୁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha nakali KYC ba bank khata bandha message pari laguchhi. Bank kebe bi apananka OTP, PIN ba password mage nahin. Link re click karantu nahin; apananka passbook ba card re thiba number ku nije phone karantu. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.courier_parcel": {
+    "en": "This looks like a courier or parcel scam. Customs and courier companies do not ask for money in a personal account, and a 'drugs in your parcel' call is a trick. Hang up, do not pay and do not click links in such messages; ask the courier company on its official number yourself. If you have already paid, call 1930 now.",
+    "or": "ଏହା କୁରିଅର ବା ପାର୍ସଲ ଠକେଇ ପରି ଲାଗୁଛି। କଷ୍ଟମସ ବା କୁରିଅର କମ୍ପାନୀ କାହାର ନିଜ ଖାତାରେ ଟଙ୍କା ମାଗେ ନାହିଁ, ଆଉ 'ପାର୍ସଲରେ ଡ୍ରଗ୍ସ ଅଛି' କଲ ଏକ ଚାଲାକି। ଫୋନ କାଟି ଦିଅନ୍ତୁ, ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ, ଏମିତି ମେସେଜର ଲିଙ୍କରେ କ୍ଲିକ କରନ୍ତୁ ନାହିଁ; କୁରିଅର କମ୍ପାନୀର ଅଫିସିଆଲ ନମ୍ବରରେ ନିଜେ ପଚାରନ୍ତୁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha courier ba parcel thakei pari laguchhi. Customs ba courier company kahara nija khata re tanka mage nahin, au 'parcel re drugs achhi' call eka chalaki. Phone kati diantu, tanka diantu nahin, emiti messagera link re click karantu nahin; courier company ra official number re nije pacharantu. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.investment_trading": {
+    "en": "This looks like an investment or trading scam. Nobody can promise sure, big profits, and fake apps show profits you can never take out. Do not pay or invest; ask a family member you trust before you invest. If you have already paid, call 1930 now.",
+    "or": "ଏହା ନିବେଶ ବା ଟ୍ରେଡିଂ ଠକେଇ ପରି ଲାଗୁଛି। କେହି ବି ନିଶ୍ଚିତ ବଡ଼ ଲାଭର କଥା ଦେଇ ପାରିବେ ନାହିଁ, ଆଉ ନକଲି ଆପ ଏମିତି ଲାଭ ଦେଖାଏ ଯାହା ଆପଣ କେବେ ଉଠାଇ ପାରିବେ ନାହିଁ। ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ ବା ନିବେଶ କରନ୍ତୁ ନାହିଁ; ନିବେଶ ଆଗରୁ ଭରସା ଥିବା ପରିବାର ଲୋକଙ୍କୁ ପଚାରନ୍ତୁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha nibesha ba trading thakei pari laguchhi. Kehi bi nischita bada labhara katha dei paribe nahin, au nakali app emiti labha dekhae jaha apana kebe uthai paribe nahin. Tanka diantu nahin ba nibesha karantu nahin; nibesha agaru bharasa thiba paribara lokanku pacharantu. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.job_task": {
+    "en": "This looks like a job or online task scam. A real job never asks you to pay first, and 'like videos and earn' tasks end with a big loss. Do not pay anything to get work. If you have already paid, call 1930 now.",
+    "or": "ଏହା ଚାକିରି ବା ଅନଲାଇନ ଟାସ୍କ ଠକେଇ ପରି ଲାଗୁଛି। ଅସଲ ଚାକିରି ପାଇଁ କେବେ ବି ଆଗରୁ ଟଙ୍କା ଦେବାକୁ ପଡ଼େ ନାହିଁ, ଆଉ 'ଭିଡିଓ ଲାଇକ କରି ରୋଜଗାର' ଟାସ୍କରେ ଶେଷରେ ବଡ଼ ଟଙ୍କା ହଜିଯାଏ। କାମ ପାଇବା ପାଇଁ କିଛି ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha chakiri ba online task thakei pari laguchhi. Asal chakiri paain kebe bi agaru tanka debaku pade nahin, au 'video like kari rojagar' task re seshare bada tanka hajijae. Kama paiba paain kichhi tanka diantu nahin. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.lottery_prize": {
+    "en": "This looks like a lottery or prize scam. You cannot win a lottery you never joined, and a real prize never asks for a fee or tax first. Do not pay anything and do not give your bank details or OTP. If you have already paid, call 1930 now.",
+    "or": "ଏହା ଲଟେରୀ ବା ପୁରସ୍କାର ଠକେଇ ପରି ଲାଗୁଛି। ଆପଣ ଯେଉଁ ଲଟେରୀରେ ଭାଗ ନେଇନାହାନ୍ତି, ସେଥିରେ ଜିତି ପାରିବେ ନାହିଁ, ଆଉ ଅସଲ ପୁରସ୍କାର ପାଇଁ ଆଗରୁ ଫି ବା ଟିକସ ଦେବାକୁ ପଡ଼େ ନାହିଁ। କିଛି ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ, ବ୍ୟାଙ୍କ ବିବରଣୀ ବା OTP ଦିଅନ୍ତୁ ନାହିଁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha lottery ba puraskara thakei pari laguchhi. Apana jeun lottery re bhaga neinahanti, sethire jiti paribe nahin, au asal puraskara paain agaru fee ba tikasa debaku pade nahin. Kichhi tanka diantu nahin, bank bibarani ba OTP diantu nahin. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.sextortion_threat": {
+    "en": "This looks like a blackmail threat (sextortion). Paying often leads to more demands. Do not pay, stop replying, keep the messages and report it on 1930 or cybercrime.gov.in. You are not alone. If you have already paid, call 1930 now.",
+    "or": "ଏହା ଧମକ ଦେଇ ଟଙ୍କା ମାଗିବା (ସେକ୍ସଟର୍ସନ) ଠକେଇ ପରି ଲାଗୁଛି। ଟଙ୍କା ଦେଲେ ପ୍ରାୟତଃ ସେମାନେ ଆହୁରି ମାଗନ୍ତି। ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ, ଉତ୍ତର ଦେବା ବନ୍ଦ କରନ୍ତୁ, ମେସେଜ ରଖନ୍ତୁ ଆଉ 1930 କିମ୍ବା cybercrime.gov.in ରେ ରିପୋର୍ଟ କରନ୍ତୁ। ଆପଣ ଏକା ନୁହନ୍ତି। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha dhamaka dei tanka magiba (sextortion) thakei pari laguchhi. Tanka dele prayatah semane ahuri maganti. Tanka diantu nahin, uttara deba bandha karantu, message rakhantu au 1930 kimba cybercrime.gov.in re report karantu. Apana eka nuhanti. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "pattern.relative_in_trouble": {
+    "en": "This looks like a scam using a family member's name. Scammers call from a new number, say they are family or a friend, and ask for urgent money. Before paying, hang up and call that person yourself on the old number you already have. If you have already paid, call 1930 now.",
+    "or": "ଏହା ପରିବାର ଲୋକଙ୍କ ନାଁରେ ଠକେଇ ପରି ଲାଗୁଛି। ଠକମାନେ ନୂଆ ନମ୍ବରରୁ ପରିବାର ଲୋକ ବା ବନ୍ଧୁ ବୋଲି କହି ଜରୁରୀ ଟଙ୍କା ମାଗନ୍ତି। ଟଙ୍କା ଦେବା ଆଗରୁ ଫୋନ କାଟି ଦିଅନ୍ତୁ ଆଉ ଆପଣଙ୍କ ପାଖରେ ଥିବା ପୁରୁଣା ନମ୍ବରରେ ସେହି ଲୋକଙ୍କୁ ନିଜେ ଫୋନ କରନ୍ତୁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Eha paribara lokanka naan re thakei pari laguchhi. Thakamane nua number ru paribara loka ba bandhu boli kahi jaruri tanka maganti. Tanka deba agaru phone kati diantu au apananka pakhare thiba puruna number re sehi lokanku nije phone karantu. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "no_known_pattern": {
+    "en": "No known scam pattern found. That does not mean it is safe. Call the official number yourself before paying or sharing anything.",
+    "or": "କୌଣସି ଜଣାଶୁଣା ଠକେଇର ଲକ୍ଷଣ ମିଳିଲା ନାହିଁ। ଏହାର ଅର୍ଥ ନୁହେଁ ଯେ ଏହା ନିରାପଦ। ଟଙ୍କା ଦେବା ବା କିଛି ସେୟାର କରିବା ଆଗରୁ ଅଫିସିଆଲ ନମ୍ବରକୁ ନିଜେ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Kaunasi janasuna thakeira lakshana milila nahin. Ehara artha nuhen je eha nirapada. Tanka deba ba kichhi share kariba agaru official number ku nije phone karantu.",
+    "reviewed": false
+  },
+  "suspicious_generic": {
+    "en": "This message has warning signs of a scam. Do not pay, do not share any OTP or PIN, and call the official number yourself to check. If you have already paid, call 1930 now.",
+    "or": "ଏହି ମେସେଜରେ ଠକେଇର ସଙ୍କେତ ଅଛି। ଟଙ୍କା ଦିଅନ୍ତୁ ନାହିଁ, କାହାକୁ ବି OTP ବା PIN କୁହନ୍ତୁ ନାହିଁ, ଆଉ ଯାଞ୍ଚ କରିବାକୁ ଅଫିସିଆଲ ନମ୍ବରକୁ ନିଜେ ଫୋନ କରନ୍ତୁ। ଯଦି ଟଙ୍କା ଦେଇସାରିଛନ୍ତି, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
+    "orLatn": "Ehi message re thakeira sanketa achhi. Tanka diantu nahin, kahaku bi OTP ba PIN kuhantu nahin, au jancha karibaku official number ku nije phone karantu. Jadi tanka deisarichhanti, ebe hin 1930 ku phone karantu.",
+    "reviewed": false
+  },
+  "rescue.intro": {
+    "en": "Stay calm, and first call 1930 right now. Money is easiest to stop in the first few hours after the payment. Then do the other steps in order.",
+    "or": "ଶାନ୍ତ ରୁହନ୍ତୁ, ଆଉ ପ୍ରଥମେ ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ। ଟଙ୍କା ଯିବାର ପ୍ରଥମ କିଛି ଘଣ୍ଟାରେ ତାକୁ ଅଟକାଇବା ସବୁଠୁ ସହଜ। ତା' ପରେ ବାକି କାମ କ୍ରମରେ କରନ୍ତୁ।",
+    "orLatn": "Shanta ruhantu, au prathame ebe hin 1930 ku phone karantu. Tanka jibara prathama kichhi ghanta re taku atakaiba sabuthu sahaja. Ta pare baki kama kramare karantu.",
+    "reviewed": false
+  },
+  "rescue.call_1930": {
+    "en": "First, call 1930 right now. It is the free national cyber fraud helpline. Tell them how much you paid, when, and the transaction reference number. Write down the acknowledgement number they give you.",
+    "or": "ପ୍ରଥମେ, ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ। ଏହା ସାଇବର ଠକେଇ ପାଇଁ ମାଗଣା ଜାତୀୟ ହେଲ୍ପଲାଇନ। କେତେ ଟଙ୍କା, କେବେ ଦେଲେ ଆଉ ଟ୍ରାଞ୍ଜାକସନ ରେଫରେନ୍ସ ନମ୍ବର କୁହନ୍ତୁ। ସେମାନେ ଦେଉଥିବା ଅଭିଯୋଗ ନମ୍ବର ଲେଖି ରଖନ୍ତୁ।",
+    "orLatn": "Prathame, ebe hin 1930 ku phone karantu. Eha cyber thakei paain magana jatiya helpline. Kete tanka, kebe dele au transaction reference number kuhantu. Semane deuthiba abhijoga number lekhi rakhantu.",
+    "reviewed": false
+  },
+  "rescue.block_with_bank": {
+    "en": "Next, call your bank on the number printed on your card or passbook. Ask them to block your card and stop money leaving your account. Never tell anyone your OTP, PIN or password, even if they say they are police or bank staff.",
+    "or": "ତା' ପରେ, ଆପଣଙ୍କ କାର୍ଡ ବା ପାସବୁକରେ ଛପା ହୋଇଥିବା ନମ୍ବରରେ ବ୍ୟାଙ୍କକୁ ଫୋନ କରନ୍ତୁ। କାର୍ଡ ବ୍ଲକ କରିବାକୁ ଓ ଖାତାରୁ ଟଙ୍କା ଯିବା ବନ୍ଦ କରିବାକୁ କୁହନ୍ତୁ। କାହାକୁ ବି OTP, PIN ବା ପାସୱାର୍ଡ କୁହନ୍ତୁ ନାହିଁ, ପୋଲିସ ବା ବ୍ୟାଙ୍କ ଲୋକ ବୋଲି କହିଲେ ବି ନାହିଁ।",
+    "orLatn": "Ta pare, apananka card ba passbook re chhapa hoithiba number re bank ku phone karantu. Card block karibaku o khata ru tanka jiba bandha karibaku kuhantu. Kahaku bi OTP, PIN ba password kuhantu nahin, police ba bank loka boli kahile bi nahin.",
+    "reviewed": false
+  },
+  "rescue.file_ncrp": {
+    "en": "If you have not called 1930 yet, call it first. Then file a complaint at cybercrime.gov.in, the national cyber crime portal, and choose 'Financial Fraud'. Phrouros gives you a summary to copy, but you or your family must submit it yourselves.",
+    "or": "ଯଦି 1930କୁ ଏପର୍ଯ୍ୟନ୍ତ ଫୋନ କରିନାହାନ୍ତି, ପ୍ରଥମେ ତାହା କରନ୍ତୁ। ତା' ପରେ ଜାତୀୟ ସାଇବର କ୍ରାଇମ ପୋର୍ଟାଲ cybercrime.gov.in ରେ ଅଭିଯୋଗ ଦାଖଲ କରନ୍ତୁ ଆଉ 'Financial Fraud' ବାଛନ୍ତୁ। Phrouros ଆପଣଙ୍କୁ କପି କରିବା ପାଇଁ ଏକ ସାରାଂଶ ଦେବ, କିନ୍ତୁ ଆପଣଙ୍କୁ ବା ଆପଣଙ୍କ ପରିବାରକୁ ନିଜେ ଦାଖଲ କରିବାକୁ ପଡ଼ିବ।",
+    "orLatn": "Jadi 1930 ku eparjyanta phone karinahanti, prathame taha karantu. Ta pare jatiya cyber crime portal cybercrime.gov.in re abhijoga dakhala karantu au 'Financial Fraud' bachhantu. Phrouros apananku copy kariba paain eka saransha deba, kintu apananku ba apananka paribara ku nije dakhala karibaku padiba.",
+    "reviewed": false
+  },
+  "rescue.keep_evidence": {
+    "en": "Keep all proof. Do not delete the messages or call history. Take screenshots of the chat, the payment and the scammer's number or UPI ID, and keep your bank statement.",
+    "or": "ସବୁ ପ୍ରମାଣ ରଖନ୍ତୁ। ମେସେଜ ବା କଲ ହିଷ୍ଟ୍ରି ଡିଲିଟ କରନ୍ତୁ ନାହିଁ। ଚାଟ, ପେମେଣ୍ଟ ଆଉ ଠକର ନମ୍ବର ବା UPI ID ର ସ୍କ୍ରିନସଟ ନିଅନ୍ତୁ, ଆଉ ବ୍ୟାଙ୍କ ଷ୍ଟେଟମେଣ୍ଟ ରଖନ୍ତୁ।",
+    "orLatn": "Sabu pramana rakhantu. Message ba call history delete karantu nahin. Chat, payment au thakara number ba UPI ID ra screenshot niantu, au bank statement rakhantu.",
+    "reviewed": false
+  },
+  "share.footer": {
+    "en": "Shared from Phrouros, a scam check app. Phrouros never says a message is safe. For cyber fraud, call 1930 at once or visit cybercrime.gov.in. Never tell anyone your OTP or PIN.",
+    "or": "Phrouros (ଠକେଇ ଯାଞ୍ଚ ଆପ) ରୁ ପଠାଯାଇଛି। Phrouros କେବେ ବି କୌଣସି ମେସେଜକୁ ନିରାପଦ ବୋଲି କହେ ନାହିଁ। ସାଇବର ଠକେଇ ହେଲେ ତୁରନ୍ତ 1930କୁ ଫୋନ କରନ୍ତୁ ବା cybercrime.gov.in ଦେଖନ୍ତୁ। କାହାକୁ ବି OTP ବା PIN କୁହନ୍ତୁ ନାହିଁ।",
+    "orLatn": "Phrouros (thakei jancha app) ru pathajaichhi. Phrouros kebe bi kaunasi message ku nirapada boli kahe nahin. Cyber thakei hele turanta 1930 ku phone karantu ba cybercrime.gov.in dekhantu. Kahaku bi OTP ba PIN kuhantu nahin.",
+    "reviewed": false
+  }
+}

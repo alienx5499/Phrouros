@@ -1,0 +1,270 @@
+[
+  {
+    "id": "digital_arrest",
+    "name": {
+      "en": "Digital arrest",
+      "or": "ଡିଜିଟାଲ ଆରେଷ୍ଟ"
+    },
+    "description": "A caller poses as police, CBI, NCB, ED, customs, RBI or a judge, says the victim or a family member is linked to a crime (drugs, money laundering, fake passport), keeps the victim on a video call as a so-called digital arrest, demands secrecy and asks for money to settle or verify the case. Indian law has no such thing as a digital arrest.",
+    "redFlags": [
+      "claims_police_or_agency",
+      "threatens_arrest",
+      "stay_on_video_call",
+      "demands_secrecy",
+      "urgent_deadline",
+      "pay_to_personal_upi_or_account"
+    ],
+    "examples": [
+      "This is Inspector Sharma from Mumbai Cyber Police. Your Aadhaar is linked to a money laundering case. You are under digital arrest. Stay on this video call and do not tell anyone. Transfer your savings to the RBI verification account to clear your name.",
+      "ମୁଁ CBI ଅଫିସରୁ କହୁଛି। ଆପଣଙ୍କ ନାଁରେ ଡ୍ରଗ୍ସ କେସ ହୋଇଛି, ଆପଣଙ୍କୁ ଡିଜିଟାଲ ଆରେଷ୍ଟ କରାଯାଇଛି। ଭିଡିଓ କଲ କାଟିବେ ନାହିଁ, ପରିବାରକୁ କହିବେ ନାହିଁ।"
+    ],
+    "sources": [
+      {
+        "title": "MHA via PIB: Alert against 'Blackmail' and 'Digital Arrest' by cyber criminals impersonating police, NCB, CBI, RBI",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570"
+      },
+      {
+        "title": "MHA via PIB: Steps taken to address digital arrest scams",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2110809"
+      },
+      {
+        "title": "OdishaTV (news): Odisha Police warns there is no provision for digital arrest in Indian law",
+        "url": "https://odishatv.in/news/odisha/odisha-police-sounds-alarm-on-rising-digital-arrest-scam-targeting-residents-264781"
+      },
+      {
+        "title": "OmmcomNews (news): Cyber police recover Rs 1.10 cr lost in digital arrest fraud in Bhubaneswar (Odisha NCRP totals)",
+        "url": "https://ommcomnews.com/odisha-news/cyber-police-recovers-rs-1-10-cr-lost-in-digital-arrest-fraud-in-bhubaneswar/"
+      }
+    ]
+  },
+  {
+    "id": "kyc_bank_block",
+    "name": {
+      "en": "KYC or bank account block",
+      "or": "KYC ବା ବ୍ୟାଙ୍କ ଖାତା ବନ୍ଦ"
+    },
+    "description": "An SMS, call or WhatsApp message says the bank account, card, SIM or electricity connection will be blocked today unless KYC is updated, then sends a link, asks for OTP, PIN or password, or asks the victim to install a screen-sharing or remote-access app.",
+    "redFlags": [
+      "kyc_or_account_block_threat",
+      "suspicious_link",
+      "asks_otp_pin_password",
+      "asks_remote_access_app",
+      "urgent_deadline"
+    ],
+    "examples": [
+      "Dear customer, your bank account will be blocked today as your KYC is pending. Update now: http://kyc-update.example.com and share the OTP to complete.",
+      "ପ୍ରିୟ ଗ୍ରାହକ, ଆପଣଙ୍କ KYC ଶେଷ ହୋଇଯାଇଛି। ଆଜି ରାତି ସୁଦ୍ଧା ଖାତା ବନ୍ଦ ହୋଇଯିବ। ଏହି ଲିଙ୍କରେ କ୍ଲିକ କରି OTP ଦିଅନ୍ତୁ: http://bank-kyc.example.com"
+    ],
+    "sources": [
+      {
+        "title": "RBI press release: RBI cautions against frauds in the name of KYC updation",
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57244"
+      },
+      {
+        "title": "RBI BE(A)WARE booklet: screen sharing / remote access frauds, OTP based frauds",
+        "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+      },
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'KYC and Payment related to Bank / Electricity / Gas / Insurance'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      }
+    ]
+  },
+  {
+    "id": "courier_parcel",
+    "name": {
+      "en": "Courier or parcel",
+      "or": "କୁରିଅର ବା ପାର୍ସଲ"
+    },
+    "description": "A caller claiming to be from a courier company or customs says a parcel in the victim's name holds drugs, fake passports or other illegal items, or is held for unpaid duty, then threatens police action or demands a clearance fee paid to a personal account or through a link.",
+    "redFlags": [
+      "parcel_illegal_items",
+      "claims_police_or_agency",
+      "threatens_arrest",
+      "pay_to_personal_upi_or_account",
+      "suspicious_link",
+      "urgent_deadline"
+    ],
+    "examples": [
+      "Your parcel to Taiwan has been seized by customs. It contains 5 passports and 200 g MDMA. Press 1 to speak to the officer, or a case will be filed against you in 2 hours.",
+      "India Post: your package is on hold due to incomplete address. Pay Rs 25 redelivery fee within 12 hours at http://indiapost-redeliver.example.com"
+    ],
+    "sources": [
+      {
+        "title": "CBIC via PIB: Campaign against frauds committed in the name of Indian Customs",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2025648"
+      },
+      {
+        "title": "MHA via PIB: Alert against 'Blackmail' and 'Digital Arrest' (parcel with illegal goods modus operandi)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570"
+      },
+      {
+        "title": "MHA via PIB: Digital arrest scam (spoofed calls used in FedEx scams)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082761"
+      }
+    ]
+  },
+  {
+    "id": "investment_trading",
+    "name": {
+      "en": "Investment or trading",
+      "or": "ନିବେଶ ବା ଟ୍ରେଡିଂ"
+    },
+    "description": "A WhatsApp or Telegram group, advert or new contact promises guaranteed high or fast returns on stocks, IPOs or crypto, shows fake profits in an app, and keeps asking for more deposits, often to personal or company accounts, while withdrawals never come through.",
+    "redFlags": [
+      "guaranteed_high_returns",
+      "pay_to_personal_upi_or_account",
+      "suspicious_link",
+      "urgent_deadline"
+    ],
+    "examples": [
+      "Join our VIP stock group. Our SEBI expert gives daily tips, guaranteed 30% profit per week. Install the app from http://vip-trade.example.com and deposit minimum Rs 10,000.",
+      "Sir aapka profit Rs 2,40,000 ho gaya hai. Withdraw karne ke liye pehle 15% tax Rs 36,000 is account me jama karein."
+    ],
+    "sources": [
+      {
+        "title": "MHA via PIB: I4C identifies over 100 websites used in organised investment / task based part time job frauds",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1982936"
+      },
+      {
+        "title": "OdishaBytes (news): Crime Branch of Odisha Police issues advisory on online investment fraud",
+        "url": "https://odishabytes.com/crime-branch-of-odisha-police-issues-advisory-on-online-investment-fraud/amp"
+      },
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'Investment, Stock Market and Trading'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      }
+    ]
+  },
+  {
+    "id": "job_task",
+    "name": {
+      "en": "Job or online task",
+      "or": "ଚାକିରି ବା ଅନଲାଇନ ଟାସ୍କ"
+    },
+    "description": "A work-from-home offer pays a small commission for simple tasks (liking videos, rating places on maps), then asks the victim to pay or 'invest' to unlock bigger tasks; or a fake job site or recruiter asks for a registration, training or security fee before joining.",
+    "redFlags": [
+      "pay_to_earn_task",
+      "guaranteed_high_returns",
+      "pay_to_personal_upi_or_account",
+      "suspicious_link"
+    ],
+    "examples": [
+      "Part time job! Like YouTube videos and earn Rs 50 per like, Rs 3000 daily from home. Contact HR on Telegram: @[recruiter]",
+      "Congratulations, you are selected for the data entry post. Pay Rs 1,500 registration fee to 98XXXXXX12@upi to get your joining letter."
+    ],
+    "sources": [
+      {
+        "title": "MHA via PIB: I4C identifies over 100 websites used in organised investment / task based part time job frauds",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1982936"
+      },
+      {
+        "title": "RBI BE(A)WARE booklet: online job fraud",
+        "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+      },
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'Online job / lottery / gifts / loan offers'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      }
+    ]
+  },
+  {
+    "id": "lottery_prize",
+    "name": {
+      "en": "Lottery or prize",
+      "or": "ଲଟେରୀ ବା ପୁରସ୍କାର"
+    },
+    "description": "A call, SMS or email says the victim has won a lottery, a car, a KBC prize or funds from abroad, then asks for a processing fee, tax or clearance charge, or bank details and OTP, before the prize can be released.",
+    "redFlags": [
+      "fee_to_claim_prize",
+      "urgent_deadline",
+      "pay_to_personal_upi_or_account",
+      "suspicious_link",
+      "asks_otp_pin_password"
+    ],
+    "examples": [
+      "Congratulations! Your mobile number has won Rs 25,00,000 in the KBC lucky draw. To claim, pay GST Rs 12,500 to the account below today.",
+      "ଅଭିନନ୍ଦନ! ଆପଣ ଲକି ଡ୍ରରେ ଏକ ନୂଆ କାର ଜିତିଛନ୍ତି। ପ୍ରୋସେସିଂ ଫି ୫୦୦୦ ଟଙ୍କା ଆଜି ଜମା କରନ୍ତୁ।"
+    ],
+    "sources": [
+      {
+        "title": "RBI: RBI cautions public once again against fictitious offers",
+        "url": "https://www.rbi.org.in/commonman/english/Scripts/PressReleases.aspx?Id=2440"
+      },
+      {
+        "title": "RBI BE(A)WARE booklet: lottery fraud",
+        "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+      },
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'Online job / lottery / gifts / loan offers'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      }
+    ]
+  },
+  {
+    "id": "sextortion_threat",
+    "name": {
+      "en": "Sextortion threat",
+      "or": "ସେକ୍ସଟର୍ସନ ଧମକ"
+    },
+    "description": "After a video call from a stranger, or using edited images, the sender threatens to share private or obscene pictures or videos with family and contacts, sometimes posing as police or a 'YouTube officer', unless money is paid at once. Paying often leads to more demands.",
+    "redFlags": [
+      "threatens_to_leak_images",
+      "demands_secrecy",
+      "urgent_deadline",
+      "pay_to_personal_upi_or_account",
+      "claims_police_or_agency"
+    ],
+    "examples": [
+      "I have recorded your video call. Pay Rs 20,000 in 1 hour or I will send this video to all your Facebook friends and family.",
+      "Main Delhi Crime Branch se bol raha hoon. Aapka obscene video YouTube pe upload ho raha hai. Delete karwane ke liye Rs 30,000 bhejo, nahi to FIR hoga."
+    ],
+    "sources": [
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'Sextortion'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      },
+      {
+        "title": "MHA via PIB: Alert against 'Blackmail' and 'Digital Arrest' by cyber criminals",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570"
+      },
+      {
+        "title": "National Cyber Crime Reporting Portal: Learn about cybercrime (online sextortion definition) [unverified: page could not be opened]",
+        "url": "https://cybercrime.gov.in/Webform/CrimeCatDes.aspx"
+      }
+    ]
+  },
+  {
+    "id": "relative_in_trouble",
+    "name": {
+      "en": "Relative in trouble",
+      "or": "ପରିବାର ଲୋକଙ୍କ ନାଁରେ ଠକେଇ"
+    },
+    "description": "A message or call from a new number, or a copied social media profile, claims to be a son, grandchild, friend or officer holding them, says they are in an accident, hospital or police custody, and asks for urgent money and secrecy.",
+    "redFlags": [
+      "relative_emergency_money",
+      "new_number_claims_known_person",
+      "demands_secrecy",
+      "urgent_deadline",
+      "pay_to_personal_upi_or_account"
+    ],
+    "examples": [
+      "Hi Nani, this is Rohan, my phone broke so this is my new number. I am in hospital after a bike accident, please send Rs 15,000 to this UPI now. Don't tell Mummy.",
+      "ଆପଣଙ୍କ ପୁଅ ଥାନାରେ ଅଛି। ଜାମିନ ପାଇଁ ଏବେ ୨୦,୦୦୦ ଟଙ୍କା ପଠାନ୍ତୁ, କାହାକୁ କହିବେ ନାହିଁ।"
+    ],
+    "sources": [
+      {
+        "title": "RBI BE(A)WARE booklet: impersonation on social media (urgent money requests from friends)",
+        "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+      },
+      {
+        "title": "MHA via PIB: Alert against 'Blackmail' and 'Digital Arrest' (near or dear one said to be in custody)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570"
+      },
+      {
+        "title": "DoT via PIB: Chakshu reports by category, including 'Impersonation as a relative / friend'",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223779"
+      }
+    ]
+  }
+]
