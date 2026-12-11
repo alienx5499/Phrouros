@@ -1,0 +1,27 @@
+{
+  "_note": "Banks and payment apps common in Odisha. Odisha Gramya Bank and Utkal Grameen Bank merged into Odisha Grameen Bank on 1 May 2025 (Gazette CG-DL-E-07042025-262329); old names stay because passbooks still carry them. Odia names are transliterations awaiting native review.",
+  "reviewed": false,
+  "items": [
+    { "en": "State Bank of India", "or": "ଷ୍ଟେଟ ବ୍ୟାଙ୍କ ଅଫ ଇଣ୍ଡିଆ", "kind": "bank", "alias": ["SBI"] },
+    { "en": "Odisha Grameen Bank", "or": "ଓଡ଼ିଶା ଗ୍ରାମୀଣ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["OGB"] },
+    { "en": "Odisha Gramya Bank", "or": "ଓଡ଼ିଶା ଗ୍ରାମ୍ୟ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["OGB"], "nowEn": "now Odisha Grameen Bank", "nowOr": "ଏବେ ଓଡ଼ିଶା ଗ୍ରାମୀଣ ବ୍ୟାଙ୍କ" },
+    { "en": "Utkal Grameen Bank", "or": "ଉତ୍କଳ ଗ୍ରାମୀଣ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["UGB"], "nowEn": "now Odisha Grameen Bank", "nowOr": "ଏବେ ଓଡ଼ିଶା ଗ୍ରାମୀଣ ବ୍ୟାଙ୍କ" },
+    { "en": "UCO Bank", "or": "ୟୁକୋ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "Bank of India", "or": "ବ୍ୟାଙ୍କ ଅଫ ଇଣ୍ଡିଆ", "kind": "bank", "alias": ["BOI"] },
+    { "en": "Punjab National Bank", "or": "ପଞ୍ଜାବ ନ୍ୟାସନାଲ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["PNB"] },
+    { "en": "Union Bank of India", "or": "ୟୁନିଅନ ବ୍ୟାଙ୍କ ଅଫ ଇଣ୍ଡିଆ", "kind": "bank", "alias": [] },
+    { "en": "Canara Bank", "or": "କାନରା ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "Indian Bank", "or": "ଇଣ୍ଡିଆନ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "Indian Overseas Bank", "or": "ଇଣ୍ଡିଆନ ଓଭରସିଜ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["IOB"] },
+    { "en": "Bank of Baroda", "or": "ବ୍ୟାଙ୍କ ଅଫ ବରୋଦା", "kind": "bank", "alias": ["BOB"] },
+    { "en": "HDFC Bank", "or": "HDFC ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "ICICI Bank", "or": "ICICI ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "Axis Bank", "or": "ଆକ୍ସିସ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": [] },
+    { "en": "Odisha State Co-operative Bank", "or": "ଓଡ଼ିଶା ରାଜ୍ୟ ସମବାୟ ବ୍ୟାଙ୍କ", "kind": "bank", "alias": ["OSCB"] },
+    { "en": "PhonePe", "or": "PhonePe", "kind": "app", "alias": [] },
+    { "en": "Google Pay", "or": "Google Pay", "kind": "app", "alias": ["GPay"] },
+    { "en": "Paytm", "or": "Paytm", "kind": "app", "alias": [] },
+    { "en": "BHIM", "or": "BHIM", "kind": "app", "alias": [] },
+    { "en": "Amazon Pay", "or": "Amazon Pay", "kind": "app", "alias": [] }
+  ]
+}
