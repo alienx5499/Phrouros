@@ -1,0 +1,137 @@
+{
+  "portal": "https://cybercrime.gov.in",
+  "helpline": "1930",
+  "note": "Phrouros never files a complaint. It prepares the details below so the user or a family member can copy them into the portal. Field names follow public guidance on the portal's financial fraud form; check the live form, because the portal itself could not be opened by our tools and labels may differ.",
+  "callFlow1930": [
+    "Call 1930 immediately after the payment. The helpline is free and, in Odisha, runs around the clock.",
+    "Tell the operator: your name and mobile number, your bank or wallet, the amount, the date and time, the transaction reference or UTR number, and the scammer's number, UPI ID or account.",
+    "The complaint is entered in the Citizen Financial Cyber Fraud Reporting and Management System, which alerts the banks involved so they can try to hold the money.",
+    "Write down the acknowledgement number the operator gives you.",
+    "Complete the full complaint on cybercrime.gov.in using that acknowledgement number, ideally within 24 hours.",
+    "Also call your bank on the number printed on your card or passbook to block the card and stop debits.",
+    "Never share an OTP, PIN or password with anyone, including a caller who says they are from 1930, police or the bank."
+  ],
+  "complaintPath": {
+    "menu": "Report Cybercrime / Register a Complaint",
+    "category": "Financial Fraud",
+    "alternativeCategory": "Other Cybercrime (use for sextortion or threats with no money lost)"
+  },
+  "subCategoriesUsed": {
+    "digital_arrest": "Impersonation / extortion by persons posing as police or government officials",
+    "kyc_bank_block": "UPI, internet banking, debit or credit card fraud (as applicable to how money left the account)",
+    "courier_parcel": "Impersonation / extortion by persons posing as police or government officials",
+    "investment_trading": "Investment scam / trading app fraud",
+    "job_task": "Online job fraud / task based fraud",
+    "lottery_prize": "Lottery or prize fraud",
+    "sextortion_threat": "Sextortion (Other Cybercrime) or extortion with payment (Financial Fraud)",
+    "relative_in_trouble": "Impersonation of a known person / UPI fraud"
+  },
+  "subCategoryNoPattern": "UPI, internet banking, debit or credit card fraud (as applicable to how money left the account)",
+  "fields": [
+    {
+      "id": "state",
+      "label": "State / UT",
+      "required": true,
+      "hint": "Odisha"
+    },
+    {
+      "id": "complainantName",
+      "label": "Complainant name",
+      "required": true
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile number (OTP verified)",
+      "required": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "required": false
+    },
+    {
+      "id": "address",
+      "label": "Address, district, police station",
+      "required": true
+    },
+    {
+      "id": "category",
+      "label": "Category of complaint",
+      "required": true
+    },
+    {
+      "id": "subCategory",
+      "label": "Sub-category",
+      "required": true
+    },
+    {
+      "id": "incidentDateTime",
+      "label": "Approximate date and time of incident",
+      "required": true
+    },
+    {
+      "id": "delayReason",
+      "label": "Reason for delay in reporting (if any)",
+      "required": false
+    },
+    {
+      "id": "bankOrWallet",
+      "label": "Bank / wallet / merchant from which money was debited",
+      "required": true
+    },
+    {
+      "id": "accountOrUpi",
+      "label": "Your full account number or UPI ID",
+      "required": true
+    },
+    {
+      "id": "transactionId",
+      "label": "Transaction ID / UTR number",
+      "required": true
+    },
+    {
+      "id": "transactionDate",
+      "label": "Transaction date and time",
+      "required": true
+    },
+    {
+      "id": "amount",
+      "label": "Amount lost",
+      "required": true
+    },
+    {
+      "id": "suspectIdentifiers",
+      "label": "Suspect's mobile number, UPI ID, bank account, website or social media handle",
+      "required": false
+    },
+    {
+      "id": "incidentDescription",
+      "label": "What happened, in your own words",
+      "required": true
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence uploads: screenshots of chat, payment and bank statement",
+      "required": false
+    },
+    {
+      "id": "acknowledgementNumber",
+      "label": "1930 acknowledgement number (if you called first)",
+      "required": false
+    }
+  ],
+  "evidenceChecklist": [
+    "Screenshot of the message, chat or call log with the scammer's number",
+    "Screenshot of the payment showing amount, date, time and UTR or transaction ID",
+    "The scammer's UPI ID, account number or website link",
+    "Bank statement page showing the debit",
+    "Any app name or link you were asked to install or open"
+  ],
+  "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082761",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146786",
+    "https://www.outlookmoney.com/retirement/cyber-fraud-rs-11158-crore-saved-across-328-million-complaints-how-to-report-financial-fraud-on-cybercrime-portal (news)",
+    "https://odishabytes.com/odishas-cyber-crime-helpline-made-operational-24x7-victims-urged-to-report-instantly/amp (news)",
+    "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+  ]
+}
