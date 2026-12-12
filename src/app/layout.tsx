@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import type { ReactNode } from "react";
 import { LanguageProvider } from "@/ui/LanguageContext";
 import { SiteLoader, SiteLoaderScript } from "@/ui/SiteLoader";
+import { SITE_URL } from "@/ui/siteUrl";
 import "./globals.css";
 import "./controls.css";
 import "./header.css";
@@ -87,7 +88,7 @@ const sans = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("http://localhost:3200"),
+  metadataBase: new URL(SITE_URL),
   title: "Phrouros",
   description:
     "Check a suspicious message, get help fast if you already paid, and share with family. Odia first.",
