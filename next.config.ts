@@ -15,7 +15,8 @@ const securityHeaders = [
   },
   {
     key: "Permissions-Policy",
-    value: "camera=(), microphone=(), geolocation=()",
+    // The call check records from the mic on this site only.
+    value: "camera=(), microphone=(self), geolocation=()",
   },
   {
     key: "X-Frame-Options",

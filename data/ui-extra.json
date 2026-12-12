@@ -713,9 +713,117 @@
     "reviewed": false,
     "status": "needs-native-review"
   },
+  "call.open": {
+    "en": "Check a call recording",
+    "or": "ଏକ କଲ୍ ରେକର୍ଡିଂ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.note": {
+    "en": "Audio is sent to Gnani to turn speech into text. Phrouros does not store it. Hindi, English and Bengali calls work; Odia speech is not supported yet.",
+    "or": "କଥାକୁ ଲେଖାରେ ବଦଳାଇବା ପାଇଁ ଅଡିଓ Gnani କୁ ପଠାଯାଏ। Phrouros ଏହାକୁ ସାଇତି ରଖେ ନାହିଁ। ହିନ୍ଦୀ, ଇଂରାଜୀ ଓ ବଙ୍ଗଳା କଲ୍ ଚାଲେ; ଓଡ଼ିଆ କଥା ଏବେ ଚିହ୍ନି ପାରୁନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.upload": {
+    "en": "Choose a recording",
+    "or": "ରେକର୍ଡିଂ ବାଛନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.record": {
+    "en": "Record",
+    "or": "ରେକର୍ଡ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.stop": {
+    "en": "Stop",
+    "or": "ବନ୍ଦ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.recording": {
+    "en": "Recording",
+    "or": "ରେକର୍ଡ ହେଉଛି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.stopped": {
+    "en": "Recording stopped",
+    "or": "ରେକର୍ଡିଂ ବନ୍ଦ ହେଲା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.secondsLeft": {
+    "en": "{n} s left",
+    "or": "{n} ସେକେଣ୍ଡ ବାକି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.submit": {
+    "en": "Check this recording",
+    "or": "ଏହି ରେକର୍ଡିଂ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.micDenied": {
+    "en": "Phrouros could not use the microphone. Allow it in your browser, or choose a recording file.",
+    "or": "Phrouros ମାଇକ୍ ବ୍ୟବହାର କରିପାରିଲା ନାହିଁ। ବ୍ରାଉଜରରେ ଅନୁମତି ଦିଅନ୍ତୁ, ବା ଏକ ରେକର୍ଡିଂ ଫାଇଲ୍ ବାଛନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.unavailable": {
+    "en": "Voice check is not available right now. You can still paste the message above.",
+    "or": "ଭଏସ୍ ଯାଞ୍ଚ ଏବେ ଉପଲବ୍ଧ ନାହିଁ। ଆପଣ ଉପରେ ମେସେଜ୍ ପେଷ୍ଟ କରି ଯାଞ୍ଚ କରିପାରିବେ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.said": {
+    "en": "What the call said",
+    "or": "କଲ୍‌ରେ କ'ଣ କୁହାଗଲା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.language": {
+    "en": "Language heard",
+    "or": "ଶୁଣାଗଲା ଭାଷା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.lang.hi-IN": {
+    "en": "Hindi",
+    "or": "ହିନ୍ଦୀ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.lang.en-IN": {
+    "en": "English",
+    "or": "ଇଂରାଜୀ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.lang.bn-IN": {
+    "en": "Bengali",
+    "or": "ବଙ୍ଗଳା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.intro": {
+    "en": "Record the call or upload a recording. Phrouros turns it into text and checks the words.",
+    "or": "କଲ୍ ରେକର୍ଡ କରନ୍ତୁ ବା ରେକର୍ଡିଂ ଅପଲୋଡ୍ କରନ୍ତୁ। Phrouros ତାକୁ ଲେଖାରେ ବଦଳାଇ ଶବ୍ଦ ଯାଞ୍ଚ କରେ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
   "check.pendingNote": {
     "en": "Checking your message. This takes a few seconds.",
     "or": "ଆପଣଙ୍କ ମେସେଜ୍ ଯାଞ୍ଚ ହେଉଛି। କିଛି ସେକେଣ୍ଡ ଲାଗିବ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "call.pendingNote": {
+    "en": "Turning the call into text and checking it. This can take up to a minute.",
+    "or": "କଲ୍ ଲେଖାରେ ବଦଳୁଛି ଓ ଯାଞ୍ଚ ହେଉଛି। ଏକ ମିନିଟ୍ ପର୍ଯ୍ୟନ୍ତ ଲାଗିପାରେ।",
     "reviewed": false,
     "status": "needs-native-review"
   },
