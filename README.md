@@ -41,6 +41,8 @@ All server-side model and PII-shielding calls go through Prune (`https://api.wit
 
 ## Security and privacy
 
+- **Independent scan:** the ArgosX public-surface scan of https://phrouros.0xprabal.com scored 100/100, Green: nothing an anonymous visitor could see or exploit, Security 100, Accessibility 100, Performance 100. I fixed every earlier finding (a localhost preview image, missing robots.txt, sitemap and canonical tags). [Full report](https://getargosx.com/r/vvojgmjo).
+- **No stored audio:** a call recording is converted to WAV in the browser, sent to Gnani for transcription, and kept in memory only; Phrouros writes no audio to disk.
 - **No message storage:** Phrouros has no database, no analytics, and no tracking cookies. Message text and packet details are never stored on the server.
 - **Masking before the model:** Long digit sequences (accounts, UTRs, Aadhaar-like numbers), UPI IDs, and email addresses are masked before leaving the device or before reaching the model, and Prune tokenizes phones and any remaining PII.
 - **Client-side family share:** `src/domain/familyShare.ts` derives an AES-256-GCM key from a 6-word passphrase using `PBKDF2-SHA256` at `600,000` iterations in the browser. Neither the passphrase nor the plaintext packet touches the server.
@@ -58,7 +60,7 @@ Phrouros is evaluated on two separate benchmarks, labelled honestly below:
 | Run | Dataset | Precision | Recall | Pattern accuracy | Notes |
 | --- | --- | ---: | ---: | ---: | --- |
 | Offline rules (`bun run eval`) | `eval.json` (83 items) | 100.00% | 98.21% | 91.07% | TP=55, FP=0, FN=1, TN=27 |
-| Offline rules (`bun run eval`) | `eval.holdout.json` (32 items) | 95.00% | 79.17% | 45.83% | TP=19, FP=1, FN=5, TN=7 |
+| Offline rules (`bun run eval`) | `eval.holdout.json` (32 items) | 100.00% | 83.33% | 50.00% | TP=20, FP=0, FN=4, TN=8 |
 
 ### 2. IMC 2025 external dataset, India test split (`bun run eval:imc25`)
 
@@ -66,7 +68,7 @@ The 9,213 India-linked rows from [Smishing-Dataset-IMC25](https://github.com/rep
 
 | Run | Split / Sample | Recall (flagged suspicious) | Mapped scam-type match | Notes |
 | --- | --- | ---: | ---: | --- |
-| Offline rules (`bun run eval:imc25`) | IMC25 test (4,607 rows) | 76.41% (3,520 / 4,607) | 66.96% (2,367 / 3,535) | Before dev tuning: 51.12% recall, 46.34% type match |
+| Offline rules (`bun run eval:imc25`) | IMC25 test (4,607 rows) | 76.43% (3,521 / 4,607) | 66.93% (2,366 / 3,535) | Before dev tuning: 51.12% recall, 46.34% type match |
 | Full pipeline with Prune (capped at 300 calls) | IMC25 test sample (300 rows, seed `20250401`) | 78.67% (236 / 300) | 64.29% (144 / 224) | 157 Prune calls made (24 succeeded, 133 degraded gracefully to local rules) |
 
 ## Setup and tests

@@ -24,9 +24,9 @@ Rules were tuned on the **dev** split only (handling `<URL>` placeholders, `A/C`
 
 | Metric | Test Before Tuning | Test After DEV Tuning |
 | --- | ---: | ---: |
-| Smishing recall (`flaggedAsScam / 4607`) | 51.12% (2,355 / 4,607) | **76.41%** (3,520 / 4,607) |
+| Smishing recall (`flaggedAsScam / 4607`) | 51.12% (2,355 / 4,607) | **76.43%** (3,521 / 4,607) |
 | Marked safe (`no_known_pattern`) | 48.88% (2,252 / 4,607) | **23.77%** (1,095 / 4,607) |
-| Mapped scam-type match (`kyc_bank_block` + `courier_parcel`) | 46.34% (1,638 / 3,535) | **66.96%** (2,367 / 3,535) |
+| Mapped scam-type match (`kyc_bank_block` + `courier_parcel`) | 46.34% (1,638 / 3,535) | **66.93%** (2,366 / 3,535) |
 
 ### Per-Type Breakdown on Test Split (After DEV Tuning)
 
