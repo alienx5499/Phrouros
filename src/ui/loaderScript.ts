@@ -14,6 +14,5 @@ function finish(){
 rest.forEach(function(n){n.inert=false;});
 el.setAttribute("data-state","off");
 }
-function settle(){setTimeout(finish,150);}
-(${waitForPageReady.toString()})(document,6000).then(settle,settle);
+(${waitForPageReady.toString()})(document,6000).then(finish,finish);
 })();`;
