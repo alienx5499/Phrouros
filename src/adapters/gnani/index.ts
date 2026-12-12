@@ -2,7 +2,7 @@ import type { SpeechToText, SpeechTranscription } from "@/application/ports";
 import {
   type CallLanguageCode,
   type GnaniErrorKind,
-  mapGnaniHttpStatus,
+  mapGnaniFailure,
   validateCallAudio,
 } from "@/domain/callAudio";
 
@@ -88,8 +88,12 @@ export class GnaniSpeechToText implements SpeechToText {
     }
 
     if (!res.ok) {
+      const errorType = await res
+        .json()
+        .then((j: { error?: { type?: string } }) => j?.error?.type)
+        .catch(() => undefined);
       throw new GnaniClientError(
-        mapGnaniHttpStatus(res.status),
+        mapGnaniFailure(res.status, errorType),
         `Gnani request failed with status ${res.status}`,
       );
     }

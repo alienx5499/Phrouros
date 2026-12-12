@@ -158,6 +158,16 @@ const GNANI_ERROR_STATUS: Record<GnaniErrorKind, number> = {
   other: 502,
 };
 
+/** Gnani's error `type` is more precise than the status (a too-long clip is a 400). */
+export function mapGnaniFailure(
+  status: number,
+  errorType?: string,
+): GnaniErrorKind {
+  if (errorType === "MAX_AUDIO_DURATION_EXCEEDED") return "too_long";
+  if (errorType === "UNSUPPORTED_AUDIO_FORMAT") return "invalid_audio";
+  return mapGnaniHttpStatus(status);
+}
+
 export function mapGnaniHttpStatus(status: number): GnaniErrorKind {
   if (status === 401 || status === 403) return "unauthorized";
   if (status === 413) return "too_long";

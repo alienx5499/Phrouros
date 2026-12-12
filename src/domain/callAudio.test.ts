@@ -4,6 +4,7 @@ import {
   CALL_LANGUAGES,
   CALL_MAX_AUDIO_BYTES,
   mapGnaniError,
+  mapGnaniFailure,
   mapGnaniHttpStatus,
   validateCallAudio,
   validateCallLanguage,
@@ -136,5 +137,18 @@ describe("callAudio domain rules", () => {
       expect(hasEmOrEnDash(`call.error.${kind}`, "en")).toBe(false);
       expect(hasEmOrEnDash(`call.error.${kind}`, "or")).toBe(false);
     }
+  });
+});
+
+describe("mapGnaniFailure", () => {
+  it("reads a too-long clip from Gnani's error type, not the 400 status", () => {
+    expect(mapGnaniFailure(400, "MAX_AUDIO_DURATION_EXCEEDED")).toBe(
+      "too_long",
+    );
+    expect(mapGnaniFailure(400, "UNSUPPORTED_AUDIO_FORMAT")).toBe(
+      "invalid_audio",
+    );
+    expect(mapGnaniFailure(400)).toBe("invalid_audio");
+    expect(mapGnaniFailure(429)).toBe("rate_limited");
   });
 });
