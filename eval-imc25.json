@@ -32,18 +32,18 @@
     "Hebrew": 1,
     "Indonesian": 1
   },
-  "flaggedAsScam": 3520,
-  "markedSafe": 1087,
-  "recall": 0.7641,
+  "flaggedAsScam": 3521,
+  "markedSafe": 1086,
+  "recall": 0.7643,
   "mappedRowsTotal": 3535,
-  "mappedTypeMatches": 2367,
-  "scamTypeMatchRate": 0.6696,
+  "mappedTypeMatches": 2366,
+  "scamTypeMatchRate": 0.6693,
   "byMappedType": {
     "kyc_bank_block": {
       "total": 3447,
-      "flaggedAsScam": 2884,
-      "markedSafe": 563,
-      "typeMatched": 2367
+      "flaggedAsScam": 2885,
+      "markedSafe": 562,
+      "typeMatched": 2366
     },
     "courier_parcel": {
       "total": 88,

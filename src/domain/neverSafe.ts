@@ -1,17 +1,82 @@
+import {
+  DIGITAL_ARREST_PARCEL_RULES,
+  DIGITAL_ARREST_PHRASE_RULES,
+  DIGITAL_ARREST_THREAT_RULES,
+  SHARED_POLICE,
+} from "./rulesData";
 import type { RedFlagId, RedFlagMatch } from "./types";
 
 const NOT_LETTER = "(?![\\p{L}\\p{M}])";
-const CONJUNCTION = `(?:but|lekin|kintu|ମାତ୍ର|କିନ୍ତୁ)${NOT_LETTER}`;
+const BOUNDARY_BEFORE = "(?:^|[^\\p{L}\\p{M}])";
+const CONJUNCTION = `(?:but|lekin|kintu|ମାତ୍ର|କିନ୍ତୁ|लेकिन|पर)${NOT_LETTER}`;
 const WORD = `(?!${CONJUNCTION})[^\\s,;:.!?।]+`;
 
 const NEGATION_BEFORE = new RegExp(
-  `\\b(never|not|don'?t|dont|mat|kabhi|nahin?)(\\s+${WORD}){0,3}\\s*$`,
+  `${BOUNDARY_BEFORE}(never|not|don'?t|dont|mat|kabhi|nahin?|नहीं|मत|कभी\\s+नहीं|न)(\\s+${WORD}){0,3}\\s*$`,
   "iu",
 );
 const NEGATION_AFTER = new RegExp(
-  `^[^\\s,;:.!?।]*(\\s+${WORD}){0,3}?\\s+(ନାହିଁ|ନାହି|nahin?|mat)${NOT_LETTER}`,
+  `^[^\\s,;:.!?।]*(\\s+${WORD}){0,3}?\\s+(ନାହିଁ|ନାହି|nahin?|mat|न\\s+करें|न\\s+बता(?:एं|ए|ओ|इए)|न\\s+भेजें|न\\s+शेयर\\s+करें)${NOT_LETTER}`,
   "iu",
 );
+
+const NUKTA_MAP: Record<string, string> = {
+  "\u0958": "क",
+  "\u0959": "ख",
+  "\u095A": "ग",
+  "\u095B": "ज",
+  "\u095C": "ड",
+  "\u095D": "ढ",
+  "\u095E": "फ",
+  "\u095F": "य",
+};
+
+interface NormalizedText {
+  normalized: string;
+  mapSpan: (start: number, end: number) => [number, number];
+}
+
+/**
+ * Normalizes Devanagari nukta variants, zero-width chars, and repeated spaces
+ * while preserving exact character-span mapping back to the original string.
+ */
+export function normalizeForMatching(text: string): NormalizedText {
+  let normalized = "";
+  const normToOrig: number[] = [];
+  let prevSpace = false;
+
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i] ?? "";
+    if (
+      ch === "\u093C" ||
+      ch === "\u200B" ||
+      ch === "\u200C" ||
+      ch === "\u200D" ||
+      ch === "\uFEFF"
+    ) {
+      continue;
+    }
+    if (ch === " " || ch === "\t" || ch === "\u00A0") {
+      if (prevSpace) continue;
+      normalized += " ";
+      normToOrig.push(i);
+      prevSpace = true;
+      continue;
+    }
+    prevSpace = false;
+    normalized += NUKTA_MAP[ch] ?? ch;
+    normToOrig.push(i);
+  }
+  normToOrig.push(text.length);
+
+  return {
+    normalized,
+    mapSpan: (start: number, end: number): [number, number] => [
+      normToOrig[start] ?? 0,
+      normToOrig[end] ?? text.length,
+    ],
+  };
+}
 
 const WINDOW = 32;
 
@@ -53,6 +118,11 @@ const NEVER_SAFE_PATTERNS: ReadonlyArray<{
       /(?:ଯାଞ୍ଚ\s*ପାଇଁ|ନିର୍ଦ୍ଦୋଷ\s*ପ୍ରମାଣ\s*ପାଇଁ|ସୁପରଭିଜନ\s*ଖାତା|ସୁରକ୍ଷା\s*ଖାତା|ଫେରସ୍ତ\s*ହେବ|ଫେରସ୍ତ\s*ମିଳିବ)/giu,
     ],
   },
+  {
+    id: "threatens_arrest",
+    negatable: true,
+    regexes: DIGITAL_ARREST_PHRASE_RULES,
+  },
 ];
 
 const GLOBAL_RE_CACHE = new WeakMap<RegExp, RegExp>();
@@ -71,35 +141,49 @@ export function findFirstSpan(
   text: string,
   regexes: readonly RegExp[],
   negatable: boolean,
+  preNormalized?: NormalizedText,
 ): [number, number] | null {
+  const { normalized, mapSpan } = preNormalized ?? normalizeForMatching(text);
   let best: [number, number] | null = null;
   for (const re of regexes) {
     const globalRe = toGlobalRegex(re);
     globalRe.lastIndex = 0;
-    let match = globalRe.exec(text);
+    let match = globalRe.exec(normalized);
     while (match !== null) {
       const span: [number, number] = [
         match.index,
         match.index + match[0].length,
       ];
-      if (!negatable || !isNegated(text, span[0], span[1])) {
-        if (best === null || span[0] < best[0]) best = span;
+      if (!negatable || !isNegated(normalized, span[0], span[1])) {
+        const origSpan = mapSpan(span[0], span[1]);
+        if (best === null || origSpan[0] < best[0]) best = origSpan;
         break;
       }
       if (match[0].length === 0) globalRe.lastIndex++;
-      match = globalRe.exec(text);
+      match = globalRe.exec(normalized);
     }
   }
   return best;
+}
+
+function addMatchIfMissing(
+  matches: RedFlagMatch[],
+  text: string,
+  id: RedFlagId,
+  span: [number, number],
+): void {
+  if (matches.some((m) => m.id === id)) return;
+  matches.push({ id, span, text: text.slice(span[0], span[1]) });
 }
 
 /**
  * Never-safe rules always trigger a suspicious verdict and override any model output.
  */
 export function checkNeverSafe(text: string): RedFlagMatch[] {
+  const norm = normalizeForMatching(text);
   const matches: RedFlagMatch[] = [];
   for (const rule of NEVER_SAFE_PATTERNS) {
-    const span = findFirstSpan(text, rule.regexes, rule.negatable);
+    const span = findFirstSpan(text, rule.regexes, rule.negatable, norm);
     if (span !== null) {
       matches.push({
         id: rule.id,
@@ -108,5 +192,31 @@ export function checkNeverSafe(text: string): RedFlagMatch[] {
       });
     }
   }
-  return matches.sort((a, b) => a.span[0] - b.span[0]);
+
+  // Digital arrest is never-safe on (agency + arrest threat) or (agency + parcel/illegal items).
+  const agencySpan = findFirstSpan(text, SHARED_POLICE, false, norm);
+  if (agencySpan !== null) {
+    const arrestSpan = findFirstSpan(
+      text,
+      DIGITAL_ARREST_THREAT_RULES,
+      true,
+      norm,
+    );
+    if (arrestSpan !== null) {
+      addMatchIfMissing(matches, text, "claims_police_or_agency", agencySpan);
+      addMatchIfMissing(matches, text, "threatens_arrest", arrestSpan);
+    }
+    const parcelSpan = findFirstSpan(
+      text,
+      DIGITAL_ARREST_PARCEL_RULES,
+      false,
+      norm,
+    );
+    if (parcelSpan !== null) {
+      addMatchIfMissing(matches, text, "claims_police_or_agency", agencySpan);
+      addMatchIfMissing(matches, text, "parcel_illegal_items", parcelSpan);
+    }
+  }
+
+  return matches.sort((a, b) => a.span[0] - b.span[1]);
 }

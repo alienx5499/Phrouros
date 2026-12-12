@@ -1,5 +1,14 @@
-import { checkNeverSafe, findFirstSpan } from "./neverSafe";
-import { PATTERN_RULES, SIGNATURE_FLAGS } from "./rulesData";
+import {
+  checkNeverSafe,
+  findFirstSpan,
+  normalizeForMatching,
+} from "./neverSafe";
+import {
+  COURIER_CONTEXT_GUARD,
+  DIGITAL_ARREST_PHRASE_RULES,
+  PATTERN_RULES,
+  SIGNATURE_FLAGS,
+} from "./rulesData";
 import {
   type EngineResult,
   type LlmOpinion,
@@ -40,6 +49,7 @@ const SIGNATURE_FLAG_SETS = new Map<PatternId, ReadonlySet<RedFlagId>>(
 );
 
 export function analyzeMessage(text: string): EngineResult {
+  const norm = normalizeForMatching(text);
   const neverSafe = checkNeverSafe(text);
   const found = new Map<RedFlagId, RedFlagMatch>();
   const neverSafeIds = new Set<RedFlagId>();
@@ -51,6 +61,7 @@ export function analyzeMessage(text: string): EngineResult {
   const spanCache = new Map<readonly RegExp[], [number, number] | null>();
   let bestPattern: PatternId | null = null;
   let bestCount = 0;
+  let courierHasSignature = false;
 
   for (const id of PATTERN_IDS) {
     const entries = PATTERN_RULE_ENTRIES.get(id) ?? [];
@@ -61,7 +72,7 @@ export function analyzeMessage(text: string): EngineResult {
     for (const [flag, regexes] of entries) {
       let span = spanCache.get(regexes);
       if (span === undefined) {
-        span = findFirstSpan(text, regexes, false);
+        span = findFirstSpan(text, regexes, false, norm);
         spanCache.set(regexes, span);
       }
       if (span === null) continue;
@@ -78,7 +89,7 @@ export function analyzeMessage(text: string): EngineResult {
       }
     }
 
-    // Also credit never-safe KYC signature flags if present
+    // Also credit never-safe signature flags if present
     for (const sig of SIGNATURE_FLAGS[id]) {
       if (neverSafeIds.has(sig)) {
         hasSignature = true;
@@ -86,10 +97,35 @@ export function analyzeMessage(text: string): EngineResult {
       }
     }
 
+    // Agency claim + parcel/illegal items is a digital arrest signature
+    if (
+      id === "digital_arrest" &&
+      found.has("claims_police_or_agency") &&
+      found.has("parcel_illegal_items")
+    ) {
+      hasSignature = true;
+    }
+
+    if (id === "courier_parcel" && hasSignature) {
+      courierHasSignature = true;
+    }
+
     if (hasSignature && count > bestCount) {
       bestCount = count;
       bestPattern = id;
     }
+  }
+
+  // Keep explicit courier/IVR parcel scams as courier_parcel unless digital arrest or video call is invoked.
+  if (
+    bestPattern === "digital_arrest" &&
+    courierHasSignature &&
+    (COURIER_CONTEXT_GUARD.test(norm.normalized) ||
+      found.has("suspicious_link")) &&
+    !found.has("stay_on_video_call") &&
+    findFirstSpan(text, DIGITAL_ARREST_PHRASE_RULES, true, norm) === null
+  ) {
+    bestPattern = "courier_parcel";
   }
 
   if (bestPattern === null && isBenignLinkOnly(text, found)) {

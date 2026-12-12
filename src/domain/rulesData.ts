@@ -18,14 +18,16 @@ export const SIGNATURE_FLAGS: Record<PatternId, readonly RedFlagId[]> = {
   ],
 };
 
-const SHARED_POLICE: readonly RegExp[] = [
-  /\b(?:cbi|ncb|ed|enforcement\s+directorate|rbi|trai|cyber\s*(?:police|crime|cell|thana)|mumbai\s+police|delhi\s+police|crime\s+branch|customs\s+officer|narcotics\s+officer|inspector|investigating\s+officer|magistrate|sebi-registered)\b/giu,
+export const SHARED_POLICE: readonly RegExp[] = [
+  /\b(?:cbi|ncb|ed|enforcement\s+directorate|rbi(?:\s+officer)?|trai|cyber\s*(?:police|crime|cell|thana)|(?:mumbai\s+|delhi\s+)?police|crime\s+branch|customs(?:\s+officer)?|narcotics(?:\s+officer)?|inspector|investigating\s+officer|magistrate|sebi-registered)\b/giu,
   /(?:ସିବିଆଇ|ଇଡି|ପୋଲିସ|ସାଇବର\s*ଥାନା|ସବ\s*ଇନସପେକ୍ଟର|ଥାନାରୁ\s*କହୁଛି)/giu,
+  /(?:सीबीआई|पुलिस|इंस्पेक्टर|क्राइम\s*ब्रांच|ईडी|एनसीबी|कस्टम(?:\s*(?:अधिकारी|विभाग|ऑफिसर))?|साइबर\s*(?:सेल|क्राइम|पुलिस|थाना)|ट्राई|आरबीआई(?:\s*(?:ऑफिसर|अधिकारी))?|नारकोटिक्स)/giu,
 ];
 
 const SHARED_SECRECY: readonly RegExp[] = [
-  /\b(?:do\s+not\s+(?:tell|inform|cut|discuss)|don'?t\s+(?:tell|inform|discuss)|confidential|closed\s+room|not\s+tell\s+anyone|kisi\s+ko\s+batana\s+nahi|kahaku\s+kahibe\s+nahin|ghare\s+kahaku|bapa\s+ku\s+kahiba\s+nahin)\b/giu,
+  /\b(?:do\s+not\s+(?:tell|inform|cut|discuss)|don'?t\s+(?:tell|inform|discuss)(?:\s+anyone)?|confidential|closed\s+room|not\s+tell\s+anyone|kisi\s+ko\s+(?:mat\s+batana|batana\s+nahi|kuch\s+mat)|parivar\s+ko\s+bhi\s+nahi|kahaku\s+kahibe\s+nahin|ghare\s+kahaku|bapa\s+ku\s+kahiba\s+nahin)\b/giu,
   /(?:କାହାକୁ\s*କହିବେ\s*ନାହିଁ|କାହାକୁ\s*ଜଣାନ୍ତୁ\s*ନାହିଁ|କାହାକୁ\s*କହନ୍ତୁ\s*ନାହିଁ|ପରିବାରକୁ\s*କହିବେ\s*ନାହିଁ|ଗୁପ୍ତ)/giu,
+  /(?:किसी\s*को\s*(?:मत\s*बता(?:इए|एं|ओ|ना)|कुछ\s*मत\s*(?:बता(?:इए|एं|ओ|ना)|कह(?:िए|ना))|नहीं\s*बता(?:ना|इए))|परिवार\s*को\s*भी\s*नहीं|घर\s*(?:में|पर)\s*किसी\s*को\s*(?:मत|नहीं)|गुप्त\s*रख(?:ें|ना|िए))/giu,
 ];
 
 const SHARED_URGENCY: readonly RegExp[] = [
@@ -52,18 +54,37 @@ const SHARED_LINK: readonly RegExp[] = [
   /(?:ଏହି\s*ଲିଙ୍କ|ଲିଙ୍କରେ\s*କ୍ଲିକ)/giu,
 ];
 
+export const DIGITAL_ARREST_PHRASE_RULES: readonly RegExp[] = [
+  /\b(?:digital\s+arrest)\b/giu,
+  /(?:ଡିଜିଟାଲ\s*ଆରେଷ୍ଟ)/giu,
+  /(?:डिजिटल\s*अरेस्ट)/giu,
+];
+
+export const DIGITAL_ARREST_THREAT_RULES: readonly RegExp[] = [
+  ...DIGITAL_ARREST_PHRASE_RULES,
+  /\b(?:arrest\s+warrant|under\s+arrest|giraftar(?:i)?|case\s+darj|fir|money\s+laundering|hawala|terror\s+funding|pmla|custody|warrant\s+issued)\b/giu,
+  /(?:ଗିରଫ\s*ୱାରେଣ୍ଟ|ୱାରେଣ୍ଟ\s*ବାହାରିଛି|ମନି\s*ଲଣ୍ଡରିଂ|ହାୱାଲା)/giu,
+  /(?:अरेस्ट\s*वारंट|वारंट\s*(?:जारी|निकला)|गिरफ्तार(?:ी)?|केस\s*दर्ज|एफआईआर|मनी\s*लॉन्ड्रिंग|मनी\s*लॉन्डरिंग|हवाला)/giu,
+];
+
+export const DIGITAL_ARREST_PARCEL_RULES: readonly RegExp[] = [
+  /\b(?:parcel|drugs|fake\s+passports?|hawala)\b/giu,
+  /(?:पार्सल|ड्रग्स|फर्जी\s*पासपोर्ट|हवाला)/giu,
+];
+
+export const COURIER_CONTEXT_GUARD =
+  /(?:\b(?:fedex|dhl|bluedart|courier|clearance\s+fee|customs\s+duty|redelivery|re-?delivery|press\s+\d|dabayein)\b|କୁରିଅର|ଦବାନ୍ତୁ|कोरियर)/iu;
+
 export const PATTERN_RULES: Record<
   PatternId,
   Partial<Record<RedFlagId, readonly RegExp[]>>
 > = {
   digital_arrest: {
-    threatens_arrest: [
-      /\b(?:digital\s+arrest|arrest\s+warrant|under\s+arrest|money\s+laundering|hawala|terror\s+funding|pmla|custody|warrant\s+issued)\b/giu,
-      /(?:ଡିଜିଟାଲ\s*ଆରେଷ୍ଟ|ଗିରଫ\s*ୱାରେଣ୍ଟ|ୱାରେଣ୍ଟ\s*ବାହାରିଛି|ମନି\s*ଲଣ୍ଡରିଂ|ହାୱାଲା)/giu,
-    ],
+    threatens_arrest: DIGITAL_ARREST_THREAT_RULES,
     stay_on_video_call: [
-      /\b(?:stay\s+on\s+(?:this\s+|the\s+)?video\s+call|join\s+(?:the\s+)?(?:skype|video)\s+call|skype\s+call|keep\s+(?:your\s+)?camera\s+on|camera\s+on\s+rakho|do\s+not\s+disconnect|call\s+(?:band|cut)\s+mat|kati\s+debe\s+nahin|video\s+call\s+(?:band|cut))\b/giu,
+      /\b(?:stay\s+on\s+(?:this\s+|the\s+)?video\s+call|join\s+(?:the\s+)?(?:skype|video)\s+call|skype\s+call|keep\s+(?:your\s+)?camera\s+on|camera\s+on\s+rakho|do\s+not\s+disconnect|call\s+(?:band|cut)\s+mat|kati\s+debe\s+nahin|video\s+call\s+(?:band|cut|par|pe|mein))\b/giu,
       /(?:ଭିଡିଓ\s*କଲ\s*(?:କାଟିବେ|ରେ\s*ରୁହନ୍ତୁ)|କ୍ୟାମେରା\s*ଅନ|କଲ\s*କାଟିବେ\s*ନାହିଁ)/giu,
+      /(?:वीडियो\s*कॉल|कॉल\s*(?:बंद|कट)\s*मत|फोन\s*(?:बंद|कट)\s*मत|कैमरा\s*(?:ऑन|चालू))/giu,
     ],
     claims_police_or_agency: SHARED_POLICE,
     demands_secrecy: SHARED_SECRECY,

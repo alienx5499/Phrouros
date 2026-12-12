@@ -121,3 +121,19 @@ describe("pattern matching", () => {
     ).toBe(true);
   });
 });
+
+describe("Hindi digital arrest call transcripts", () => {
+  it("flags a digital arrest call with no money ask", () => {
+    const r = analyzeMessage(
+      "मैं सीबीआई से बोल रहा हूँ, आपके नाम पर ड्रग्स का पार्सल पकड़ा गया है, आप डिजिटल अरेस्ट में हैं, किसी को मत बताइए",
+    );
+    expect(r.pattern).toBe("digital_arrest");
+  });
+
+  it("does not flag a real bank OTP message in Hindi as digital arrest", () => {
+    const r = analyzeMessage(
+      "आपका OTP 482913 है। किसी के साथ OTP साझा न करें। - SBI",
+    );
+    expect(r.pattern).not.toBe("digital_arrest");
+  });
+});
