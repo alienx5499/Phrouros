@@ -460,5 +460,47 @@
     "or": "ନୂଆ ନମ୍ବରରୁ ଚିହ୍ନା ଲୋକ ବୋଲି କହୁଛି",
     "orLatn": "Nua number ru chinha loka boli kahuchhi",
     "reviewed": false
+  },
+  "call.error.unauthorized": {
+    "en": "Voice check service could not authenticate. Please try pasting the text instead.",
+    "or": "ଭଏସ୍ ଯାଞ୍ଚ ସେବା କାମ କରୁନାହିଁ। ଦୟାକରି କଥାକୁ ଟାଇପ୍ କରି ଯାଞ୍ଚ କରନ୍ତୁ।",
+    "orLatn": "Voice jancha seba kama karunahin. Dayakari kathaku type kari jancha karantu.",
+    "reviewed": false
+  },
+  "call.error.too_long": {
+    "en": "The recording is too long. Please keep it under 30 seconds and 10 MB.",
+    "or": "ରେକର୍ଡିଂ ବହୁତ ଲମ୍ବା। ଦୟାକରି 30 ସେକେଣ୍ଡ ଓ 10 MB ଭିତରେ ରଖନ୍ତୁ।",
+    "orLatn": "Recording bahut lamba. Dayakari 30 second o 10 MB bhitare rakhantu.",
+    "reviewed": false
+  },
+  "call.error.rate_limited": {
+    "en": "Voice check is busy right now. Please wait a moment and try again.",
+    "or": "ଭଏସ୍ ଯାଞ୍ଚ ଏବେ ବ୍ୟସ୍ତ ଅଛି। କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "orLatn": "Voice jancha ebe byasta achhi. Kichhi samaya pare puni cheshta karantu.",
+    "reviewed": false
+  },
+  "call.error.timeout": {
+    "en": "Voice check took too long to respond. Please try a shorter clip or type what was said.",
+    "or": "ଭଏସ୍ ଯାଞ୍ଚରେ ଅଧିକ ସମୟ ଲାଗିଲା। ଛୋଟ କ୍ଲିପ୍ ଦିଅନ୍ତୁ ବା କଥା ଲେଖି ଯାଞ୍ଚ କରନ୍ତୁ।",
+    "orLatn": "Voice janchare adhika samaya lagila. Chhota clip diantu ba katha lekhi jancha karantu.",
+    "reviewed": false
+  },
+  "call.error.unavailable": {
+    "en": "Voice check not configured.",
+    "or": "ଏହି ସର୍ଭରରେ ଭଏସ୍ ଯାଞ୍ଚ ସେବା ଉପଲବ୍ଧ ନାହିଁ।",
+    "orLatn": "Ehi server re voice jancha seba upalabdha nahin.",
+    "reviewed": false
+  },
+  "call.error.invalid_audio": {
+    "en": "Please upload a non-empty audio clip (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, or Opus).",
+    "or": "ଦୟାକରି ଏକ ସଠିକ୍ ଅଡିଓ ଫାଇଲ୍ (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, Opus) ଦିଅନ୍ତୁ।",
+    "orLatn": "Dayakari eka sathik audio file (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, Opus) diantu.",
+    "reviewed": false
+  },
+  "call.error.other": {
+    "en": "Could not transcribe the call recording. Please try again or type what was said.",
+    "or": "କଲ୍ ରେକର୍ଡିଂ ପଢ଼ିହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ବା କଥା ଲେଖନ୍ତୁ।",
+    "orLatn": "Call recording padhihela nahin. Puni cheshta karantu ba katha lekhantu.",
+    "reviewed": false
   }
 }
