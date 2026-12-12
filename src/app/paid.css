@@ -1,0 +1,339 @@
+/* I already paid: the title band, then the steps and the form with the
+   golden-hour clock riding beside them. */
+.timer-band {
+  padding-block: clamp(40px, 5vw, 88px);
+  background: var(--ochre);
+  color: var(--on-ochre);
+}
+
+.timer-band__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(24px, 5vw, 96px);
+  align-items: end;
+}
+
+.timer-band__copy {
+  display: grid;
+  gap: 18px;
+}
+
+.timer-band__actions {
+  justify-content: flex-end;
+}
+
+/* "When did you pay?" sits in the title band: it starts the clock. */
+.paid-when {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  max-width: 420px;
+  margin-top: 8px;
+}
+
+.paid-when .input {
+  width: 100%;
+}
+
+.paid-when .check-row {
+  color: inherit;
+}
+
+/* Steps and form share one column plan: the clock owns columns 1 to 4,
+   content runs in 5 to 12. */
+.rescue-flow {
+  position: relative;
+}
+
+.rescue-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(32px, 5vw, 96px);
+}
+
+.rescue-cols__main {
+  min-width: 0;
+  grid-column: 2;
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.steps {
+  padding-block: var(--section);
+  background: var(--leaf);
+}
+
+.steps__list {
+  display: grid;
+  gap: clamp(32px, 3.4vw, 56px);
+  margin-top: clamp(16px, 2vw, 32px);
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 2.5rem clamp(72px, 8vw, 128px) minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 40px);
+  align-items: center;
+  font-size: var(--fs-lead);
+  line-height: 1.45;
+}
+
+.step__num {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--card);
+  font-weight: 700;
+}
+
+.step__art {
+  width: 100%;
+  height: auto;
+}
+
+.paid-form {
+  padding-block: var(--section);
+  background: var(--tint-paid);
+}
+
+.paid-form__form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 28px;
+  margin-top: clamp(8px, 1.4vw, 24px);
+  padding: clamp(20px, 3vw, 44px);
+  background: var(--card);
+}
+
+.field--wide {
+  grid-column: 1 / -1;
+}
+
+/* The clock: a sticky card in the left column on wide screens. */
+.rescue-rail {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.rescue-rail__frame {
+  height: 100%;
+  padding-block: var(--section);
+}
+
+.timer-card {
+  min-width: 0;
+  position: sticky;
+  top: 24px;
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  width: calc((100% - clamp(32px, 5vw, 96px)) * 4 / 12);
+  padding: clamp(20px, 2.4vw, 36px);
+  background: var(--ochre);
+  color: var(--on-ochre);
+  pointer-events: auto;
+}
+
+.timer-card__label {
+  font-weight: 700;
+}
+
+.timer-card__digits {
+  font-size: clamp(2.75rem, 1.6rem + 3vw, 4.75rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+
+/* Odia vowel signs need a taller line than the digits' tight one. */
+.timer-card__digits:lang(or),
+:lang(or) .timer-card__digits {
+  line-height: 1.3;
+}
+
+.timer-card__unknown {
+  font-family: var(--heading);
+  font-size: var(--fs-lead);
+  font-synthesis: none;
+  line-height: 1.3;
+}
+
+.timer-card__stage {
+  font-size: var(--fs-lead);
+  font-weight: 800;
+}
+
+.timer-card__since {
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.timer-card__hint {
+  color: inherit;
+  font-size: var(--fs-small);
+  text-underline-offset: 3px;
+}
+
+.timer-card__call {
+  width: 100%;
+}
+
+/* The first hour as a bar; it fills with the same value that sinks the bowl. */
+.hour-bar {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+}
+
+.hour-bar__fill {
+  height: 10px;
+  border-radius: 2px;
+  background:
+    linear-gradient(var(--turmeric), var(--turmeric)) 0 0 /
+    calc(var(--sink) * 100%) 100% no-repeat rgb(255 247 232 / 0.25);
+  transition: background-size 1.2s var(--ease);
+}
+
+.hour-bar__ends {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-small);
+}
+
+@media (max-width: 900px) {
+  .timer-band__grid,
+  .rescue-cols,
+  .paid-form__form {
+    grid-template-columns: 1fr;
+  }
+
+  .timer-band__actions {
+    justify-content: stretch;
+  }
+
+  .timer-band__actions .btn {
+    width: 100%;
+  }
+
+  .rescue-cols__main {
+    grid-column: 1;
+  }
+
+  .step {
+    grid-template-columns: 2.25rem 64px minmax(0, 1fr);
+    align-items: start;
+    font-size: var(--fs-body);
+  }
+
+  .step__num {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  /* Phone: the clock is a slim bar pinned to the bottom edge while the
+     steps and form are on screen. */
+  .rescue-rail {
+    position: sticky;
+    inset: auto 0 0;
+    z-index: 5;
+  }
+
+  .rescue-rail__frame {
+    padding: 0;
+  }
+
+  /* Focus jumps never land under the pinned bar. */
+  :root:has(.rescue-rail) {
+    scroll-padding-bottom: 88px;
+  }
+
+  .timer-card {
+    position: static;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 2px 12px;
+    width: 100%;
+    padding: 10px var(--gutter);
+    box-shadow: 0 -2px 0 var(--ink);
+  }
+
+  /* The bar keeps only the time and the call; the stage line stays in the
+     page for screen readers. */
+  .timer-card__label,
+  .hour-bar,
+  .timer-card__hint {
+    display: none;
+  }
+
+  .timer-card__stage {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .timer-card__digits,
+  .timer-card__unknown {
+    grid-column: 1;
+    font-family: var(--text);
+    font-size: var(--fs-body);
+    font-weight: 800;
+    letter-spacing: 0;
+    line-height: 1.25;
+  }
+
+  .timer-card__call {
+    grid-column: 2;
+    grid-row: 1;
+    width: auto;
+    min-height: 52px;
+    padding-inline: 14px;
+  }
+
+  /* One call at a time: hidden (space kept, so the bar never jumps) while
+     the title band's own call button is on screen. */
+  .timer-card--hero-call .timer-card__call {
+    visibility: hidden;
+  }
+}
+
+/* Calm entrance on this page: a short fade and a small rise, staggered
+   once, then still. No motion when reduced motion is asked for (the global
+   .rise only hides under no-preference). */
+@media (prefers-reduced-motion: no-preference) {
+  .shell--paid .rise {
+    transition-duration: 380ms;
+  }
+
+  .shell--paid .rise:nth-child(1) {
+    transition-delay: 0ms;
+  }
+
+  .shell--paid .rise:nth-child(2) {
+    transition-delay: 60ms;
+  }
+
+  .shell--paid .rise:nth-child(3) {
+    transition-delay: 120ms;
+  }
+
+  .shell--paid .rise:nth-child(4) {
+    transition-delay: 180ms;
+  }
+
+  .shell--paid .rise:nth-child(n + 5) {
+    transition-delay: 220ms;
+  }
+
+  .reveal-ready .shell--paid .rise:not(.is-in) {
+    transform: translateY(10px);
+  }
+}

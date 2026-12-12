@@ -1,0 +1,155 @@
+/* Golden-hour scene on the paid page: the copper bowl sinks with the real
+   timer (RescueScene picks the drawn level from the elapsed minutes). */
+.scene-clip {
+  position: relative;
+  height: min(56.28vw, 64svh);
+  overflow: hidden;
+  background: var(--sky);
+}
+
+.scene--rescue {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-55%);
+}
+
+/* The basin box spans the water surface measured on rescue-plate.webp
+   (ellipse centre 49.03cqw, 78.07cqh; radii 7.875cqw, 1.33cqh) and reaches
+   up 7cqh so the bowl can stand above the water. Its mask is the water
+   ellipse plus a column above the waterline as wide as the bowl. */
+.basin {
+  --wl: 84%; /* waterline: ellipse centre inside the box */
+  left: 41.15cqw;
+  top: 71cqh;
+  width: 15.75cqw;
+  height: 8.41cqh;
+  mask-image:
+    radial-gradient(50% 15.8% at 50% var(--wl), #000 94%, transparent 100%),
+    linear-gradient(#000, #000);
+  mask-size:
+    100% 100%,
+    46% var(--wl);
+  mask-position:
+    0 0,
+    50% 0;
+  mask-repeat: no-repeat;
+}
+
+/* One frame of the bowl strip (186 x 168). Its waterline, where the bowl
+   sits in the water in every drawn level, is 61% down the frame; that line
+   sits on the basin's waterline (84% of the box, 7.06cqh). */
+.basin__float {
+  position: absolute;
+  left: 4.475cqw;
+  top: calc(7.06cqh - 0.61 * 6.8cqw * 168 / 186);
+  width: 6.8cqw;
+}
+
+/* The near half of the water, drawn over the bowl, hides what has sunk. */
+.basin__front {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--wl);
+  bottom: 0;
+  background: radial-gradient(
+    50% 100% at 50% 0,
+    rgb(184 208 232 / 0.92) 60%,
+    rgb(200 216 232 / 0.7) 100%
+  );
+  /* Edge mask: the water surface has no hard top line. */
+  mask-image: linear-gradient(transparent, #000 45%);
+}
+
+.person {
+  transform-origin: 50% 100%;
+}
+
+.scene > .person img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: auto;
+  height: 100%;
+}
+
+.person--rescue-elder {
+  left: 27cqw;
+  bottom: 18cqh;
+  height: 30cqh;
+  width: 15.3cqh;
+}
+
+.person--rescue-kid {
+  left: 34cqw;
+  bottom: 17cqh;
+  height: 21cqh;
+  width: 7.8cqh;
+}
+
+.packet-prop {
+  left: 8.5cqw;
+  top: 66.5cqh;
+  width: 11cqw;
+  opacity: 0;
+  transform: translateY(-6cqh);
+  transition:
+    opacity 0.5s ease,
+    transform 0.6s var(--ease);
+}
+
+.packet-prop.is-ready {
+  opacity: 1;
+  transform: none;
+}
+
+.seal-prop {
+  left: 13cqw;
+  top: 66cqh;
+  width: 2.6cqw;
+  opacity: 0;
+  transform: scale(2.4);
+  transition:
+    opacity 0.3s ease 0.5s,
+    transform 0.4s var(--ease) 0.5s;
+}
+
+.seal-prop.is-ready {
+  opacity: 1;
+  transform: none;
+}
+
+/* The hoarding on the house at the right of the plate carries ikat cloth, the
+   same Odisha weave as the footer band, as its own layer. The box is the
+   board's cream face measured on rescue-plate.webp (x 2783 to 3081, y 988 to
+   1084 of 3200 x 1801). */
+.board-art {
+  left: 86.97cqw;
+  top: 54.86cqh;
+  width: 9.31cqw;
+  height: 5.33cqh;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.board-art__cloth {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(100% + 5.33cqh * 1.5);
+  background:
+    url("/_next/image?url=%2Fart%2Fikat-band.webp&w=256&q=75") left center /
+    auto 100% repeat-x;
+}
+
+/* One tile is 1.5 times the board's height wide, so the loop never jumps. */
+@media (prefers-reduced-motion: no-preference) {
+  .board-art__cloth {
+    animation: cloth-drift 48s linear infinite;
+  }
+}
+
+@keyframes cloth-drift {
+  to {
+    transform: translateX(calc(-1 * 5.33cqh * 1.5));
+  }
+}

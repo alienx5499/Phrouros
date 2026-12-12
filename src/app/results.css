@@ -1,0 +1,187 @@
+/* Raw beside masked: what stayed on the phone, what left it. */
+.results > section {
+  padding-block: clamp(72px, 8vw, 140px);
+}
+
+.mask-panel {
+  background: var(--leaf);
+}
+
+.mask-panel__title {
+  max-width: 22em;
+}
+
+.mask-panel__head,
+.mask-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.mask-panel__head {
+  margin-top: 40px;
+  margin-bottom: 8px;
+  font-size: var(--fs-lead);
+  font-weight: 800;
+}
+
+.mask-panel__rows {
+  display: grid;
+  gap: 8px;
+}
+
+.mask-row__cell {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  min-width: 0;
+  padding: 18px 22px;
+  font-size: var(--fs-body);
+}
+
+.mask-row__cell--raw {
+  background: var(--card);
+}
+
+.mask-row__cell--masked {
+  background: var(--sky);
+}
+
+.mask-row__label {
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.mask-chip {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 10px 2px 24px;
+  font-weight: 700;
+  background-repeat: no-repeat;
+}
+
+.mask-chip--device {
+  background:
+    var(--ink) url("/_next/image?url=%2Fart%2Fikat-band.webp&w=256&q=75") left
+    center / 14px 100% no-repeat;
+  color: var(--card);
+}
+
+.mask-chip--prune {
+  background:
+    var(--ochre) url("/_next/image?url=%2Fart%2Fikat-band.webp&w=256&q=75") left
+    center / 14px 100% no-repeat;
+  color: var(--on-ochre);
+}
+
+@media (max-width: 640px) {
+  .mask-panel__head {
+    display: none;
+  }
+
+  .mask-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+/* The complaint packet as a sheet with the ikat bundle beside it. */
+.packet {
+  background: var(--card);
+}
+
+.packet__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(32px, 5vw, 96px);
+}
+
+.packet__head {
+  display: grid;
+  gap: 18px;
+  align-content: start;
+}
+
+.packet__art {
+  width: min(360px, 80%);
+  height: auto;
+  margin-top: 16px;
+}
+
+.packet__sheet {
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+  padding: clamp(22px, 3vw, 44px);
+  background: var(--leaf);
+}
+
+.packet__category {
+  font-size: var(--fs-lead);
+}
+
+.packet__summary {
+  padding: 18px 20px;
+  background: var(--card);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.packet__hash {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .packet__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Family share on the dusty blue of the art's sky and water. */
+.share {
+  background: var(--tint-share);
+}
+
+.share__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: clamp(28px, 5vw, 96px);
+  align-items: center;
+}
+
+.share__head {
+  display: grid;
+  gap: 18px;
+}
+
+.share__packet {
+  width: min(220px, 60%);
+}
+
+.share__result {
+  display: grid;
+  gap: 20px;
+}
+
+.share__words {
+  padding: 18px 22px;
+  background: var(--card);
+  font-family: var(--latin);
+  font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.35;
+  word-spacing: 0.3em;
+}
+
+@media (max-width: 900px) {
+  .share__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .share__action .btn {
+    width: 100%;
+  }
+}
