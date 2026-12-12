@@ -66,7 +66,7 @@ The 9,213 India-linked rows from [Smishing-Dataset-IMC25](https://github.com/rep
 
 | Run | Split / Sample | Recall (flagged suspicious) | Mapped scam-type match | Notes |
 | --- | --- | ---: | ---: | --- |
-| Offline rules (`bun run eval:imc25`) | IMC25 test (4,607 rows) | 76.23% (3,512 / 4,607) | 66.59% (2,354 / 3,535) | Before dev tuning: 51.12% recall, 46.34% type match |
+| Offline rules (`bun run eval:imc25`) | IMC25 test (4,607 rows) | 76.41% (3,520 / 4,607) | 66.96% (2,367 / 3,535) | Before dev tuning: 51.12% recall, 46.34% type match |
 | Full pipeline with Prune (capped at 300 calls) | IMC25 test sample (300 rows, seed `20250401`) | 78.67% (236 / 300) | 64.29% (144 / 224) | 157 Prune calls made (24 succeeded, 133 degraded gracefully to local rules) |
 
 ## Setup and tests
