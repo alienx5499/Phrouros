@@ -11,7 +11,7 @@
 
 <p align="center">Check a suspicious SMS, WhatsApp message or call in Odia, and if you already paid, act inside the first hour.</p>
 
-<p align="center"><a href="https://phrouros.0xprabal.com">Live site</a> · <a href="https://youtu.be/VIDEO_ID">Video</a> · <a href="https://getargosx.com/r/vvojgmjo">Security report</a> · <a href="https://github.com/alienx5499/Phrouros">Repo</a></p>
+<p align="center"><a href="https://phrouros.0xprabal.com">Live site</a> · <a href="https://youtu.be/XdKgZLP9TAw">Video</a> · <a href="https://getargosx.com/r/vvojgmjo">Security report</a> · <a href="https://github.com/alienx5499/Phrouros">Repo</a></p>
 
 <p align="center"><a href="https://github.com/alienx5499/Phrouros/actions/workflows/ci.yml"><img src="https://github.com/alienx5499/Phrouros/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
@@ -26,11 +26,11 @@ Built for HackOdisha 6.0.
 - Live site: https://phrouros.0xprabal.com
 - Security report (ArgosX, 100/100): https://getargosx.com/r/vvojgmjo
 - Repo: https://github.com/alienx5499/Phrouros
-- Video (M:SS): https://youtu.be/VIDEO_ID
+- Video (2:58): https://youtu.be/XdKgZLP9TAw
 
-<!-- GITHUB_VIDEO_URL -->
+https://github.com/user-attachments/assets/9ba71bb2-9805-4761-93c5-ba596d807deb
 
-Video chapters: [0:00](https://youtu.be/VIDEO_ID?t=0) the problem · [0:00](https://youtu.be/VIDEO_ID?t=0) checking a message · [0:00](https://youtu.be/VIDEO_ID?t=0) checking a call · [0:00](https://youtu.be/VIDEO_ID?t=0) "I already paid" and the complaint packet · [0:00](https://youtu.be/VIDEO_ID?t=0) the family share · [0:00](https://youtu.be/VIDEO_ID?t=0) how it is built
+Video chapters: [0:00](https://youtu.be/XdKgZLP9TAw?t=0) the problem · [0:54](https://youtu.be/XdKgZLP9TAw?t=54) checking a message · [1:14](https://youtu.be/XdKgZLP9TAw?t=74) checking a call · [1:32](https://youtu.be/XdKgZLP9TAw?t=92) "I already paid" and the complaint packet · [2:09](https://youtu.be/XdKgZLP9TAw?t=129) the family share · [2:40](https://youtu.be/XdKgZLP9TAw?t=160) how it is built
 
 Phrouros is a free helper, not an official service. It never says a message is safe, and it does not file a complaint for you.
 
@@ -49,7 +49,7 @@ Phrouros is a free helper, not an official service. It never says a message is s
 
 No login and no key are needed. Odia is the default language; the button at the top right switches to English.
 
-Video: [0:00](https://youtu.be/VIDEO_ID?t=0) the problem · [0:00](https://youtu.be/VIDEO_ID?t=0) a message verdict · [0:00](https://youtu.be/VIDEO_ID?t=0) a call verdict · [0:00](https://youtu.be/VIDEO_ID?t=0) the rescue timer and the masked packet · [0:00](https://youtu.be/VIDEO_ID?t=0) the family share
+Video: [0:00](https://youtu.be/XdKgZLP9TAw?t=0) the problem · [0:54](https://youtu.be/XdKgZLP9TAw?t=54) a message verdict · [1:14](https://youtu.be/XdKgZLP9TAw?t=74) a call verdict · [1:32](https://youtu.be/XdKgZLP9TAw?t=92) the rescue timer and the masked packet · [2:09](https://youtu.be/XdKgZLP9TAw?t=129) the family share
 
 <p align="center"><img src="docs/images/site-check-message.webp" alt="The Phrouros verdict page in Odia for a digital arrest message: a red banner, the scam name, why it is suspicious, four red flags, and the pasted message with the CBI, digital arrest, video call and tell no one phrases highlighted" width="900"></p>
 
