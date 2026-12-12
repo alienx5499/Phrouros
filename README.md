@@ -251,4 +251,4 @@ Prune, Gnani, Graphify, ArgosX, Gemini, Next.js, Vercel and Bun are trademarks o
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
