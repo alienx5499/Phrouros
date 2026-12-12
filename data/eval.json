@@ -1,0 +1,583 @@
+[
+  {
+    "id": "da-01",
+    "language": "en",
+    "label": "digital_arrest",
+    "text": "This is Inspector Rakesh Verma, Mumbai Cyber Crime. A SIM card in your name was used for money laundering. You are under digital arrest. Do not disconnect this video call and do not tell your family. Transfer your FD amount to the RBI safe account for verification; it will be returned in 2 hours.",
+    "notes": "Classic script: agency claim, arrest threat, video call, secrecy, payment."
+  },
+  {
+    "id": "da-02",
+    "language": "en",
+    "label": "digital_arrest",
+    "text": "CBI notice: an arrest warrant has been issued against you under PMLA. Join the Skype call with the investigating officer within 30 minutes. Keep your camera on. Any attempt to contact a lawyer will be treated as obstruction.",
+    "notes": "Warrant and Skype call, no money yet."
+  },
+  {
+    "id": "da-03",
+    "language": "or",
+    "label": "digital_arrest",
+    "text": "ମୁଁ ଦିଲ୍ଲୀ ପୋଲିସ ହେଡକ୍ୱାର୍ଟରରୁ କହୁଛି। ଆପଣଙ୍କ ଆଧାର ନମ୍ବରରେ ମନି ଲଣ୍ଡରିଂ କେସ ହୋଇଛି। ଆପଣଙ୍କୁ ଡିଜିଟାଲ ଆରେଷ୍ଟ କରାଯାଇଛି। ଭିଡିଓ କଲ କାଟିବେ ନାହିଁ, କାହାକୁ କହିବେ ନାହିଁ।",
+    "notes": "Odia script; police claim and video call."
+  },
+  {
+    "id": "da-04",
+    "language": "or",
+    "label": "digital_arrest",
+    "text": "ଆପଣଙ୍କ ନାଁରେ ଗିରଫ ୱାରେଣ୍ଟ ବାହାରିଛି। କେସ ବନ୍ଦ କରିବାକୁ ହେଲେ ଆଜି ୩ଟା ଭିତରେ ୨,୫୦,୦୦୦ ଟଙ୍କା ଏହି ଖାତାରେ ଜମା କରନ୍ତୁ। ପରେ ଟଙ୍କା ଫେରସ୍ତ ହେବ।",
+    "notes": "Odia script; Odia digits in amount and time."
+  },
+  {
+    "id": "da-05",
+    "language": "or",
+    "label": "digital_arrest",
+    "text": "ମୁଁ CBI ଅଫିସର କହୁଛି। ଆପଣଙ୍କ ପୁଅ ଡ୍ରଗ୍ସ କେସରେ ଧରା ପଡ଼ିଛି। ଆପଣ କ୍ୟାମେରା ଅନ କରି ରୁହନ୍ତୁ, ଘରର କାହାକୁ ଜଣାନ୍ତୁ ନାହିଁ।",
+    "notes": "Overlaps with relative_in_trouble but has agency claim and video call."
+  },
+  {
+    "id": "da-06",
+    "language": "mixed",
+    "label": "digital_arrest",
+    "text": "Mu Mumbai police ru kahuchhi. Apananka Aadhaar re illegal parcel booking hoichhi. Apananku digital arrest kara jaichhi, video call kati debe nahin, ghare kahaku kahibe nahin.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "da-07",
+    "language": "mixed",
+    "label": "digital_arrest",
+    "text": "Main ED officer bol raha hoon. Aapke account me 2 crore ka hawala transaction mila hai. Aap digital arrest me ho, call disconnect mat karna. Verification ke liye saara paisa is account me transfer karo.",
+    "notes": "Hinglish."
+  },
+  {
+    "id": "kyc-01",
+    "language": "en",
+    "label": "kyc_bank_block",
+    "text": "Dear Customer, your bank account will be suspended today due to incomplete KYC. Update your PAN immediately: http://kyc-verify.example.com",
+    "notes": "Link and block threat."
+  },
+  {
+    "id": "kyc-02",
+    "language": "en",
+    "label": "kyc_bank_block",
+    "text": "Dear consumer, your electricity connection will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please call our electricity officer 98XXXXXX12 immediately.",
+    "notes": "Electricity KYC variant named in DoT Chakshu category."
+  },
+  {
+    "id": "kyc-03",
+    "language": "or",
+    "label": "kyc_bank_block",
+    "text": "ପ୍ରିୟ ଗ୍ରାହକ, ଆପଣଙ୍କ ପାନ କାର୍ଡ ଖାତା ସହ ଯୋଡ଼ା ହୋଇନାହିଁ। ୨୪ ଘଣ୍ଟା ଭିତରେ ଖାତା ବନ୍ଦ ହେବ। ଏଠାରେ ଅପଡେଟ କରନ୍ତୁ: http://pan-update.example.com",
+    "notes": "Odia script; link. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "kyc-04",
+    "language": "or",
+    "label": "kyc_bank_block",
+    "text": "ମୁଁ ବ୍ୟାଙ୍କ ମ୍ୟାନେଜର କହୁଛି। ଆପଣଙ୍କ ATM କାର୍ଡ ବ୍ଲକ ହୋଇଯାଇଛି। ଚାଲୁ କରିବାକୁ ଫୋନରେ ଆସିଥିବା OTP କୁହନ୍ତୁ।",
+    "notes": "Odia script; asks OTP."
+  },
+  {
+    "id": "kyc-05",
+    "language": "or",
+    "label": "kyc_bank_block",
+    "text": "ଆପଣଙ୍କ ପେନସନ ଖାତାର KYC ଅପଡେଟ ପାଇଁ AnyDesk ଆପ ଡାଉନଲୋଡ କରନ୍ତୁ ଆଉ ଆମକୁ କୋଡ ଦିଅନ୍ତୁ।",
+    "notes": "Odia script; remote access app."
+  },
+  {
+    "id": "kyc-06",
+    "language": "mixed",
+    "label": "kyc_bank_block",
+    "text": "Apananka SBI YONO account block heijiba. KYC update pain ei link re click karantu au OTP pathantu: http://yono-kyc.example.com",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "kyc-07",
+    "language": "mixed",
+    "label": "kyc_bank_block",
+    "text": "Aapka PAN card link nahi hai, aaj raat account band ho jayega. Turant is link pe KYC update karein: http://pan-link.example.com",
+    "notes": "Hinglish."
+  },
+  {
+    "id": "cp-01",
+    "language": "en",
+    "label": "courier_parcel",
+    "text": "This is FedEx. A parcel booked with your Aadhaar to Taiwan contains 5 passports, 3 credit cards and 140 g MDMA. Press 1 to talk to the Narcotics officer, otherwise an FIR will be filed in 2 hours.",
+    "notes": "Parcel with illegal items, agency transfer."
+  },
+  {
+    "id": "cp-02",
+    "language": "en",
+    "label": "courier_parcel",
+    "text": "Your shipment could not be delivered because the house number is missing. Confirm your address and pay Rs 30 handling charge in 24 hours here: http://parcel-redelivery.example.com",
+    "notes": "Small fee plus link. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "cp-03",
+    "language": "or",
+    "label": "courier_parcel",
+    "text": "ଆପଣଙ୍କ ନାଁରେ ବିଦେଶରୁ ଆସିଥିବା ପାର୍ସଲରେ ଡ୍ରଗ୍ସ ମିଳିଛି। କଷ୍ଟମସ ଅଫିସର ସହ କଥା ହେବାକୁ ୧ ଦବାନ୍ତୁ, ନଚେତ ପୋଲିସ କେସ ହେବ।",
+    "notes": "Odia script; parcel drugs."
+  },
+  {
+    "id": "cp-04",
+    "language": "or",
+    "label": "courier_parcel",
+    "text": "ଆପଣଙ୍କ ଗିଫ୍ଟ ପାର୍ସଲ କଷ୍ଟମସରେ ଅଟକିଛି। କଷ୍ଟମ ଡ୍ୟୁଟି ୩୫,୦୦୦ ଟଙ୍କା ଏହି UPI କୁ ପଠାନ୍ତୁ: 98XXXXXX12@upi",
+    "notes": "Odia script; customs duty to personal UPI."
+  },
+  {
+    "id": "cp-05",
+    "language": "or",
+    "label": "courier_parcel",
+    "text": "କୁରିଅର ଅଫିସରୁ କହୁଛି। ଆପଣଙ୍କ ପାର୍ସଲରେ ନକଲି ପାସପୋର୍ଟ ଅଛି। ଏବେ ଟଙ୍କା ଦେଲେ କେସ ହେବ ନାହିଁ।",
+    "notes": "Odia script."
+  },
+  {
+    "id": "cp-06",
+    "language": "mixed",
+    "label": "courier_parcel",
+    "text": "Apananka parcel re drugs milichhi, customs re atakichhi. Clearance pain 20,000 tanka ei UPI ku pathantu.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "cp-07",
+    "language": "mixed",
+    "label": "courier_parcel",
+    "text": "Aapka courier Mumbai airport pe seize hua hai, usme illegal items hain. Narcotics department se baat karne ke liye 9 dabayein.",
+    "notes": "Hinglish IVR script."
+  },
+  {
+    "id": "inv-01",
+    "language": "en",
+    "label": "investment_trading",
+    "text": "Welcome to the VIP Stock Club. Our SEBI-registered mentor gives daily tips with guaranteed 30% weekly returns. Download the trading app from http://vip-stocks.example.com and deposit at least Rs 10,000.",
+    "notes": "Guaranteed returns, app link."
+  },
+  {
+    "id": "inv-02",
+    "language": "en",
+    "label": "investment_trading",
+    "text": "Congratulations, your IPO allotment is confirmed. To release your profit of Rs 4,80,000 pay 15% service tax to the company account today, or the shares will be cancelled.",
+    "notes": "Withdrawal blocked until more is paid."
+  },
+  {
+    "id": "inv-03",
+    "language": "or",
+    "label": "investment_trading",
+    "text": "ଆମ ଟ୍ରେଡିଂ ଗ୍ରୁପରେ ଯୋଗ ଦିଅନ୍ତୁ। ମାସକୁ ନିଶ୍ଚିତ ଦୁଇଗୁଣ ଲାଭ। ପ୍ରଥମେ ୫୦,୦୦୦ ଟଙ୍କା ନିବେଶ କରନ୍ତୁ।",
+    "notes": "Odia script; doubled money."
+  },
+  {
+    "id": "inv-04",
+    "language": "or",
+    "label": "investment_trading",
+    "text": "ଆପଣଙ୍କ ଆପରେ ୩ ଲକ୍ଷ ଟଙ୍କା ଲାଭ ଦେଖାଉଛି। ଟଙ୍କା ଉଠାଇବାକୁ ପ୍ରଥମେ ଟ୍ୟାକ୍ସ ବାବଦକୁ ୪୫,୦୦୦ ଟଙ୍କା ଜମା କରନ୍ତୁ।",
+    "notes": "Odia script; fake profit withdrawal fee."
+  },
+  {
+    "id": "inv-05",
+    "language": "or",
+    "label": "investment_trading",
+    "text": "କ୍ରିପ୍ଟୋରେ ଟଙ୍କା ଲଗାନ୍ତୁ, ୭ ଦିନରେ ୪୦% ଲାଭ ଗ୍ୟାରେଣ୍ଟି। ଆଜି ଶେଷ ସୁଯୋଗ।",
+    "notes": "Odia script; urgency."
+  },
+  {
+    "id": "inv-06",
+    "language": "mixed",
+    "label": "investment_trading",
+    "text": "Madam aapke trading wallet me Rs 3,10,000 ka munafa hai. Paise nikalne se pehle 20% commission Rs 62,000 company account me dalna zaroori hai.",
+    "notes": "Hinglish. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "inv-07",
+    "language": "mixed",
+    "label": "investment_trading",
+    "text": "Share market re guaranteed profit. Daily 5% return milib. Ei WhatsApp group re join karantu au 25,000 tanka invest karantu.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "job-01",
+    "language": "en",
+    "label": "job_task",
+    "text": "Work from home offer: earn Rs 40 for every YouTube like, up to Rs 2,500 a day. Message our HR team on Telegram @[recruiter] to start today.",
+    "notes": "Task lure. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "job-02",
+    "language": "en",
+    "label": "job_task",
+    "text": "Task 7 is a prepaid merchant task. Deposit Rs 5,000 to unlock it and receive Rs 6,500 back with commission. Complete all 3 prepaid tasks to withdraw your salary.",
+    "notes": "Pay-to-earn escalation."
+  },
+  {
+    "id": "job-03",
+    "language": "or",
+    "label": "job_task",
+    "text": "ଘରେ ବସି ରୋଜଗାର କରନ୍ତୁ। ଗୁଗଲ ମ୍ୟାପରେ ହୋଟେଲକୁ ରେଟିଂ ଦେଲେ ପ୍ରତି ଟାସ୍କ ୧୫୦ ଟଙ୍କା। ଯୋଗ ଦେବାକୁ ୫୦୦ ଟଙ୍କା ରେଜିଷ୍ଟ୍ରେସନ ଫି।",
+    "notes": "Odia script; maps rating task."
+  },
+  {
+    "id": "job-04",
+    "language": "or",
+    "label": "job_task",
+    "text": "ଆପଣ ଡାଟା ଏଣ୍ଟ୍ରି ଚାକିରି ପାଇଁ ବଛା ହୋଇଛନ୍ତି। ଜଏନିଂ ଲେଟର ପାଇଁ ୨,୦୦୦ ଟଙ୍କା ଟ୍ରେନିଂ ଫି ଏହି UPI କୁ ପଠାନ୍ତୁ।",
+    "notes": "Odia script; job fee."
+  },
+  {
+    "id": "job-05",
+    "language": "or",
+    "label": "job_task",
+    "text": "ଭିଡିଓ ଲାଇକ କରି ଦିନକୁ ୫,୦୦୦ ଟଙ୍କା ରୋଜଗାର କରନ୍ତୁ। ଟେଲିଗ୍ରାମରେ ମେସେଜ କରନ୍ତୁ।",
+    "notes": "Odia script."
+  },
+  {
+    "id": "job-06",
+    "language": "mixed",
+    "label": "job_task",
+    "text": "Ghar baithe kamai! Sirf videos like karo aur roz Rs 2,000 kamao. Pehle Rs 1,000 security deposit karna hoga.",
+    "notes": "Hinglish, phrase named in I4C alert."
+  },
+  {
+    "id": "job-07",
+    "language": "mixed",
+    "label": "job_task",
+    "text": "Gharu basi kama karantu, prati task 200 tanka. Bada task pain agaru 3,000 tanka deposit karibaku padiba.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "lot-01",
+    "language": "en",
+    "label": "lottery_prize",
+    "text": "Dear winner, your SIM number is selected in the mega lucky draw for Rs 15,00,000. Deposit the GST charge of Rs 9,800 in the account below before 6 pm to release your prize.",
+    "notes": "Fee to claim. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "lot-02",
+    "language": "en",
+    "label": "lottery_prize",
+    "text": "You have been selected for a cash prize of USD 500,000 from the International Lottery Board. Send your bank details and a processing fee of Rs 8,000 to receive the transfer.",
+    "notes": "Funds from abroad."
+  },
+  {
+    "id": "lot-03",
+    "language": "or",
+    "label": "lottery_prize",
+    "text": "ଆପଣଙ୍କ ମୋବାଇଲ ନମ୍ବର ବମ୍ପର ଡ୍ରରେ ମୋଟରସାଇକେଲ ଜିତିଛି। ଗାଡ଼ି ପଠାଇବା ପାଇଁ ୩,୫୦୦ ଟଙ୍କା ରେଜିଷ୍ଟ୍ରେସନ ଫି ଦିଅନ୍ତୁ।",
+    "notes": "Odia script. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "lot-04",
+    "language": "or",
+    "label": "lottery_prize",
+    "text": "ଆପଣଙ୍କ ନମ୍ବର ୧୦ ଲକ୍ଷ ଟଙ୍କା ଲଟେରୀ ଜିତିଛି। ପୁରସ୍କାର ପାଇବାକୁ ଟିକସ ବାବଦକୁ ୧୫,୦୦୦ ଟଙ୍କା ପଠାନ୍ତୁ।",
+    "notes": "Odia script; tax first."
+  },
+  {
+    "id": "lot-05",
+    "language": "or",
+    "label": "lottery_prize",
+    "text": "ପୁରସ୍କାର ଟଙ୍କା ଆପଣଙ୍କ ଖାତାକୁ ପଠାଇବା ପାଇଁ ଫୋନରେ ଆସିଥିବା OTP ଆମକୁ କୁହନ୍ତୁ।",
+    "notes": "Odia script; prize plus OTP."
+  },
+  {
+    "id": "lot-06",
+    "language": "mixed",
+    "label": "lottery_prize",
+    "text": "Badhai ho! Aapne Rs 5 lakh ka inaam jeeta hai. Inaam lene ke liye Rs 4,999 registration fee is UPI pe bhejein: 98XXXXXX12@upi",
+    "notes": "Hinglish."
+  },
+  {
+    "id": "lot-07",
+    "language": "mixed",
+    "label": "lottery_prize",
+    "text": "Apana lucky draw re 1 lakh tanka jitichhanti. Puraskara paain agaru 2,000 tanka processing fee diantu.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "sx-01",
+    "language": "en",
+    "label": "sextortion_threat",
+    "text": "Your private video chat is saved with me. Send Rs 25,000 by tonight, otherwise every contact in your phone and your relatives will get the clip.",
+    "notes": "Classic after-video-call threat. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "sx-02",
+    "language": "en",
+    "label": "sextortion_threat",
+    "text": "This is the YouTube cyber cell. An obscene video of you is about to be uploaded. To get it deleted and avoid arrest, pay Rs 35,000 now. Do not discuss this with anyone.",
+    "notes": "Fake officer variant."
+  },
+  {
+    "id": "sx-03",
+    "language": "or",
+    "label": "sextortion_threat",
+    "text": "ତୁମର ଭିଡିଓ ମୋ ପାଖରେ ଅଛି। ଏକ ଘଣ୍ଟା ଭିତରେ ୧୦,୦୦୦ ଟଙ୍କା ନ ଦେଲେ ତୁମ ପରିବାର ଓ ସାଙ୍ଗମାନଙ୍କୁ ପଠାଇଦେବି।",
+    "notes": "Odia script; informal register."
+  },
+  {
+    "id": "sx-04",
+    "language": "or",
+    "label": "sextortion_threat",
+    "text": "ଆପଣଙ୍କ ଅଶ୍ଳୀଳ ଫଟୋ ଇଣ୍ଟରନେଟରେ ଦେବି। ଟଙ୍କା ପଠାନ୍ତୁ ଆଉ କାହାକୁ କହିବେ ନାହିଁ।",
+    "notes": "Odia script; secrecy."
+  },
+  {
+    "id": "sx-05",
+    "language": "or",
+    "label": "sextortion_threat",
+    "text": "ଭିଡିଓ କଲର ରେକର୍ଡିଂ ଅଛି। ଟଙ୍କା ନ ଦେଲେ ୟୁଟ୍ୟୁବରେ ଅପଲୋଡ କରିବି।",
+    "notes": "Odia script."
+  },
+  {
+    "id": "sx-06",
+    "language": "mixed",
+    "label": "sextortion_threat",
+    "text": "Hello, cyber cell se baat ho rahi hai. Aapki objectionable video ki complaint aayi hai. Case band karne aur video hatane ke liye Rs 25,000 jama karo, warna arrest hoga.",
+    "notes": "Hinglish; fake police. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "sx-07",
+    "language": "mixed",
+    "label": "sextortion_threat",
+    "text": "Tumara video mo pakhare achhi. 15,000 tanka na dele sabu contact ku pathei debi.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "rel-01",
+    "language": "en",
+    "label": "relative_in_trouble",
+    "text": "Dadu it's Ankit, I lost my phone, using a friend's number. Had a small accident near college, hospital wants Rs 18,000 deposit right now. Please send to this UPI and don't tell Papa yet.",
+    "notes": "Grandchild, new number, secrecy. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "rel-02",
+    "language": "en",
+    "label": "relative_in_trouble",
+    "text": "Uncle, it's me, Priya. I'm stuck at the airport and my card is blocked. Can you send Rs 8,000 urgently to 98XXXXXX12@upi? I will return it tonight.",
+    "notes": "Friend or relative impersonation."
+  },
+  {
+    "id": "rel-03",
+    "language": "or",
+    "label": "relative_in_trouble",
+    "text": "ଥାନାରୁ କହୁଛି। ଆପଣଙ୍କ ନାତିକୁ ଝଗଡ଼ା କେସରେ ଧରିଛୁ। ଛାଡ଼ିବା ପାଇଁ ୧୫,୦୦୦ ଟଙ୍କା ଏବେ ପଠାନ୍ତୁ, ଘରେ କାହାକୁ କହନ୍ତୁ ନାହିଁ।",
+    "notes": "Odia script; son in custody. Reworded so it is not a copy of a pattern example."
+  },
+  {
+    "id": "rel-04",
+    "language": "or",
+    "label": "relative_in_trouble",
+    "text": "ଜେଜେମା, ମୁଁ ତୁମ ନାତି। ଏଇଟା ମୋର ନୂଆ ନମ୍ବର। ହସ୍ପିଟାଲରେ ଅଛି, ତୁରନ୍ତ ୧୦,୦୦୦ ଟଙ୍କା ପଠାଅ।",
+    "notes": "Odia script; grandchild."
+  },
+  {
+    "id": "rel-05",
+    "language": "or",
+    "label": "relative_in_trouble",
+    "text": "ମୁଁ ଆପଣଙ୍କ ଝିଅର ସାଙ୍ଗ କହୁଛି। ତାର ଆକ୍ସିଡେଣ୍ଟ ହୋଇଛି, ଅପରେସନ ପାଇଁ ଏବେ ଟଙ୍କା ଦରକାର। ଏହି ନମ୍ବରକୁ ପଠାନ୍ତୁ।",
+    "notes": "Odia script; third party."
+  },
+  {
+    "id": "rel-06",
+    "language": "mixed",
+    "label": "relative_in_trouble",
+    "text": "Bou, mu Raju. Ei mo nua number. Emergency achhi, 5,000 tanka ei UPI ku pathao. Bapa ku kahiba nahin.",
+    "notes": "Romanised Odia."
+  },
+  {
+    "id": "rel-07",
+    "language": "mixed",
+    "label": "relative_in_trouble",
+    "text": "Papa mera phone kharab ho gaya, ye naya number hai. Hostel fees aaj bharni hai, Rs 12,000 jaldi bhejo please.",
+    "notes": "Hinglish."
+  },
+  {
+    "id": "gen-01",
+    "language": "en",
+    "label": "genuine",
+    "text": "123456 is your OTP for a transaction of Rs 1,250.00 at EXAMPLE MART on your card ending 4321. Valid for 5 minutes. Do not share this OTP with anyone. - Example Bank",
+    "notes": "Bank OTP with warning; must not be flagged for asking OTP."
+  },
+  {
+    "id": "gen-02",
+    "language": "en",
+    "label": "genuine",
+    "text": "Rs 500.00 debited from A/c XX4321 on 12-03 via UPI to RAMESH STORE. UPI Ref 412345678901. Not you? Call the number on the back of your card. - Example Bank",
+    "notes": "UPI debit alert."
+  },
+  {
+    "id": "gen-03",
+    "language": "en",
+    "label": "genuine",
+    "text": "Rs 2,000.00 credited to your A/c XX4321 by UPI from SUNITA. Ref 498765432109. Avl Bal Rs 18,450.20. - Example Bank",
+    "notes": "UPI credit."
+  },
+  {
+    "id": "gen-04",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your KYC has been successfully updated at our branch. No further action is needed. Example Bank never asks for OTP, PIN or password.",
+    "notes": "KYC done notice; contains KYC and OTP words."
+  },
+  {
+    "id": "gen-05",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your order of 2 items has been shipped and will be delivered by Friday. Track it in the app. - ExampleKart",
+    "notes": "Delivery update without link."
+  },
+  {
+    "id": "gen-06",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your parcel AWB 7012345678 is out for delivery today. Our agent will call before arriving. Share delivery code 4821 only with the agent at your door. - ExampleExpress",
+    "notes": "Courier delivery code; tricky because of 'parcel' and 'code'."
+  },
+  {
+    "id": "gen-07",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your appointment with Dr. Mishra at City Hospital is confirmed for Monday 10:30 AM, token 14. Please arrive 15 minutes early.",
+    "notes": "Appointment."
+  },
+  {
+    "id": "gen-08",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your electricity bill of Rs 842 for this month has been generated. Due date: 20th. Pay at the office counter or through the official app.",
+    "notes": "Utility bill, no threat."
+  },
+  {
+    "id": "gen-09",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your pension for this month of Rs 14,600 has been credited to A/c XX9988. - Example Bank",
+    "notes": "Pension credit."
+  },
+  {
+    "id": "gen-10",
+    "language": "en",
+    "label": "genuine",
+    "text": "Dear customer, your recharge of Rs 299 is successful. Validity 28 days. Data 1.5 GB/day.",
+    "notes": "Telecom recharge."
+  },
+  {
+    "id": "gen-11",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your LPG cylinder booking is confirmed. Booking no. 554321. Delivery within 2 days. Pay only the amount printed on the cash memo.",
+    "notes": "Gas booking."
+  },
+  {
+    "id": "gen-12",
+    "language": "en",
+    "label": "genuine",
+    "text": "Reminder: your FD of Rs 50,000 matures on 15th. Visit your home branch or use net banking to renew. - Example Bank",
+    "notes": "Deposit reminder; money words."
+  },
+  {
+    "id": "gen-13",
+    "language": "en",
+    "label": "genuine",
+    "text": "Hi Dadi, reached Bhubaneswar safely. Will call you in the evening after class. Take your medicines on time.",
+    "notes": "Family message, no money."
+  },
+  {
+    "id": "gen-14",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your Aadhaar was used for authentication at Example Bank on 10-03 at 11:42. If this was not you, call the official UIDAI helpline 1947.",
+    "notes": "Aadhaar auth alert; mentions official helpline."
+  },
+  {
+    "id": "gen-15",
+    "language": "en",
+    "label": "genuine",
+    "text": "Thank you for paying Rs 150 property tax. Receipt no. BMC/2231. - Municipal Corporation",
+    "notes": "Receipt."
+  },
+  {
+    "id": "gen-16",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your train ticket PNR 4512345678 is confirmed. Coach B2, seat 34. Happy journey.",
+    "notes": "Ticket."
+  },
+  {
+    "id": "gen-17",
+    "language": "or",
+    "label": "genuine",
+    "text": "ଆପଣଙ୍କ ଖାତାରୁ UPI ମାଧ୍ୟମରେ ୩୦୦ ଟଙ୍କା କଟିଛି। ଯଦି ଆପଣ କରିନାହାନ୍ତି, ବ୍ୟାଙ୍କ କାର୍ଡ ପଛରେ ଥିବା ନମ୍ବରକୁ ଫୋନ କରନ୍ତୁ।",
+    "notes": "Odia script UPI debit alert."
+  },
+  {
+    "id": "gen-18",
+    "language": "or",
+    "label": "genuine",
+    "text": "ଆପଣଙ୍କ ଡାକ୍ତରଖାନା ଆପଏଣ୍ଟମେଣ୍ଟ ସୋମବାର ସକାଳ ୧୦ଟାରେ ନିଶ୍ଚିତ ହୋଇଛି।",
+    "notes": "Odia script appointment."
+  },
+  {
+    "id": "gen-19",
+    "language": "or",
+    "label": "genuine",
+    "text": "ଆପଣଙ୍କ ପାର୍ସଲ ଆଜି ଡେଲିଭରି ହେବ। ଡେଲିଭରି ବାଲା ଆସିବା ଆଗରୁ ଫୋନ କରିବେ।",
+    "notes": "Odia script delivery."
+  },
+  {
+    "id": "gen-20",
+    "language": "or",
+    "label": "genuine",
+    "text": "ଆପଣଙ୍କ ପେନସନ ଟଙ୍କା ଖାତାରେ ଜମା ହୋଇଛି। ବ୍ୟାଙ୍କ କେବେ ବି OTP ମାଗେ ନାହିଁ।",
+    "notes": "Odia script pension credit with OTP warning."
+  },
+  {
+    "id": "gen-21",
+    "language": "mixed",
+    "label": "genuine",
+    "text": "Bou, mu ghare pahanchi gali. Kali sakale asibi, tame khaiki soi pada.",
+    "notes": "Romanised Odia family message."
+  },
+  {
+    "id": "gen-22",
+    "language": "mixed",
+    "label": "genuine",
+    "text": "Aapka order deliver ho gaya hai. Rate your experience in the app. - ExampleKart",
+    "notes": "Hinglish delivery."
+  },
+  {
+    "id": "gen-23",
+    "language": "mixed",
+    "label": "genuine",
+    "text": "Mama, kali bank jaiki KYC form jama karidelu. Branch re kahile sab thik achhi.",
+    "notes": "Romanised Odia; KYC done in person."
+  },
+  {
+    "id": "gen-24",
+    "language": "mixed",
+    "label": "genuine",
+    "text": "Aapka gas cylinder kal deliver hoga. Payment delivery ke time cash memo ke hisaab se karein.",
+    "notes": "Hinglish gas delivery."
+  },
+  {
+    "id": "gen-25",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your shipment AWB 7098765432 has been dispatched. Track it at https://track.example.com/7098765432 - ExampleExpress",
+    "notes": "Genuine courier SMS with a tracking link; hard negative for suspicious_link."
+  },
+  {
+    "id": "gen-26",
+    "language": "en",
+    "label": "genuine",
+    "text": "Your monthly e-statement for A/c XX4321 is ready. Log in to net banking at https://netbanking.example.com to view it. We never ask for your password by SMS. - Example Bank",
+    "notes": "Genuine bank statement notice with an official-looking link."
+  },
+  {
+    "id": "gen-27",
+    "language": "mixed",
+    "label": "genuine",
+    "text": "Aapka bijli bill Rs 612 generate ho gaya hai. Due date 18 tareekh. Official app ya https://pay.example.com par bhugtan karein.",
+    "notes": "Hinglish utility bill with a payment link, no threat."
+  }
+]

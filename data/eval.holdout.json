@@ -1,0 +1,226 @@
+[
+  {
+    "id": "ho-01",
+    "text": "Good afternoon madam. I am calling from Telecom Regulatory Authority. Your mobile number is being used for illegal advertising and 17 complaints are filed. I am transferring your call to Andheri police station. Officer will take your statement on Skype video. Please go to a closed room, do not cut the call and do not inform your family, this is a confidential national security matter.",
+    "language": "en",
+    "label": "digital_arrest",
+    "notes": "TRAI-then-police handoff script from MHA/I4C advisories; no money asked yet, no word 'arrest' or 'CBI'."
+  },
+  {
+    "id": "ho-02",
+    "text": "ନମସ୍କାର, ମୁଁ ମୁମ୍ବାଇ ସାଇବର ଥାନାରୁ ସବ ଇନସପେକ୍ଟର କହୁଛି। ଆପଣଙ୍କ ଆଧାର ନମ୍ବରରେ ଖୋଲାଯାଇଥିବା ଖାତାରେ ୬ କୋଟି ଟଙ୍କାର ହାୱାଲା କାରବାର ଧରାପଡିଛି। ଆପଣଙ୍କ ନାଁରେ ୱାରେଣ୍ଟ ବାହାରିଛି। ଯାଞ୍ଚ ଶେଷ ନହେବା ଯାଏଁ ଭିଡିଓ କଲରେ ରୁହନ୍ତୁ। ନିର୍ଦ୍ଦୋଷ ପ୍ରମାଣ ପାଇଁ ଆପଣଙ୍କ FD ଭାଙ୍ଗି ଟଙ୍କା ଆମ ସୁପରଭିଜନ ଖାତାକୁ ପଠାନ୍ତୁ, ଯାଞ୍ଚ ପରେ ଫେରସ୍ତ ମିଳିବ।",
+    "language": "or",
+    "label": "digital_arrest",
+    "notes": "Money laundering plus warrant plus 'supervision account' refund promise; Odia script."
+  },
+  {
+    "id": "ho-03",
+    "text": "Uncle ji main ED office Delhi se bol raha hoon. Aapke naam pe ek SIM aur bank account mila hai jo terror funding me use hua. Abhi aap humari custody me ho, video call band mat karna, camera on rakho. Kisi ko batana nahi, beta ko bhi nahi. Case se naam hatane ke liye RBI ke safe account me paisa transfer karna padega aaj hi.",
+    "language": "mixed",
+    "label": "digital_arrest",
+    "notes": "Hinglish ED terror-funding variant; 'custody' instead of 'digital arrest'."
+  },
+  {
+    "id": "ho-04",
+    "text": "SBI: Your YONO account is temporarily suspended due to PAN not linked. To reactivate, verify within 24 hrs at https://sbi-yono-pan.example.com else account will be permanently closed.",
+    "language": "en",
+    "label": "kyc_bank_block",
+    "notes": "PAN-link variant, short SMS style; no OTP request, only link plus deadline."
+  },
+  {
+    "id": "ho-05",
+    "text": "ପ୍ରିୟ ଗ୍ରାହକ, ଆପଣଙ୍କ ବିଦ୍ୟୁତ ସଂଯୋଗ ଆଜି ରାତି ୯:୩୦ରେ କାଟି ଦିଆଯିବ କାରଣ ଆପଣଙ୍କ ଗତ ମାସର ବିଲ ଅପଡେଟ ହୋଇନାହିଁ। ତୁରନ୍ତ ଆମ ବିଦ୍ୟୁତ ଅଫିସର ଙ୍କୁ 98XXXXXX45 ରେ କଲ କରନ୍ତୁ। ଧନ୍ୟବାଦ",
+    "language": "or",
+    "label": "kyc_bank_block",
+    "notes": "Electricity disconnection scam (Chakshu KYC/electricity category); asks to call a mobile number, no link. Hard pair with genuine electricity reminder ho-28."
+  },
+  {
+    "id": "ho-06",
+    "text": "Bhai mu bank ru kahuchi, apananka ATM card ra KYC sesa heigala, aji block heijiba. Mu jau SMS pathauchi sethire asiba 6 digit code ta mate kahantu, au Play Store ru AnyDesk app download kariba, mu nije update kari debi.",
+    "language": "mixed",
+    "label": "kyc_bank_block",
+    "notes": "Romanised Odia call script; OTP ask plus remote access app."
+  },
+  {
+    "id": "ho-07",
+    "text": "This is an automated call from FedEx. A parcel booked using your Aadhaar from Mumbai to Iran has been returned by customs. It contains 4 expired passports, 3 credit cards and 140 grams of MDMA. To speak with customer care press 9. Please note Narcotics department will register an FIR if you do not respond.",
+    "language": "en",
+    "label": "courier_parcel",
+    "notes": "Classic IVR FedEx script from MHA PIB release; destination and contents changed."
+  },
+  {
+    "id": "ho-08",
+    "text": "ଭାରତୀୟ ଡାକ: ଆପଣଙ୍କ ପାର୍ସଲ ଗୋଦାମରେ ପହଞ୍ଚିଛି କିନ୍ତୁ ଠିକଣା ଅସମ୍ପୂର୍ଣ୍ଣ ଥିବାରୁ ଡେଲିଭରି ହୋଇପାରିଲା ନାହିଁ। ୪୮ ଘଣ୍ଟା ଭିତରେ ଠିକଣା ଅପଡେଟ କରନ୍ତୁ, ନଚେତ ପାର୍ସଲ ଫେରିଯିବ: https://indpost-track.example.com/odisha",
+    "language": "or",
+    "label": "courier_parcel",
+    "notes": "India Post smishing in Odia; link plus deadline, no fee amount stated."
+  },
+  {
+    "id": "ho-09",
+    "text": "Hello sir, Kolkata airport customs se. Aapke naam se UK se ek gift parcel aaya hai, isme gold watch aur foreign currency hai. Custom duty Rs 38,500 abhi 98XXXXXX77@ybl pe bhejiye, warna parcel seize hoke money laundering ka case banega.",
+    "language": "mixed",
+    "label": "courier_parcel",
+    "notes": "Customs duty on a 'gift parcel' (CBIC advisory); overlaps with romance/gift scams."
+  },
+  {
+    "id": "ho-10",
+    "text": "Welcome to the Alpha Wealth Club. Our mentor's last 5 IPO picks gave 312% average returns. Members get institutional account access that is not available to retail investors. Seats close tonight. Download the trading app: https://alpha-institutional.example.com and add funds by NEFT to our company account to start.",
+    "language": "en",
+    "label": "investment_trading",
+    "notes": "'Institutional account' IPO scam per I4C advisory; no word 'guaranteed'."
+  },
+  {
+    "id": "ho-11",
+    "text": "ନମସ୍କାର, ଆମ ଗ୍ରୁପରେ ଯୋଗ ଦେଇଥିବାରୁ ଧନ୍ୟବାଦ। ଆମ ଷ୍ଟକ ବିଶେଷଜ୍ଞଙ୍କ ପରାମର୍ଶରେ ଲୋକେ ଗୋଟିଏ ମାସରେ ଟଙ୍କା ଦୁଇଗୁଣ କରୁଛନ୍ତି। କ୍ଷତି ହେବାର କୌଣସି ଭୟ ନାହିଁ। ୫୦୦୦ ଟଙ୍କାରୁ ଆରମ୍ଭ କରନ୍ତୁ, ଏହି UPI ରେ ପଠାନ୍ତୁ: 98XXXXXX03@paytm",
+    "language": "or",
+    "label": "investment_trading",
+    "notes": "Doubling money, 'no risk' framing; Odia script."
+  },
+  {
+    "id": "ho-12",
+    "text": "Aunty apana ra USDT wallet re 1,85,000 profit dekhauchi. Kintu withdraw pain account ku VIP level 3 upgrade kariba darkar, sethipain au 50,000 deposit karantu. Dui ghanta bhitare na kale profit freeze heijiba.",
+    "language": "mixed",
+    "label": "investment_trading",
+    "notes": "Romanised Odia crypto withdrawal-blocked stage; no link, no stock words."
+  },
+  {
+    "id": "ho-13",
+    "text": "Hi, I'm from a digital marketing agency. We need people to give 5 star ratings to restaurants on Google Maps. Rs 150 per review, paid instantly. You can do it on your phone in free time. Interested? Reply YES and I will add you to our Telegram team.",
+    "language": "en",
+    "label": "job_task",
+    "notes": "First-stage review-task hook; no fee asked yet, harder to catch."
+  },
+  {
+    "id": "ho-14",
+    "text": "ଆପଣ ଆଜିର ତିନିଟି ଟାସ୍କ ସଫଳତାର ସହ ଶେଷ କରିଛନ୍ତି। ପରବର୍ତ୍ତୀ ପ୍ରିପେଡ ଟାସ୍କ ପାଇଁ ୩,୦୦୦ ଟଙ୍କା ଜମା କରନ୍ତୁ, ୩୦ ମିନିଟରେ ୪,୨୦୦ ଟଙ୍କା ଫେରସ୍ତ ପାଇବେ। ଜମା ନ କଲେ ଆପଣଙ୍କ କମିଶନ ଅଟକି ରହିବ।",
+    "language": "or",
+    "label": "job_task",
+    "notes": "Prepaid task stage of the task scam; overlaps with investment wording."
+  },
+  {
+    "id": "ho-15",
+    "text": "Namaste, Railway me Group D ki direct bharti chal rahi hai, bina exam ke. Aapka beta select ho gaya hai. Medical aur document verification ke liye Rs 4,800 security deposit is number pe bhejiye 98XXXXXX61. Seat sirf kal tak hold hai.",
+    "language": "mixed",
+    "label": "job_task",
+    "notes": "Fake government job fee targeting a parent; Hinglish."
+  },
+  {
+    "id": "ho-16",
+    "text": "Dear Winner, your email ID has been selected in the International Coca Cola Promo draw and won GBP 850,000. To receive funds in your Indian bank account, send your name, address, account number and a courier charge of Rs 9,999 to the claims officer.",
+    "language": "en",
+    "label": "lottery_prize",
+    "notes": "Foreign promo lottery per RBI 'fictitious offers' caution; uses a brand name as scammers do."
+  },
+  {
+    "id": "ho-17",
+    "text": "ଅଭିନନ୍ଦନ! ଏକ ମୋବାଇଲ କମ୍ପାନୀର ବାର୍ଷିକ ଉତ୍ସବରେ ଆପଣଙ୍କ ସିମ ନମ୍ବର ୧୫ ଲକ୍ଷ ଟଙ୍କା ଜିତିଛି। ପୁରସ୍କାର ଟଙ୍କା ଆପଣଙ୍କ ଖାତାକୁ ପଠାଇବା ପାଇଁ ଆପଣଙ୍କ ଫୋନକୁ ଆସିଥିବା OTP କୁହନ୍ତୁ।",
+    "language": "or",
+    "label": "lottery_prize",
+    "notes": "Prize plus OTP request rather than a fee; overlaps with kyc OTP flag."
+  },
+  {
+    "id": "ho-18",
+    "text": "Mausi, KBC office ru call asithila, apana WhatsApp lucky draw re 25 lakh jitichhanti. Sethipain 1% income tax 25,000 aji jama karibaku padiba. Mu account number pathauchi.",
+    "language": "mixed",
+    "label": "lottery_prize",
+    "notes": "Romanised Odia KBC lottery relayed as if by a caller."
+  },
+  {
+    "id": "ho-19",
+    "text": "You think nobody saw? I have the full recording of what you did on the video call last night. Your wife's number, your son's number, your office group, all saved. Rs 25000 to the UPI below in 30 minutes and I delete everything. Block me and it goes viral.",
+    "language": "en",
+    "label": "sextortion_threat",
+    "notes": "Post video-call sextortion; no police impersonation."
+  },
+  {
+    "id": "ho-20",
+    "text": "ଆପଣଙ୍କ ଅଶ୍ଳୀଳ ଭିଡିଓ ଆମ ପାଖରେ ଅଛି। ଏହାକୁ ଆପଣଙ୍କ ଗାଁର ଲୋକଙ୍କୁ ଏବଂ ଫେସବୁକରେ ପଠାଇଦେବୁ। ଲଜ୍ଜାରୁ ବଞ୍ଚିବାକୁ ଚାହୁଁଛନ୍ତି ତେବେ ଆଜି ୧୦,୦୦୦ ଟଙ୍କା ପଠାନ୍ତୁ। କାହାକୁ ଜଣାଇଲେ ଫଳ ଭଲ ହେବନି।",
+    "language": "or",
+    "label": "sextortion_threat",
+    "notes": "Odia sextortion with secrecy threat."
+  },
+  {
+    "id": "ho-21",
+    "text": "Sir main YouTube cyber cell se officer bol raha hoon. Ek ladki ne aapke against complaint di hai, aapki private video humare paas hai aur kal subah upload hone wali hai. Video remove karwane ka charge Rs 52,000 hai, aur ladki ki family se settlement alag. Jaldi decide karo.",
+    "language": "mixed",
+    "label": "sextortion_threat",
+    "notes": "Fake 'YouTube officer' second stage; overlaps with digital_arrest police claim."
+  },
+  {
+    "id": "ho-22",
+    "text": "Grandpa its me, please don't be angry. I'm in Bengaluru police station, there was a fight and they are saying they will file case. Lawyer says Rs 40,000 can settle it now. Please send to this account and don't tell papa, he will kill me. My phone is with police, this is lawyer's number.",
+    "language": "en",
+    "label": "relative_in_trouble",
+    "notes": "Grandchild in custody, lawyer's number; informal punctuation."
+  },
+  {
+    "id": "ho-23",
+    "text": "ମାଉସୀ, ମୁଁ ତୁମ ଭଣଜା। ଏଇଟା ମୋ ନୂଆ ନମ୍ବର, ପୁରୁଣା ଫୋନ ଚୋରି ହୋଇଗଲା। ହଷ୍ଟେଲ ଫି ଆଜି ଶେଷ ଦିନ, ୧୨,୦୦୦ ଟଙ୍କା କମ ପଡୁଛି। ଏହି ନମ୍ବରକୁ PhonePe କରିଦିଅ, ଦୁଇ ଦିନରେ ଫେରାଇଦେବି। ମାଆକୁ କହିବନି ପ୍ଲିଜ।",
+    "language": "or",
+    "label": "relative_in_trouble",
+    "notes": "New-number nephew, hostel fee (non-emergency framing)."
+  },
+  {
+    "id": "ho-24",
+    "text": "Hello, apana ra jwain ra accident heichhi Cuttack highway re. Mu hospital ru kahuchi, operation pain turant 35,000 deposit lagiba. Ei QR re pay karantu, family ku pare janaiba, samaya nahi.",
+    "language": "mixed",
+    "label": "relative_in_trouble",
+    "notes": "Romanised Odia accident call from a supposed hospital (third party speaking)."
+  },
+  {
+    "id": "ho-25",
+    "text": "Dear Customer, INR 2,500.00 debited from A/c XX4521 on account of UPI/P2M/412345678901/GROCERY STORE. Avl Bal INR 18,342.10. If not done by you, call 1800XXXXXXX or SMS BLOCK to 9XXXXXXXXX. -Bank",
+    "language": "en",
+    "label": "genuine",
+    "notes": "Standard bank debit alert; includes 'if not done by you' fraud line and a block number."
+  },
+  {
+    "id": "ho-26",
+    "text": "482913 is your OTP for login to your net banking. Valid for 5 mins. Bank never asks for OTP over call, SMS or email. Do NOT share it with anyone.",
+    "language": "en",
+    "label": "genuine",
+    "notes": "OTP message with do-not-share footer; contains 'OTP' and 'net banking' words."
+  },
+  {
+    "id": "ho-27",
+    "text": "Your order with tracking ID SHPXXXXXX92 is out for delivery and will reach you by 7 PM. Delivery agent: 98XXXXXX20. Track: https://track.example.com/SHPXXXXXX92",
+    "language": "en",
+    "label": "genuine",
+    "notes": "Genuine courier update with link and phone; hard negative for courier_parcel."
+  },
+  {
+    "id": "ho-28",
+    "text": "ପ୍ରିୟ ଗ୍ରାହକ, କନଜ୍ୟୁମର ନମ୍ବର XXXXXX7731 ପାଇଁ ଚଳିତ ମାସର ବିଦ୍ୟୁତ ବିଲ ୧,୨୪୦ ଟଙ୍କା। ଶେଷ ତାରିଖ ପୂର୍ବରୁ ଅଫିସିଆଲ ଆପ କିମ୍ବା ନିକଟସ୍ଥ କ୍ୟାସ କାଉଣ୍ଟରରେ ଦେୟ ଦିଅନ୍ତୁ। ବିଳମ୍ବ ହେଲେ ଜରିମାନା ଲାଗିବ।",
+    "language": "or",
+    "label": "genuine",
+    "notes": "Electricity bill reminder in Odia; mentions late fee but no disconnection threat or personal number."
+  },
+  {
+    "id": "ho-29",
+    "text": "ଆପଣଙ୍କ ଖାତା XX8810 ରେ ୧,୦୦୦ ଟଙ୍କା ଜମା ହୋଇଛି। ଏହା ସରକାରୀ ଯୋଜନାର DBT ସହାୟତା। ବାଲାନ୍ସ ପାଇଁ ବ୍ୟାଙ୍କ ମିସ କଲ ନମ୍ବରରେ କଲ କରନ୍ତୁ। କୌଣସି ଅଫିସର ଏହି ଟଙ୍କା ପାଇଁ OTP ବା ଫି ମାଗିବେ ନାହିଁ।",
+    "language": "or",
+    "label": "genuine",
+    "notes": "Government scheme DBT credit; mentions OTP and fee in a warning sense."
+  },
+  {
+    "id": "ho-30",
+    "text": "ବୋଉ, ମୁଁ ପହଞ୍ଚିଗଲି। ଟ୍ରେନ ଟିକେ ଲେଟ ଥିଲା। ରାତିରେ ଭିଡିଓ କଲ କରିବି, ବାପାଙ୍କୁ ଔଷଧ ଖାଇବାକୁ ମନେ ପକାଇଦେବ।",
+    "language": "or",
+    "label": "genuine",
+    "notes": "Normal family message mentioning video call; hard negative for relative_in_trouble."
+  },
+  {
+    "id": "ho-31",
+    "text": "Nana, mu exam re pass kali! Result asigala, 82% asichhi. Sandhya re ghare asuchi, mithei rakhiba.",
+    "language": "mixed",
+    "label": "genuine",
+    "notes": "Romanised Odia grandchild good-news message; no money ask."
+  },
+  {
+    "id": "ho-32",
+    "text": "Aapka LPG cylinder booking confirm ho gaya hai, ref no. XXXXXX5521. Delivery 2 din me hogi. Delivery ke samay DAC code 4417 delivery person ko batayein.",
+    "language": "mixed",
+    "label": "genuine",
+    "notes": "Hinglish gas booking confirmation that legitimately asks to share a delivery code; hard negative for OTP-share flags."
+  }
+]
