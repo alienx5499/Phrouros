@@ -24,6 +24,14 @@ Older adults often receive these messages in English or mixed scripts under time
 3. **Complaint packet (`/paid`):** Builds a copyable and downloadable NCRP complaint packet (`category`, `subCategory`, summary, transaction details, evidence checklist, SHA-256 fingerprint, and Prune receipt footer) with raw vs masked fields shown side by side.
 4. **Encrypted family share (`/decrypt`):** Lets a victim lock the complaint packet in their browser with a 6-word passphrase (AES-256-GCM with PBKDF2-SHA256) and send the link or `.phrouros.json` file to a family member to unlock on their own device.
 
+## Check a call recording (Gnani)
+
+`POST /api/check-call` accepts up to 30 seconds (max 10 MB) of a suspicious phone call recording (`wav`, `mp3`, `ogg`, `flac`, `aac`, `m4a`, `webm`, `opus`), transcribes it with Gnani's `prisma-v3.0` Speech-to-Text API (`https://api.vachana.ai/stt/v3`), masks phone/account numbers, UPI IDs, and emails, and runs the same `checkMessage` scam check on the transcript.
+
+- **Languages supported:** Automatic detection (`indic-auto`) plus Hindi (`hi-IN`), Indian English (`en-IN`), Bengali (`bn-IN`), Gujarati (`gu-IN`), Kannada (`kn-IN`), Malayalam (`ml-IN`), Marathi (`mr-IN`), Punjabi (`pa-IN`), Tamil (`ta-IN`), and Telugu (`te-IN`).
+- **Odia limitation:** Gnani Speech-to-Text does not support Odia (`or-IN`) or Urdu yet. Callers speaking Hindi, English, or any of the 10 supported languages still receive the Phrouros scam verdict in Odia and English.
+- **Privacy:** Audio is kept in memory only, never written to disk or stored by Phrouros, and is sent to Gnani solely for transcription. When `GNANI_API_KEY` is unset, `/api/check-call` returns `503` while all other routes continue working offline.
+
 ## How Prune is used
 
 All server-side model and PII-shielding calls go through Prune (`https://api.withprune.com/v1/chat/completions`, model `gemini/gemini-3.5-flash-lite`) in `src/adapters/prune.ts`:
