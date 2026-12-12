@@ -1,0 +1,83 @@
+/* Site loader: covers the viewport from first paint (visible by default) and
+   fades out once the script marks it off. The lantern swings on its hook and
+   the flame flickers; both stay still under reduced motion. */
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--leaf);
+  /* Failsafe if the script never runs: hide after 7 s. */
+  animation: loader-failsafe 0s 7s forwards;
+}
+
+.site-loader[data-state="off"] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 250ms ease,
+    visibility 0s 250ms;
+}
+
+.loader-mark {
+  width: 80px;
+  height: auto;
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .loader-swing {
+    /* Hook point (where the stem meets the arm), relative to the viewBox origin. */
+    transform-origin: 2114px 877px;
+    animation: loader-swing 2.4s ease-in-out infinite alternate;
+  }
+
+  .loader-flame {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: loader-flicker 0.9s ease-in-out infinite alternate;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loader[data-state="off"] {
+    transition: none;
+  }
+}
+
+@keyframes loader-swing {
+  from {
+    transform: rotate(-4deg);
+  }
+
+  to {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes loader-flicker {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.92, 0.95);
+  }
+
+  40% {
+    opacity: 1;
+    transform: scale(1.05, 1.08);
+  }
+
+  100% {
+    opacity: 0.88;
+    transform: scale(0.97, 1);
+  }
+}
+
+@keyframes loader-failsafe {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}

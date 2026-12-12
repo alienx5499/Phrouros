@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { headers } from "next/headers";
 import type { ReactNode } from "react";
 import { LanguageProvider } from "@/ui/LanguageContext";
+import { SiteLoader, SiteLoaderScript } from "@/ui/SiteLoader";
 import "./globals.css";
 import "./controls.css";
 import "./header.css";
@@ -16,6 +17,7 @@ import "./help.css";
 import "./verdict.css";
 import "./form.css";
 import "./footer.css";
+import "./loader.css";
 
 // Page-only styles (paid, results, pages, rescue-scene) are imported by
 // their pages, so home does not carry them.
@@ -123,8 +125,15 @@ export default async function RootLayout({
         .map((font) => font.variable)
         .join(" ")}
     >
+      <head>
+        <noscript>
+          <style>{".site-loader{display:none}"}</style>
+        </noscript>
+      </head>
       <body>
+        <SiteLoader />
         <LanguageProvider>{children}</LanguageProvider>
+        <SiteLoaderScript nonce={nonce} />
       </body>
     </html>
   );
