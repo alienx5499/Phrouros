@@ -1,5 +1,5 @@
-import { CheckWorkspace } from "@/ui/CheckWorkspace";
+import { HomeWorkspace } from "@/ui/HomeWorkspace";
 
 export default function HomePage() {
-  return <CheckWorkspace />;
+  return <HomeWorkspace />;
 }
