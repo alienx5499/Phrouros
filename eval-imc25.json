@@ -1,0 +1,61 @@
+{
+  "dataset": "data/external/imc25/final_dataset_output.csv",
+  "split": "test",
+  "rulesOnly": true,
+  "totalIndiaRows": 4607,
+  "countsByMappedType": {
+    "kyc_bank_block": 3447,
+    "courier_parcel": 88,
+    "other": 1072
+  },
+  "countsByDatasetScamType": {
+    "banking": 3447,
+    "others": 481,
+    "government": 108,
+    "telecom": 348,
+    "spam": 132,
+    "delivery": 88,
+    "wrong number": 2,
+    "(empty)": 1
+  },
+  "countsByLanguage": {
+    "English": 4548,
+    "Gujarati": 2,
+    "Hindi": 41,
+    "Spanish": 2,
+    "Unknown": 3,
+    "Urdu": 1,
+    "unknown": 4,
+    "(empty)": 2,
+    "French": 1,
+    "Kannada": 1,
+    "Hebrew": 1,
+    "Indonesian": 1
+  },
+  "flaggedAsScam": 3520,
+  "markedSafe": 1087,
+  "recall": 0.7641,
+  "mappedRowsTotal": 3535,
+  "mappedTypeMatches": 2367,
+  "scamTypeMatchRate": 0.6696,
+  "byMappedType": {
+    "kyc_bank_block": {
+      "total": 3447,
+      "flaggedAsScam": 2884,
+      "markedSafe": 563,
+      "typeMatched": 2367
+    },
+    "courier_parcel": {
+      "total": 88,
+      "flaggedAsScam": 63,
+      "markedSafe": 25,
+      "typeMatched": 0
+    },
+    "other": {
+      "total": 1072,
+      "flaggedAsScam": 573,
+      "markedSafe": 499,
+      "typeMatched": 0
+    }
+  }
+}

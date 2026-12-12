@@ -1,0 +1,13 @@
+{
+  "sampleSize": 300,
+  "seed": 20250401,
+  "callsMade": 157,
+  "callsSucceeded": 24,
+  "callsFailed": 133,
+  "flaggedAsScam": 236,
+  "markedSafe": 64,
+  "recall": 0.7867,
+  "mappedRowsTotal": 224,
+  "mappedTypeMatches": 144,
+  "scamTypeMatchRate": 0.6429
+}
