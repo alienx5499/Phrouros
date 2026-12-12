@@ -19,8 +19,6 @@ describe("callAudio domain rules", () => {
       ["audio/flac", "flac"],
       ["audio/aac", "aac"],
       ["audio/mp4", "m4a"],
-      ["audio/webm", "webm"],
-      ["audio/opus", "opus"],
     ] as const) {
       const out = validateCallAudio({ sizeBytes: 1024, mimeType: mime });
       expect(out).toEqual({ ok: true, normalizedMime: mime, extension: ext });
@@ -32,19 +30,28 @@ describe("callAudio domain rules", () => {
       "flac",
       "aac",
       "m4a",
-      "webm",
-      "opus",
     ]);
   });
 
-  it("strips codec parameters from webm MIME types", () => {
+  it("rejects webm and opus, which Gnani refuses", () => {
+    const refused = { ok: false, reason: "unsupported_format", status: 400 };
     expect(
       validateCallAudio({
         sizeBytes: 2048,
         mimeType: "audio/webm;codecs=opus",
         filename: "call.webm",
       }),
-    ).toEqual({ ok: true, normalizedMime: "audio/webm", extension: "webm" });
+    ).toEqual(refused);
+    expect(
+      validateCallAudio({ sizeBytes: 512, mimeType: "audio/opus" }),
+    ).toEqual(refused);
+    expect(
+      validateCallAudio({
+        sizeBytes: 512,
+        mimeType: "application/octet-stream",
+        filename: "call.opus",
+      }),
+    ).toEqual(refused);
   });
 
   it("falls back to extension when MIME is generic octet-stream", () => {

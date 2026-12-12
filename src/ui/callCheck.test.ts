@@ -28,11 +28,11 @@ describe("fileProblem", () => {
     );
   });
 
-  it("sends unknown types to the WAV converter", () => {
-    expect(fileProblem({ name: "a.opus", type: "", size: 10 })).toBe(null);
+  it("sends webm, opus and unknown types to the WAV converter", () => {
+    expect(fileProblem({ name: "a.opus", type: "", size: 10 })).toBe("convert");
     expect(
       fileProblem({ name: "a.webm", type: "audio/webm;codecs=opus", size: 10 }),
-    ).toBe(null);
+    ).toBe("convert");
     expect(fileProblem({ name: "a.txt", type: "text/plain", size: 5 })).toBe(
       "convert",
     );

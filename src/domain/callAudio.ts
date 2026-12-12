@@ -11,8 +11,6 @@ export const CALL_ALLOWED_EXTENSIONS = [
   "flac",
   "aac",
   "m4a",
-  "webm",
-  "opus",
 ] as const;
 
 export type CallAudioExtension = (typeof CALL_ALLOWED_EXTENSIONS)[number];
@@ -31,9 +29,6 @@ const MIME_TO_EXTENSION: Record<string, CallAudioExtension> = {
   "audio/mp4": "m4a",
   "audio/x-m4a": "m4a",
   "audio/m4a": "m4a",
-  "audio/webm": "webm",
-  "video/webm": "webm",
-  "audio/opus": "opus",
 };
 
 const EXTENSION_TO_MIME: Record<CallAudioExtension, string> = {
@@ -43,8 +38,6 @@ const EXTENSION_TO_MIME: Record<CallAudioExtension, string> = {
   flac: "audio/flac",
   aac: "audio/aac",
   m4a: "audio/mp4",
-  webm: "audio/webm",
-  opus: "audio/opus",
 };
 
 export const CALL_LANGUAGES = [

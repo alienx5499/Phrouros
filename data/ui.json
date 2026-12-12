@@ -492,9 +492,9 @@
     "reviewed": false
   },
   "call.error.invalid_audio": {
-    "en": "Please upload a non-empty audio clip (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, or Opus).",
-    "or": "ଦୟାକରି ଏକ ସଠିକ୍ ଅଡିଓ ଫାଇଲ୍ (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, Opus) ଦିଅନ୍ତୁ।",
-    "orLatn": "Dayakari eka sathik audio file (WAV, MP3, OGG, FLAC, AAC, M4A, WebM, Opus) diantu.",
+    "en": "Please upload a non-empty audio clip (WAV, MP3, OGG, FLAC, AAC or M4A).",
+    "or": "ଦୟାକରି ଏକ ସଠିକ୍ ଅଡିଓ ଫାଇଲ୍ (WAV, MP3, OGG, FLAC, AAC, M4A) ଦିଅନ୍ତୁ।",
+    "orLatn": "Dayakari eka sathik audio file (WAV, MP3, OGG, FLAC, AAC, M4A) diantu.",
     "reviewed": false
   },
   "call.error.other": {

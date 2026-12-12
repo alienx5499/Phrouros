@@ -26,7 +26,7 @@ Older adults often receive these messages in English or mixed scripts under time
 
 ## Check a call recording (Gnani)
 
-`POST /api/check-call` accepts up to 30 seconds (max 10 MB) of a suspicious phone call recording (`wav`, `mp3`, `ogg`, `flac`, `aac`, `m4a`, `webm`, `opus`), transcribes it with Gnani's `prisma-v3.0` Speech-to-Text API (`https://api.vachana.ai/stt/v3`), masks phone/account numbers, UPI IDs, and emails, and runs the same `checkMessage` scam check on the transcript.
+`POST /api/check-call` accepts up to 30 seconds (max 10 MB) of a suspicious phone call recording (`wav`, `mp3`, `ogg`, `flac`, `aac`, `m4a`, the formats Gnani accepts), transcribes it with Gnani's `prisma-v3.0` Speech-to-Text API (`https://api.vachana.ai/stt/v3`), masks phone/account numbers, UPI IDs, and emails, and runs the same `checkMessage` scam check on the transcript. The browser converts every mic recording, and any picked `webm`, `opus` or other file it can decode, to 16 kHz mono 16-bit WAV (about 960 KB for 30 s) before upload, so Chrome and Firefox recordings work too.
 
 - **Languages supported:** Automatic detection (`indic-auto`) plus Hindi (`hi-IN`), Indian English (`en-IN`), Bengali (`bn-IN`), Gujarati (`gu-IN`), Kannada (`kn-IN`), Malayalam (`ml-IN`), Marathi (`mr-IN`), Punjabi (`pa-IN`), Tamil (`ta-IN`), and Telugu (`te-IN`).
 - **Odia limitation:** Gnani Speech-to-Text does not support Odia (`or-IN`) or Urdu yet. Callers speaking Hindi, English, or any of the 10 supported languages still receive the Phrouros scam verdict in Odia and English.

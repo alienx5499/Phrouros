@@ -80,6 +80,21 @@ describe("POST /api/check-call (offline, no real network)", () => {
     );
     expect(badMimeRes.status).toBe(400);
 
+    // Gnani refuses webm/opus; the browser must convert them to WAV first.
+    const webmForm = new FormData();
+    webmForm.append(
+      "audio",
+      new Blob([new Uint8Array([1, 2])], { type: "audio/webm;codecs=opus" }),
+      "call.webm",
+    );
+    const webmRes = await checkCallPost(
+      new Request("http://localhost/api/check-call", {
+        method: "POST",
+        body: webmForm,
+      }),
+    );
+    expect(webmRes.status).toBe(400);
+
     const badLangForm = new FormData();
     badLangForm.append(
       "audio",
