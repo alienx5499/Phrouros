@@ -9,498 +9,498 @@
     "en": "Lost money? Call now",
     "or": "ଟଙ୍କା ଗଲା? ଏବେ ଫୋନ୍ କରନ୍ତୁ",
     "orLatn": "Tanka gala? Ebe phon karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "action.check": {
     "en": "Check a message",
     "or": "ମେସେଜ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
     "orLatn": "Mesej janch karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "action.paid": {
     "en": "I already paid",
     "or": "ମୁଁ ଟଙ୍କା ପଠେଇ ଦେଲିଣି",
     "orLatn": "Mun tanka pathei delini",
-    "reviewed": false
+    "reviewed": true
   },
   "action.share": {
     "en": "Share with family",
     "or": "ପରିବାରକୁ ପଠାନ୍ତୁ",
     "orLatn": "Paribaraku pathantu",
-    "reviewed": false
+    "reviewed": true
   },
   "home.rule": {
     "en": "Phrouros never says a message is safe. Always check on the official number yourself.",
     "or": "ଫ୍ରୁରୋସ କେବେ କହେ ନାହିଁ ଯେ ମେସେଜ୍ ସୁରକ୍ଷିତ। ନିଜେ ଅଫିସିଆଲ୍ ନମ୍ବରରେ ଯାଞ୍ଚ କରନ୍ତୁ।",
     "orLatn": "Phrurosa kebe kahe nahin je mesej surakshita. Nije aphisial nambarare janch karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "home.stored": {
     "en": "Nothing you type is stored.",
     "or": "ଆପଣ ଲେଖିଥିବା କିଛି ସେଭ ହୁଏ ନାହିଁ।",
     "orLatn": "Apana lekhithiba kichhi save hue nahin.",
-    "reviewed": false
+    "reviewed": true
   },
   "nav.home": {
     "en": "Back to home",
     "or": "ମୂଳ ପୃଷ୍ଠାକୁ ଫେରନ୍ତୁ",
     "orLatn": "Mula prusthaku pherantu",
-    "reviewed": false
+    "reviewed": true
   },
   "review.note": {
     "en": "Odia text under review",
     "or": "ଓଡ଼ିଆ ଲେଖା ଯାଞ୍ଚ ଚାଲିଛି",
     "orLatn": "Odia lekha jancha chalichhi",
-    "reviewed": false
+    "reviewed": true
   },
   "check.label": {
     "en": "Type or paste the message, or what the caller said",
     "or": "ମେସେଜ୍ ବା ଫୋନ କଲରେ କ'ଣ କହିଲା, ଏଠାରେ ଲେଖନ୍ତୁ ବା ପେଷ୍ଟ କରନ୍ତୁ",
     "orLatn": "Mesej ba phone call re kana kahila, ethare lekhantu ba paste karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "check.hint": {
     "en": "Up to 4000 characters. Nothing is stored.",
     "or": "ସର୍ବାଧିକ 4000 ଅକ୍ଷର। କିଛି ସେଭ ହୁଏ ନାହିଁ।",
     "orLatn": "Sarbadhika 4000 akshara. Kichhi save hue nahin.",
-    "reviewed": false
+    "reviewed": true
   },
   "check.submit": {
     "en": "Check",
     "or": "ଯାଞ୍ଚ କରନ୍ତୁ",
     "orLatn": "Janch karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "check.busy": {
     "en": "Checking...",
     "or": "ଯାଞ୍ଚ ଚାଲିଛି...",
     "orLatn": "Janch chalichhi...",
-    "reviewed": false
+    "reviewed": true
   },
   "mic.speak": {
     "en": "Speak",
     "or": "କୁହନ୍ତୁ",
     "orLatn": "Kuhantu",
-    "reviewed": false
+    "reviewed": true
   },
   "mic.listening": {
     "en": "Listening... tap to stop",
     "or": "ଶୁଣୁଛି... ବନ୍ଦ କରନ୍ତୁ",
     "orLatn": "Shunuchhi... bandha karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "mic.unavailable": {
     "en": "Speaking is not available here. Please type.",
     "or": "ଏଠାରେ କହି ହେବ ନାହିଁ। ଦୟାକରି ଲେଖନ୍ତୁ।",
     "orLatn": "Ethare kahi heba nahin. Dayakari lekhantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "error.empty": {
     "en": "Please type or paste a message first.",
     "or": "ପ୍ରଥମେ ମେସେଜ୍ ଲେଖନ୍ତୁ ବା ପେଷ୍ଟ କରନ୍ତୁ।",
     "orLatn": "Prathame mesej lekhantu ba paste karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "error.long": {
     "en": "The message is too long. Please shorten it.",
     "or": "ମେସେଜ୍ ବହୁତ ଲମ୍ବା। ଛୋଟ କରନ୍ତୁ।",
     "orLatn": "Mesej bahut lamba. Chhota karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "error.busy": {
     "en": "Too many checks. Please wait a minute and try again.",
     "or": "ବହୁତ ଥର ଚେଷ୍ଟା ହେଲା। ଏକ ମିନିଟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
     "orLatn": "Bahut thara cheshta hela. Eka minute pare puni cheshta karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "error.other": {
     "en": "Something went wrong. Please try again.",
     "or": "କିଛି ଭୁଲ ହେଲା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
     "orLatn": "Kichhi bhula hela. Puni cheshta karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "verdict.suspicious": {
     "en": "Careful: this has signs of a scam",
     "or": "ସାବଧାନ! ଠକେଇର ଲକ୍ଷଣ ମିଳିଲା",
     "orLatn": "Sabadhana! Thakeira lakshana milila",
-    "reviewed": false
+    "reviewed": true
   },
   "verdict.none": {
     "en": "No known scam pattern found",
     "or": "କୌଣସି ଜଣାଶୁଣା ଠକେଇ ଲକ୍ଷଣ ମିଳିଲା ନାହିଁ",
     "orLatn": "Kaunasi janasuna thakei lakshana milila nahin",
-    "reviewed": false
+    "reviewed": true
   },
   "verdict.flags": {
     "en": "Warning signs",
     "or": "ବିପଦ ସଙ୍କେତ",
     "orLatn": "Bipada sanketa",
-    "reviewed": false
+    "reviewed": true
   },
   "verdict.message": {
     "en": "Your message",
     "or": "ଆପଣଙ୍କ ମେସେଜ୍",
     "orLatn": "Apananka mesej",
-    "reviewed": false
+    "reviewed": true
   },
   "verdict.again": {
     "en": "Check another message",
     "or": "ଆଉ ଏକ ମେସେଜ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
     "orLatn": "Au eka mesej janch karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "share.copied": {
     "en": "Copied. Paste it into a chat to send.",
     "or": "କପି ହେଲା। ଏବେ ପେଷ୍ଟ କରି ପଠାନ୍ତୁ।",
     "orLatn": "Copy hela. Ebe paste kari pathantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "share.failed": {
     "en": "Could not share. Please try again.",
     "or": "ପଠାଇ ହେଲା ନାହିଁ। ଆଉ ଥରେ ଚେଷ୍ଟା କରନ୍ତୁ।",
     "orLatn": "Pathai hela nahin. Au thare cheshta karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "audio.listen": {
     "en": "Listen",
     "or": "ଶୁଣନ୍ତୁ",
     "orLatn": "Shunantu",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.intro": {
     "en": "Call 1930 first. Then fill in what you know; leave the rest empty.",
     "or": "ପ୍ରଥମେ 1930କୁ ଫୋନ କରନ୍ତୁ। ତା' ପରେ ଏହି ବିବରଣୀ ଭରନ୍ତୁ। ଯାହା ଜାଣିନାହାନ୍ତି, ଖାଲି ଛାଡ଼ନ୍ତୁ।",
     "orLatn": "Prathame 1930 ku phone karantu. Ta pare ehi bibarani bharantu. Jaha janinahanti, khali chhadantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.amount": {
     "en": "How much did you pay?",
     "or": "କେତେ ଟଙ୍କା ଦେଲେ?",
     "orLatn": "Kete tanka dele?",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.when": {
     "en": "When did you pay?",
     "or": "କେବେ ଦେଲେ?",
     "orLatn": "Kebe dele?",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.unknownTime": {
     "en": "I don't know the time",
     "or": "ସମୟ ମନେ ନାହିଁ",
     "orLatn": "Samaya mane nahin",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.method": {
     "en": "How did you pay?",
     "or": "କିପରି ଦେଲେ?",
     "orLatn": "Kipari dele?",
-    "reviewed": false
+    "reviewed": true
   },
   "method.upi": {
     "en": "UPI",
     "or": "UPI",
     "orLatn": "UPI",
-    "reviewed": false
+    "reviewed": true
   },
   "method.card": {
     "en": "Card",
     "or": "କାର୍ଡ",
     "orLatn": "Card",
-    "reviewed": false
+    "reviewed": true
   },
   "method.bank_transfer": {
     "en": "Bank transfer",
     "or": "ବ୍ୟାଙ୍କ ଟ୍ରାନ୍ସଫର",
     "orLatn": "Bank transfer",
-    "reviewed": false
+    "reviewed": true
   },
   "method.other": {
     "en": "Other",
     "or": "ଅନ୍ୟ",
     "orLatn": "Anya",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.reference": {
     "en": "Transaction reference or UTR number",
     "or": "ଟ୍ରାଞ୍ଜାକସନ ରେଫରେନ୍ସ ବା UTR ନମ୍ବର",
     "orLatn": "Transaction reference ba UTR number",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.counterparty": {
     "en": "Scammer's number, UPI ID or account",
     "or": "ଠକର ଫୋନ ନମ୍ବର, UPI ID ବା ଖାତା",
     "orLatn": "Thakara phone number, UPI ID ba khata",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.error.busy": {
     "en": "Please try again in a minute. Call 1930 now.",
     "or": "ଏକ ମିନିଟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଏବେ 1930କୁ ଫୋନ କରନ୍ତୁ।",
     "orLatn": "Eka minute pare puni cheshta karantu. Ebe 1930 ku phone karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.error.other": {
     "en": "Please check the details and try again. Call 1930 now.",
     "or": "ବିବରଣୀ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ। ଏବେ 1930କୁ ଫୋନ କରନ୍ତୁ।",
     "orLatn": "Bibarani janch kari puni cheshta karantu. Ebe 1930 ku phone karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "paid.submit": {
     "en": "Start the rescue",
     "or": "ଉଦ୍ଧାର ଆରମ୍ଭ କରନ୍ତୁ",
     "orLatn": "Uddhara arambha karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "stage.call_now": {
     "en": "Call 1930 now",
     "or": "ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ",
     "orLatn": "Ebe hin 1930 ku phone karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "stage.still_worth_reporting": {
     "en": "Still worth reporting now",
     "or": "ଏବେ ବି ରିପୋର୍ଟ କରିବା ଲାଭଦାୟକ",
     "orLatn": "Ebe bi report kariba labhadayaka",
-    "reviewed": false
+    "reviewed": true
   },
   "stage.report_anyway": {
     "en": "Report it anyway",
     "or": "ତଥାପି ରିପୋର୍ଟ କରନ୍ତୁ",
     "orLatn": "Tathapi report karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "rescue.unknownTime": {
     "en": "Time unknown. Call 1930 now.",
     "or": "ସମୟ ଜଣା ନାହିଁ। ଏବେ ହିଁ 1930କୁ ଫୋନ କରନ୍ତୁ।",
     "orLatn": "Samaya jana nahin. Ebe hin 1930 ku phone karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "rescue.elapsed": {
     "en": "Time since you paid",
     "or": "ଟଙ୍କା ଦେବା ପରେ ବିତିଥିବା ସମୟ",
     "orLatn": "Tanka deba pare bitithiba samaya",
-    "reviewed": false
+    "reviewed": true
   },
   "rescue.packet": {
     "en": "Prepare the complaint details",
     "or": "ଅଭିଯୋଗର ବିବରଣୀ ପ୍ରସ୍ତୁତ କରନ୍ତୁ",
     "orLatn": "Abhijogara bibarani prastuta karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.title": {
     "en": "Complaint details",
     "or": "ଅଭିଯୋଗର ବିବରଣୀ",
     "orLatn": "Abhijogara bibarani",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.intro": {
     "en": "Copy this into cybercrime.gov.in yourself or with family. Phrouros does not file the complaint.",
     "or": "ଏହାକୁ cybercrime.gov.in ରେ ଆପଣ ବା ପରିବାର ନିଜେ ଭରନ୍ତୁ। Phrouros ଅଭିଯୋଗ ଦାଖଲ କରେ ନାହିଁ।",
     "orLatn": "Ehaku cybercrime.gov.in re apana ba paribara nije bharantu. Phrouros abhijoga dakhala kare nahin.",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.loading": {
     "en": "Preparing...",
     "or": "ପ୍ରସ୍ତୁତ ହେଉଛି...",
     "orLatn": "Prastuta heuchhi...",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.copy": {
     "en": "Copy",
     "or": "କପି କରନ୍ତୁ",
     "orLatn": "Copy karantu",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.download": {
     "en": "Download",
     "or": "ଡାଉନଲୋଡ",
     "orLatn": "Download",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.error": {
     "en": "Could not prepare the details. Please try again.",
     "or": "ବିବରଣୀ ପ୍ରସ୍ତୁତ ହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
     "orLatn": "Bibarani prastuta hela nahin. Puni cheshta karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "packet.empty": {
     "en": "Nothing to share yet. Check a message first, or fill in the details if you already paid.",
     "or": "ପଠାଇବାକୁ ଏବେ କିଛି ନାହିଁ। ପ୍ରଥମେ ଏକ ମେସେଜ୍ ଯାଞ୍ଚ କରନ୍ତୁ, ବା ଟଙ୍କା ଦେଇସାରିଥିଲେ ବିବରଣୀ ଭରନ୍ତୁ।",
     "orLatn": "Pathaibaku ebe kichhi nahin. Prathame eka mesej janch karantu, ba tanka deisarithile bibarani bharantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "about.title": {
     "en": "About Phrouros",
     "or": "Phrouros ବିଷୟରେ",
     "orLatn": "Phrouros bisayare",
-    "reviewed": false
+    "reviewed": true
   },
   "about.problem": {
     "en": "The problem",
     "or": "ସମସ୍ୟା",
     "orLatn": "Samasya",
-    "reviewed": false
+    "reviewed": true
   },
   "about.how": {
     "en": "How it works",
     "or": "ଏହା କିପରି କାମ କରେ",
     "orLatn": "Eha kipari kama kare",
-    "reviewed": false
+    "reviewed": true
   },
   "about.rules": {
     "en": "Rules it keeps",
     "or": "ସୁରକ୍ଷା ନିୟମ",
     "orLatn": "Suraksha niyama",
-    "reviewed": false
+    "reviewed": true
   },
   "about.sources": {
     "en": "Sources for each scam pattern",
     "or": "ଉତ୍ସ",
     "orLatn": "Utsa",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.claims_police_or_agency": {
     "en": "Says they are police or a government agency",
     "or": "ପୋଲିସ ବା ସରକାରୀ ଅଫିସ ବୋଲି କହୁଛି",
     "orLatn": "Police ba sarakari office boli kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.threatens_arrest": {
     "en": "Threatens arrest",
     "or": "ଗିରଫ କରିବା ଧମକ",
     "orLatn": "Giraf kariba dhamaka",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.stay_on_video_call": {
     "en": "Tells you to stay on a video call",
     "or": "ଭିଡିଓ କଲରେ ରହିବାକୁ କହୁଛି",
     "orLatn": "Video call re rahibaku kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.demands_secrecy": {
     "en": "Tells you to keep it secret",
     "or": "କାହାକୁ ନ କହିବାକୁ କହୁଛି",
     "orLatn": "Kahaku na kahibaku kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.asks_otp_pin_password": {
     "en": "Asks for OTP, PIN or password",
     "or": "OTP, PIN ବା ପାସୱାର୍ଡ ମାଗୁଛି",
     "orLatn": "OTP, PIN ba password maguchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.asks_remote_access_app": {
     "en": "Asks you to install a screen sharing app",
     "or": "ସ୍କ୍ରିନ ସେୟାର ଆପ ଇନଷ୍ଟଲ କରିବାକୁ କହୁଛି",
     "orLatn": "Screen share app install karibaku kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.urgent_deadline": {
     "en": "Rushes you with a deadline",
     "or": "ତରବର କରିବାକୁ ଚାପ ଦେଉଛି",
     "orLatn": "Tarabara karibaku chapa deuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.pay_to_personal_upi_or_account": {
     "en": "Asks for money to a personal UPI ID or account",
     "or": "ବ୍ୟକ୍ତିଗତ UPI ବା ଖାତାକୁ ଟଙ୍କା ମାଗୁଛି",
     "orLatn": "Byaktigata UPI ba khataku tanka maguchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.suspicious_link": {
     "en": "Has a suspicious link",
     "or": "ସନ୍ଦେହଜନକ ଲିଙ୍କ ଅଛି",
     "orLatn": "Sandehajanaka link achhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.kyc_or_account_block_threat": {
     "en": "Threatens to block your account or KYC",
     "or": "ଖାତା ବା KYC ବନ୍ଦ କରିବା ଧମକ",
     "orLatn": "Khata ba KYC bandha kariba dhamaka",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.parcel_illegal_items": {
     "en": "Says a parcel has illegal items",
     "or": "ପାର୍ସଲରେ ବେଆଇନ ଜିନିଷ ଅଛି ବୋଲି କହୁଛି",
     "orLatn": "Parcel re beaina jinisha achhi boli kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.guaranteed_high_returns": {
     "en": "Promises big, sure profits",
     "or": "ନିଶ୍ଚିତ ବଡ଼ ଲାଭର ପ୍ରତିଶ୍ରୁତି",
     "orLatn": "Nischita bada labhara pratishruti",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.pay_to_earn_task": {
     "en": "Asks you to pay first to earn",
     "or": "ରୋଜଗାର ପାଇଁ ଆଗରୁ ଟଙ୍କା ମାଗୁଛି",
     "orLatn": "Rojagar paain agaru tanka maguchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.fee_to_claim_prize": {
     "en": "Asks a fee to claim a prize",
     "or": "ପୁରସ୍କାର ପାଇଁ ଫି ମାଗୁଛି",
     "orLatn": "Puraskara paain fee maguchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.threatens_to_leak_images": {
     "en": "Threatens to share private pictures",
     "or": "ଫଟୋ ବା ଭିଡିଓ ବାହାର କରିଦେବା ଧମକ",
     "orLatn": "Photo ba video bahara karideba dhamaka",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.relative_emergency_money": {
     "en": "Says a relative urgently needs money",
     "or": "ପରିବାର ଲୋକଙ୍କ ପାଇଁ ଜରୁରୀ ଟଙ୍କା ମାଗୁଛି",
     "orLatn": "Paribara lokanka paain jaruri tanka maguchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "flag.new_number_claims_known_person": {
     "en": "A new number says it is someone you know",
     "or": "ନୂଆ ନମ୍ବରରୁ ଚିହ୍ନା ଲୋକ ବୋଲି କହୁଛି",
     "orLatn": "Nua number ru chinha loka boli kahuchhi",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.unauthorized": {
     "en": "Voice check service could not authenticate. Please try pasting the text instead.",
     "or": "ଭଏସ୍ ଯାଞ୍ଚ ସେବା କାମ କରୁନାହିଁ। ଦୟାକରି କଥାକୁ ଟାଇପ୍ କରି ଯାଞ୍ଚ କରନ୍ତୁ।",
     "orLatn": "Voice jancha seba kama karunahin. Dayakari kathaku type kari jancha karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.too_long": {
     "en": "The recording is too long. Please keep it under 30 seconds and 10 MB.",
     "or": "ରେକର୍ଡିଂ ବହୁତ ଲମ୍ବା। ଦୟାକରି 30 ସେକେଣ୍ଡ ଓ 10 MB ଭିତରେ ରଖନ୍ତୁ।",
     "orLatn": "Recording bahut lamba. Dayakari 30 second o 10 MB bhitare rakhantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.rate_limited": {
     "en": "Voice check is busy right now. Please wait a moment and try again.",
     "or": "ଭଏସ୍ ଯାଞ୍ଚ ଏବେ ବ୍ୟସ୍ତ ଅଛି। କିଛି ସମୟ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
     "orLatn": "Voice jancha ebe byasta achhi. Kichhi samaya pare puni cheshta karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.timeout": {
     "en": "Voice check took too long to respond. Please try a shorter clip or type what was said.",
     "or": "ଭଏସ୍ ଯାଞ୍ଚରେ ଅଧିକ ସମୟ ଲାଗିଲା। ଛୋଟ କ୍ଲିପ୍ ଦିଅନ୍ତୁ ବା କଥା ଲେଖି ଯାଞ୍ଚ କରନ୍ତୁ।",
     "orLatn": "Voice janchare adhika samaya lagila. Chhota clip diantu ba katha lekhi jancha karantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.unavailable": {
     "en": "Voice check not configured.",
     "or": "ଏହି ସର୍ଭରରେ ଭଏସ୍ ଯାଞ୍ଚ ସେବା ଉପଲବ୍ଧ ନାହିଁ।",
     "orLatn": "Ehi server re voice jancha seba upalabdha nahin.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.invalid_audio": {
     "en": "Please upload a non-empty audio clip (WAV, MP3, OGG, FLAC, AAC or M4A).",
     "or": "ଦୟାକରି ଏକ ସଠିକ୍ ଅଡିଓ ଫାଇଲ୍ (WAV, MP3, OGG, FLAC, AAC, M4A) ଦିଅନ୍ତୁ।",
     "orLatn": "Dayakari eka sathik audio file (WAV, MP3, OGG, FLAC, AAC, M4A) diantu.",
-    "reviewed": false
+    "reviewed": true
   },
   "call.error.other": {
     "en": "Could not transcribe the call recording. Please try again or type what was said.",
     "or": "କଲ୍ ରେକର୍ଡିଂ ପଢ଼ିହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ ବା କଥା ଲେଖନ୍ତୁ।",
     "orLatn": "Call recording padhihela nahin. Puni cheshta karantu ba katha lekhantu.",
-    "reviewed": false
+    "reviewed": true
   }
 }
