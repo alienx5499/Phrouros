@@ -1,3 +1,4 @@
+import type { CallLanguageCode } from "@/domain/callAudio";
 import type { LlmOpinion, ReceiptInfo } from "@/domain/types";
 
 export const PRUNE_VERIFY_URL = "https://www.withprune.com/verify";
@@ -27,3 +28,15 @@ export interface PiiShield {
   mask(text: string): Promise<PiiMaskResult>;
 }
 
+export interface SpeechTranscription {
+  transcript: string;
+  language: string;
+}
+
+export interface SpeechToText {
+  transcribe(
+    audio: Uint8Array,
+    mime: string,
+    languageCode?: CallLanguageCode,
+  ): Promise<SpeechTranscription>;
+}

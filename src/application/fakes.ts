@@ -4,6 +4,8 @@ import type {
   ModelClient,
   PiiMaskResult,
   PiiShield,
+  SpeechToText,
+  SpeechTranscription,
 } from "./ports";
 import { PRUNE_VERIFY_URL } from "./ports";
 
@@ -50,3 +52,26 @@ export class FakePiiShield implements PiiShield {
   }
 }
 
+export class FakeSpeechToText implements SpeechToText {
+  public calls = 0;
+  public lastMime: string | null = null;
+  public lastLanguage: string | undefined = undefined;
+
+  constructor(
+    private response: SpeechTranscription = {
+      transcript: "Your KYC will expire today, share your OTP.",
+      language: "en-IN",
+    },
+  ) {}
+
+  async transcribe(
+    _audio: Uint8Array,
+    mime: string,
+    languageCode?: import("@/domain/callAudio").CallLanguageCode,
+  ): Promise<SpeechTranscription> {
+    this.calls++;
+    this.lastMime = mime;
+    this.lastLanguage = languageCode;
+    return this.response;
+  }
+}
