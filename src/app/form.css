@@ -1,0 +1,217 @@
+/* Form parts used on the paid page: field errors and the bank picker. */
+.field-error {
+  display: flex;
+  gap: 8px;
+  color: var(--ochre);
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.field-error::before {
+  content: "!";
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.4em;
+  height: 1.4em;
+  border-radius: 50%;
+  background: var(--ochre);
+  color: var(--on-ochre);
+  font-size: 0.85em;
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--ochre);
+  box-shadow: inset 0 0 0 2px var(--ochre);
+}
+
+/* The bank and app picker. */
+.picker {
+  position: relative;
+}
+
+.picker__list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 6;
+  max-height: 340px;
+  overflow-y: auto;
+  border: 3px solid var(--ink);
+  border-radius: 2px;
+  background: var(--card);
+}
+
+.picker__list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.picker__group {
+  padding: 10px 16px 4px;
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.picker__opt {
+  display: grid;
+  gap: 2px;
+  min-height: 48px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.picker__opt[aria-selected="true"],
+.picker__opt:hover {
+  background: var(--sky);
+  box-shadow: inset 4px 0 0 var(--ochre);
+}
+
+.picker__opt--other {
+  border-top: 2px solid var(--leaf);
+  font-weight: 700;
+}
+
+.picker__sub {
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+}
+
+.mask-panel__note {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background: var(--card);
+  font-weight: 700;
+}
+
+/* Check a call recording: opens under the paste box on home. */
+.call-check,
+.call-panel {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  max-width: 720px;
+}
+
+.call-check {
+  margin-top: 16px;
+}
+
+.call-panel__status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.call-panel__left {
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.call-panel__live {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Live mic waveform while recording; decorative, the status line says it all. */
+.call-wave {
+  display: block;
+  flex: 1 1 220px;
+  min-width: 0;
+  max-width: 420px;
+  height: 64px;
+  border: 2px solid var(--ink);
+  border-radius: 2px;
+  background: var(--card);
+}
+
+.call-wave canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.call-panel__live {
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* The check and call pages: their own band, so home keeps room for the hero art. */
+.task-page {
+  padding-block: clamp(16px, 3.4vw, 56px) var(--section);
+  background: var(--sky);
+}
+
+.task-page__inner {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
+.task-page__inner > .lead {
+  max-width: 720px;
+}
+
+/* Message and Call as one segmented switch above the two panels. */
+.mode-tabs {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  border: 3px solid var(--ink);
+  border-radius: 2px;
+  background: var(--card);
+}
+
+.mode-tabs__tab {
+  min-width: 140px;
+  min-height: 52px;
+  padding: 8px 24px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mode-tabs__tab[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--card);
+}
+
+.task-page__panel {
+  max-width: 720px;
+}
+
+.task-page__panel[hidden] {
+  display: none;
+}
+
+/* A request is out: a turning ring on the button and a note under it. */
+.spinner {
+  flex: none;
+}
+
+.pending {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  padding: 12px 16px;
+  background: var(--card);
+  border-left: 6px solid var(--turmeric);
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .spinner {
+    animation: spin 0.9s linear infinite;
+  }
+}

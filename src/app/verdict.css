@@ -1,0 +1,248 @@
+/* Shared inner-page parts (sub heads, on-dark button), the verdict and the receipt. */
+.sub {
+  font-family: var(--heading);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  line-height: 1.3;
+  font-synthesis: none;
+}
+
+:lang(en) .sub {
+  font-weight: 400;
+}
+
+.btn--on-dark {
+  background: transparent;
+  color: var(--on-ochre);
+  border-color: var(--on-ochre);
+}
+
+.btn--on-dark:hover {
+  box-shadow: 4px 4px 0 var(--ink); /* taste-skill-ignore: hover state only */
+}
+
+/* Verdict: the finding on the left, the letter under the lens on the right. */
+.verdict {
+  padding-block: clamp(32px, 5vw, 80px) var(--section);
+  background: var(--sky);
+}
+
+.verdict__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(32px, 5vw, 96px);
+  align-items: start;
+}
+
+.verdict__main {
+  display: grid;
+  gap: clamp(24px, 2.6vw, 40px);
+  justify-items: start;
+}
+
+.verdict-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 20px;
+  font-size: var(--fs-lead);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.verdict-badge--suspicious {
+  background: var(--ochre);
+  color: var(--on-ochre);
+}
+
+.verdict-badge--none {
+  background: var(--ink);
+  color: var(--card);
+}
+
+.verdict__title {
+  max-width: 14em;
+}
+
+.verdict__block {
+  display: grid;
+  gap: 12px;
+  max-width: 40em;
+}
+
+.flag-list {
+  display: grid;
+  gap: 10px;
+}
+
+.flag-list li {
+  position: relative;
+  padding-left: 44px;
+  font-size: var(--fs-lead);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* 96w from the optimizer (1 KB) instead of the 40 KB sprite. */
+.flag-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.1em;
+  width: 28px;
+  height: 30px;
+  background:
+    url("/_next/image?url=%2Fart%2Fflag.webp&w=96&q=75") center / contain
+    no-repeat;
+}
+
+.verdict__todo {
+  --pad: clamp(20px, 2.4vw, 32px);
+  padding: var(--pad);
+  background: var(--card);
+}
+
+/* The elder's bust stands on the card's bottom edge: under the steps on a
+   phone, at the right of them on wider screens. */
+.verdict__mood {
+  justify-self: end;
+  width: 104px;
+  margin-bottom: calc(-1 * var(--pad));
+}
+
+@media (min-width: 600px) {
+  .verdict__todo--mood {
+    position: relative;
+    padding-right: calc(var(--pad) * 2 + clamp(110px, 11vw, 150px));
+  }
+
+  .verdict__mood {
+    position: absolute;
+    right: var(--pad);
+    bottom: 0;
+    width: clamp(110px, 11vw, 150px);
+    margin: 0;
+  }
+}
+
+.letter {
+  position: sticky;
+  top: 32px;
+  display: grid;
+  gap: 14px;
+  padding-bottom: 72px;
+}
+
+.letter__sheet {
+  position: relative;
+  padding: clamp(24px, 3vw, 44px);
+  padding-right: clamp(48px, 5vw, 72px);
+  background: var(--card);
+  rotate: -1.2deg;
+}
+
+.letter__text {
+  font-size: var(--fs-body);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.threat-mark {
+  background: var(--tint-paid);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline 3px var(--ochre);
+  text-underline-offset: 4px;
+  padding-inline: 2px;
+}
+
+.letter__flag {
+  position: absolute;
+  top: -34px;
+  right: -12px;
+  width: 72px;
+  height: auto;
+  transform-origin: 8% 92%;
+}
+
+/* The lens stands in the gap left of the sheet, never over its text. */
+.letter__lens {
+  position: absolute;
+  left: calc(-1 * clamp(52px, 5vw, 80px));
+  bottom: 0;
+  width: clamp(44px, 4vw, 64px);
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  .verdict__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .letter {
+    position: relative;
+    top: 0;
+    padding-bottom: 56px;
+  }
+
+  .letter__lens {
+    left: auto;
+    right: 8px;
+    bottom: -8px;
+    width: 40px;
+  }
+}
+
+/* Receipt: the wax seal and the signed id. */
+.receipt {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 18px 22px;
+  background: var(--leaf);
+  max-width: 40em;
+}
+
+.packet .receipt {
+  background: var(--sky);
+}
+
+.receipt__seal {
+  flex: none;
+  width: 56px;
+  height: auto;
+}
+
+.receipt__body {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.receipt__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.receipt__status--bad {
+  color: var(--ochre);
+}
+
+/* What a checked call said, under its verdict. */
+.call-said {
+  padding-bottom: var(--section);
+  background: var(--sky);
+}
+
+.call-said__box {
+  display: grid;
+  gap: 12px;
+  max-width: 720px;
+  padding: clamp(20px, 3vw, 36px);
+  background: var(--card);
+}

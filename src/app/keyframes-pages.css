@@ -1,0 +1,177 @@
+/* Keyframes for the page parts: footer walker, verdict, how it works, privacy path. */
+
+/* The letter leaves the elder's hand, rising to the right, and fades. */
+@keyframes send-letter {
+  0%,
+  15% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(-8deg);
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+    transform: translate(140%, -150%) rotate(10deg);
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate(190%, -200%) rotate(14deg);
+  }
+}
+
+@keyframes wave {
+  from {
+    transform: rotate(-6deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes ripple {
+  from {
+    opacity: 0.9;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 0;
+    transform: scale(3.6);
+  }
+}
+
+/* The seal lifts off the packet and presses back down. */
+@keyframes press-seal {
+  0%,
+  55% {
+    transform: none;
+  }
+  68% {
+    transform: translateY(-55%) rotate(-10deg);
+  }
+  80% {
+    transform: translateY(4%);
+  }
+  86%,
+  100% {
+    transform: none;
+  }
+}
+
+/* Post 1 at the left edge to post 5 at 80% of the road. */
+@keyframes walk-road {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    translate: calc(80cqw - 48px) 0;
+  }
+}
+
+@keyframes walk-across {
+  0% {
+    transform: translateX(12cqw);
+    opacity: 0;
+  }
+  4%,
+  92% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(64cqw);
+    opacity: 0;
+  }
+}
+
+@keyframes walk-f1 {
+  0% {
+    opacity: 1;
+  }
+  33.33% {
+    opacity: 0;
+  }
+}
+
+@keyframes walk-f2 {
+  0% {
+    opacity: 0;
+  }
+  33.33% {
+    opacity: 1;
+  }
+  66.66% {
+    opacity: 0;
+  }
+}
+
+@keyframes walk-f3 {
+  0% {
+    opacity: 0;
+  }
+  66.66% {
+    opacity: 1;
+  }
+}
+
+@keyframes flag-wave {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: rotate(5deg) skewY(-2deg);
+  }
+}
+
+@keyframes drift-down {
+  0% {
+    transform: translate(52cqw, 8cqh) rotate(-24deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  45% {
+    transform: translate(58cqw, 40cqh) rotate(14deg);
+  }
+  80% {
+    transform: translate(62cqw, 78cqh) rotate(-10deg);
+    opacity: 1;
+  }
+  92%,
+  100% {
+    transform: translate(64cqw, 84cqh) rotate(-8deg);
+    opacity: 0;
+  }
+}
+
+/* Six-frame strips played end to end (with steps(6, jump-none)). */
+@keyframes strip-6 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-83.3333%);
+  }
+}
+
+@keyframes mood-ease {
+  0% {
+    transform: translateX(0);
+  }
+  55% {
+    transform: translateX(-33.3333%);
+  }
+  80%,
+  100% {
+    transform: translateX(-66.6667%);
+  }
+}

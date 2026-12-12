@@ -1,0 +1,272 @@
+/* Footer: the village road with an elder walking home to the watch-post,
+   an ikat cloth band, then the indigo close: a small signboard with the
+   1930 call, the link columns, and the credits as linked logo chips. */
+.site-footer {
+  background: var(--ink);
+  color: var(--card);
+}
+
+.footer-scene {
+  position: relative;
+  aspect-ratio: 3200 / 1067;
+  container-type: size;
+  overflow: hidden;
+  background: var(--leaf);
+}
+
+.shell--lost .footer-scene {
+  display: none;
+}
+
+.shell--share .footer-scene {
+  background: var(--tint-share);
+}
+
+.footer-scene__plate {
+  object-fit: cover;
+  /* Edge mask: dissolves the art into the ground. */
+  mask-image: linear-gradient(
+    /* taste-skill-ignore */
+    to bottom,
+    transparent 0,
+    #000 30%
+  );
+}
+
+.walker {
+  position: absolute;
+  left: 0;
+  bottom: 2.5cqh;
+  width: 17cqh;
+  height: 24cqh;
+  transform: translateX(28cqw);
+}
+
+.walker img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: auto;
+  height: 100%;
+}
+
+.walker img + img {
+  opacity: 0;
+}
+
+/* Through the image optimizer: 256w is enough for a 76px band on 2x and
+   is 6 KB as AVIF instead of 31 KB. */
+.ikat-band {
+  height: clamp(40px, 4.6vw, 76px);
+  background:
+    url("/_next/image?url=%2Fart%2Fikat-band.webp&w=256&q=75") left center /
+    auto 100% repeat-x;
+}
+
+.footer-body {
+  padding-top: clamp(56px, 6vw, 104px);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr));
+  gap: 40px clamp(24px, 3vw, 56px);
+}
+
+/* The name set like a small sign, as on the header. */
+.footer-sign {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  justify-items: start;
+  max-width: 32em;
+}
+
+.footer-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-mark__logo {
+  width: 40px;
+  height: auto;
+  padding: 4px;
+  border-radius: 2px;
+  background: var(--card);
+}
+
+.footer-mark .wordmark {
+  font-size: clamp(2.25rem, 1.6rem + 2vw, 3.5rem);
+  line-height: 1;
+}
+
+.footer-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 64px;
+  padding: 8px 20px 8px 8px;
+  border-radius: 2px;
+  background: var(--ochre);
+  color: var(--on-ochre);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-call__num {
+  padding: 4px 12px;
+  background: var(--on-ochre);
+  color: var(--ochre);
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.footer-call:hover {
+  box-shadow: 4px 4px 0 var(--turmeric);
+  translate: -2px -2px;
+}
+
+.footer-title {
+  margin-bottom: 8px;
+  color: var(--turmeric);
+  font-size: var(--fs-body);
+  font-weight: 700;
+}
+
+.footer-links {
+  display: grid;
+}
+
+/* Credits: the label above one row of equal chips; sources beside them. */
+.footer-credits {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 32px clamp(24px, 3vw, 56px);
+  margin-top: clamp(40px, 5vw, 80px);
+  padding-block: clamp(24px, 3vw, 40px) clamp(32px, 4vw, 56px);
+  border-top: 2px solid rgb(251 244 226 / 0.18);
+}
+
+.built-with ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Every chip the same height, every logo the same height. */
+.logo-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 2px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    translate 160ms var(--ease),
+    box-shadow 160ms var(--ease);
+}
+
+.logo-chip__img {
+  width: auto;
+  height: 20px;
+}
+
+/* The Next.js wordmark reads taller than the marks at the same height. */
+.logo-chip__img--next {
+  height: 14px;
+}
+
+.logo-chip__img--vercel {
+  height: 16px;
+}
+
+.logo-chip__img--prune {
+  border-radius: 4px;
+}
+
+.logo-chip:hover,
+.logo-chip:focus-visible {
+  translate: -2px -2px;
+  box-shadow: 4px 4px 0 var(--turmeric);
+}
+
+.footer-sources__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.footer-sources__list .scribble {
+  font-weight: 600;
+}
+
+.patta-band {
+  height: 40px;
+  background:
+    var(--card)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40'%3E%3Crect width='60' height='5' fill='%23a8321a'/%3E%3Crect y='35' width='60' height='5' fill='%23a8321a'/%3E%3Cpath d='M30 10c6 4 7 9 0 20c-7-11-6-16 0-20z' fill='%23a8321a'/%3E%3Ccircle cx='4' cy='20' r='3.2' fill='%231e2a5a'/%3E%3Ccircle cx='56' cy='20' r='3.2' fill='%231e2a5a'/%3E%3C/svg%3E")
+    left center / 60px 40px repeat-x;
+}
+
+.footer-last {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding-block: 20px 28px;
+  font-size: var(--fs-small);
+}
+
+@media (max-width: 1000px) {
+  .footer-top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-sign,
+  .footer-credits {
+    grid-column: 1 / -1;
+  }
+
+  .footer-credits {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-chip,
+  .footer-call {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .walker {
+    animation: walk-across 52s linear infinite;
+  }
+
+  .walker img:nth-child(1) {
+    animation: walk-f1 0.96s steps(1, end) infinite;
+  }
+
+  .walker img:nth-child(2) {
+    animation: walk-f2 0.96s steps(1, end) infinite;
+  }
+
+  .walker img:nth-child(3) {
+    animation: walk-f3 0.96s steps(1, end) infinite;
+  }
+}

@@ -1,0 +1,197 @@
+/* Privacy and safety: the road a message travels, on the indigo field. */
+.trust {
+  padding-block: var(--section);
+  background: var(--ink);
+  color: var(--card);
+}
+
+.trust__head {
+  display: grid;
+  gap: 14px;
+  max-width: 900px;
+}
+
+.path {
+  position: relative;
+  container-type: inline-size;
+  margin-block: clamp(32px, 4vw, 64px) clamp(28px, 3vw, 48px);
+}
+
+/* The road: a dashed line through the five posts. */
+.path__road {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 32px);
+}
+
+.path__road::before {
+  content: "";
+  position: absolute;
+  top: 48px;
+  left: 48px;
+  right: calc(20% - 48px);
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--turmeric) 0 14px,
+    transparent 14px 24px
+  );
+}
+
+.path__stop {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+
+.path__post {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: var(--card);
+  box-shadow: 0 0 0 6px var(--ink);
+}
+
+.path__art {
+  width: auto;
+  height: 64px;
+  max-width: 72px;
+  object-fit: contain;
+}
+
+.path__num {
+  position: absolute;
+  right: -6px;
+  top: -6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--turmeric);
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.path__title {
+  margin-top: 8px;
+  font-family: var(--heading);
+  font-size: var(--fs-lead);
+  line-height: 1.25;
+  font-synthesis: none;
+}
+
+.path__stop p {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+}
+
+.path__stop .path__token {
+  justify-self: start;
+  padding: 3px 8px;
+  background: rgb(251 244 226 / 0.12);
+  box-shadow: inset 3px 0 0 var(--turmeric);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+/* A letter walks the road from post to post. */
+.path__walker {
+  position: absolute;
+  top: 34px;
+  left: 48px;
+  z-index: 1;
+  width: 44px;
+  opacity: 0;
+}
+
+.path__walker img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* What never happens, as stamped tags. */
+.path__never {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: clamp(28px, 3vw, 48px);
+}
+
+.path__never li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 16px 8px 12px;
+  border: 2px solid var(--turmeric);
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.path__never li::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background:
+    linear-gradient(45deg, transparent 45%, var(--ink) 45% 57%, transparent 57%),
+    var(--turmeric);
+}
+
+.trust--page {
+  padding-top: calc(var(--section) * 0.6);
+}
+
+.trust__rule {
+  max-width: 760px;
+  font-size: var(--fs-lead);
+}
+
+@media (max-width: 900px) {
+  .path__road {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .path__road::before {
+    top: 48px;
+    bottom: 48px;
+    left: 46px;
+    right: auto;
+    width: 4px;
+    height: auto;
+    background: repeating-linear-gradient(
+      180deg,
+      var(--turmeric) 0 14px,
+      transparent 14px 24px
+    );
+  }
+
+  .path__stop {
+    grid-template-columns: 96px minmax(0, 1fr);
+    column-gap: 18px;
+  }
+
+  .path__stop > :not(.path__post) {
+    grid-column: 2;
+  }
+
+  .path__post {
+    grid-row: 1 / span 3;
+  }
+
+  .path__title {
+    margin-top: 0;
+  }
+
+  .path__walker {
+    display: none;
+  }
+}

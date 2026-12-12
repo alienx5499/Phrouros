@@ -1,0 +1,245 @@
+/* Controls: one shape (square corners), 56px tall, 48px minimum anywhere. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 10px 28px;
+  border: 3px solid transparent;
+  border-radius: 2px;
+  font: inherit;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 160ms var(--ease),
+    box-shadow 160ms var(--ease),
+    background-color 160ms var(--ease);
+}
+
+.btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--ink); /* taste-skill-ignore: hover state only */
+}
+
+.btn:active {
+  transform: none;
+  box-shadow: none; /* taste-skill-ignore: removes the hover shadow */
+}
+
+.btn:disabled {
+  cursor: progress;
+  opacity: 0.75;
+}
+
+.btn--big {
+  min-height: 64px;
+  padding-inline: 36px;
+  font-size: var(--fs-lead);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn--primary {
+  background: var(--ochre);
+  color: var(--on-ochre);
+}
+
+.btn--primary:active {
+  background: var(--ochre-press);
+}
+
+.btn--secondary {
+  background: var(--card);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn--ink {
+  background: var(--ink);
+  color: var(--card);
+}
+
+.btn--ink:hover {
+  box-shadow: 4px 4px 0 var(--turmeric); /* taste-skill-ignore: hover state only */
+}
+
+.btn--paper {
+  background: var(--card);
+  color: var(--ink);
+}
+
+.btn--paper:hover {
+  box-shadow: 4px 4px 0 var(--turmeric); /* taste-skill-ignore: hover state only */
+}
+
+.btn--quiet {
+  min-height: 48px;
+  padding: 6px 18px;
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.label {
+  font-weight: 700;
+  font-size: var(--fs-body);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border: 3px solid var(--ink);
+  border-radius: 2px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--fs-body);
+}
+
+.textarea {
+  min-height: 150px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.input:disabled {
+  background: var(--leaf);
+  color: var(--ink-soft);
+}
+
+.check-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  cursor: pointer;
+}
+
+.check-row input {
+  width: 26px;
+  height: 26px;
+  accent-color: var(--ochre);
+}
+
+.error-box {
+  padding: 14px 18px;
+  background: var(--ochre);
+  color: var(--on-ochre);
+  font-weight: 700;
+}
+
+/* Scribble link: a solid underline at rest, a pen stroke on hover/focus. */
+.scribble {
+  position: relative;
+  justify-self: start;
+  align-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.scribble::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  height: 2px;
+  background: currentColor;
+  transition: opacity 0.2s ease;
+}
+
+.scribble__line {
+  position: absolute;
+  left: -2%;
+  bottom: 4px;
+  width: 104%;
+  height: 0.7em;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.scribble__line path {
+  fill: none;
+  stroke: var(--ochre);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+}
+
+.on-dark .scribble__line path,
+.site-footer .scribble__line path {
+  stroke: var(--turmeric);
+}
+
+.scribble:hover::after,
+.scribble:focus-visible::after,
+.scribble[aria-current="page"]::after {
+  opacity: 0;
+}
+
+.scribble:hover .scribble__line path,
+.scribble:focus-visible .scribble__line path,
+.scribble[aria-current="page"] .scribble__line path {
+  stroke-dashoffset: 0;
+  opacity: 1;
+}
+
+/* Read by screen readers, not shown. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.file-pick__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.file-pick__btn {
+  cursor: pointer;
+}
+
+.file-pick__input:focus-visible + .file-pick__btn {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 7px var(--turmeric);
+}
+
+.file-pick__name {
+  font-size: var(--fs-small);
+}

@@ -1,0 +1,233 @@
+/* Illustrated scenes: a plate at its own aspect ratio is the container, and
+   every sprite is placed in container units, so the parts stay pinned to the
+   drawing at any width. */
+.scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3200 / 1801;
+  container-type: size;
+  overflow: hidden;
+}
+
+.scene > span {
+  position: absolute;
+  display: block;
+}
+
+.scene > span img {
+  width: 100%;
+  height: auto;
+}
+
+.scene__plate {
+  object-fit: cover;
+}
+
+/* Home hero plate as <picture>: on phones the img is the cropped file laid
+   over exactly the part of the stage it was cut from (x 39% to 96%). */
+.scene__plate--phone {
+  position: absolute;
+  top: 0;
+  left: 39%;
+  width: 57%;
+  height: 100%;
+}
+
+@media (min-width: 900px) {
+  .scene__plate--phone {
+    left: 0;
+    width: 100%;
+  }
+}
+
+/* The art's paper meets the flat sky field with no seam. */
+.scene__plate--fade-top {
+  /* Edge mask: dissolves the art into the ground. */
+  mask-image: linear-gradient(
+    /* taste-skill-ignore */
+    to bottom,
+    transparent 0,
+    #000 9%
+  );
+}
+
+/* Home hero: the art starts right under the navbar. On wide screens the motto
+   and the two actions sit on its open sky at the left; on phones, where the
+   sky is too small for them, they sit directly under the art. */
+.hero {
+  position: relative;
+  background: var(--sky);
+}
+
+.hero__copy {
+  position: relative;
+  z-index: 3;
+  padding-block: 20px 28px;
+}
+
+.hero__title {
+  max-width: min(15em, 100%);
+  font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.75rem);
+}
+
+/* One main button and a quieter link; nothing else in the hero. */
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 16px;
+}
+
+.hero__actions .btn {
+  gap: 14px;
+}
+
+.hero__paid {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  color: var(--ink);
+  font-size: var(--fs-lead);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 899px) {
+  .hero__actions .btn {
+    width: 100%;
+    padding-inline: 16px;
+    font-size: var(--fs-body);
+  }
+}
+
+/* Phone: the stage is cropped to its right side (watch-post, veranda,
+   people) and shown square, still pinned to its own coordinates. */
+.hero__art {
+  position: relative;
+  height: 100vw;
+  overflow: hidden;
+}
+
+.scene--hero {
+  position: absolute;
+  right: -8vw;
+  bottom: 0;
+  width: 177.7vw;
+}
+
+@media (min-width: 900px) {
+  .hero__copy {
+    position: absolute;
+    inset: clamp(20px, 2.8vw, 44px) 0 auto;
+    padding-block: 0;
+  }
+
+  .hero__copy > * {
+    max-width: min(560px, 46vw);
+  }
+
+  .hero__art {
+    height: auto;
+  }
+
+  .scene--hero {
+    position: relative;
+    right: auto;
+    width: 100%;
+  }
+}
+
+/* Sprite strips (ui/Sprite.tsx): the box is one frame, the strip slides
+   by whole frames. */
+.sprite {
+  display: block;
+  overflow: hidden;
+}
+
+.sprite > .sprite__strip {
+  display: block;
+  width: calc(var(--n) * 100%);
+  max-width: none;
+  height: auto;
+  transform: translateX(calc(var(--f) * -100% / var(--n)));
+}
+
+/* The lantern hangs by its ring from the hook drawn on the watch-post. */
+.lantern {
+  left: 55.85cqw;
+  top: 19.75cqh;
+  width: 3.3cqw;
+  transform-origin: 50% 0;
+}
+
+/* The flag's pole stands on the front-left railing post of the watch-post
+   (post top at 61.2cqw, 22.3cqh on hero.webp). The pole foot is 11.6% in
+   and 98.5% down its frame; only the cloth moves. */
+.catch-flag {
+  --h: 8cqh;
+  left: calc(61.2cqw - 0.116 * var(--h) * 134 / 200);
+  top: calc(22.3cqh - 0.985 * var(--h));
+  width: calc(var(--h) * 134 / 200);
+}
+
+/* People stand with their feet on the veranda line (13cqh from the bottom);
+   the feet are 1.5% above the frame's bottom edge. A soft ink ellipse under
+   the feet grounds them. */
+.figure {
+  --ground: 13cqh;
+  bottom: calc(var(--ground) - 0.015 * var(--tall));
+  width: calc(var(--tall) * var(--aspect));
+  transform-origin: 50% 100%;
+}
+
+.figure::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--fx) - var(--sw) / 2);
+  bottom: calc(0.015 * var(--tall) - 0.7cqh);
+  width: var(--sw);
+  height: 1.4cqh;
+  background: radial-gradient(
+    closest-side,
+    rgb(30 42 90 / 0.32),
+    rgb(30 42 90 / 0)
+  );
+}
+
+.figure > .sprite {
+  position: relative;
+}
+
+.figure--elder {
+  --tall: 25cqh;
+  --aspect: 190 / 398;
+  --fx: 51.7%;
+  --sw: 80%;
+  left: 73.5cqw;
+}
+
+.figure--kid {
+  --tall: 16cqh;
+  --aspect: 151 / 340;
+  --fx: 71%;
+  --sw: 70%;
+  left: 81.5cqw;
+}
+
+.flyer {
+  left: 0;
+  top: 0;
+  width: 4.6cqw;
+  opacity: 0;
+}
+
+/* Small one-object scenes (decrypt, 404). */
+.prop-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+}

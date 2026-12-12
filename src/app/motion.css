@@ -1,0 +1,126 @@
+/* Scene motion: every loop and its reduced-motion rest state. Transform and
+   opacity only; sprite strips step whole frames. */
+@media (prefers-reduced-motion: no-preference) {
+  .flyer {
+    animation: fly-a 12s ease-in-out infinite;
+  }
+
+  .flyer--b {
+    animation-name: fly-b;
+  }
+
+  .flyer--1 {
+    animation-delay: -3s;
+  }
+
+  .flyer--2 {
+    animation-delay: -6s;
+  }
+
+  .flyer--3 {
+    animation-delay: -9s;
+  }
+
+  .flyer img {
+    animation: flutter 1.7s ease-in-out infinite alternate;
+  }
+
+  .flyer--1 img {
+    animation-duration: 1.3s;
+  }
+
+  .lantern {
+    animation: sway 6s ease-in-out infinite alternate;
+  }
+
+  /* Letters reach the lantern 1.56s into every 3s beat; the lantern flare
+     and the flag ripple fire on that beat. */
+  .lantern .sprite__strip {
+    animation: lantern-beat 3s steps(1, end) infinite;
+  }
+
+  .catch-flag .sprite__strip {
+    animation: flag-ripple 3s steps(1, end) infinite;
+  }
+
+  .figure--elder {
+    animation: breathe 4.5s ease-in-out infinite alternate;
+  }
+
+  .figure--kid .sprite__strip {
+    animation: pose-kid 11s steps(1, end) infinite;
+  }
+
+  .figure--elder .sprite__strip {
+    animation: pose-elder 11s steps(1, end) infinite;
+  }
+
+  .basin--unknown .basin__float {
+    animation: bob 3.2s ease-in-out infinite alternate;
+  }
+
+  .person--rescue-kid {
+    animation: breathe 3.6s ease-in-out infinite alternate;
+  }
+
+  /* How it works: one moving part per panel. */
+  .how__part--1 {
+    animation: send-letter 5s var(--ease) infinite;
+  }
+
+  .how__part--2 {
+    animation: wave 1.8s ease-in-out infinite alternate;
+  }
+
+  .how__ripples span {
+    animation: ripple 3.6s ease-out infinite;
+  }
+
+  .how__ripples span:nth-child(2) {
+    animation-delay: 1.2s;
+  }
+
+  .how__ripples span:nth-child(3) {
+    animation-delay: 2.4s;
+  }
+
+  .how__part--4 {
+    animation: press-seal 4.5s var(--ease) infinite;
+  }
+
+  /* Family share: the packet ties when the share is made, and unties to
+     its papers once a share is unlocked and on screen. */
+  .sprite--tie .sprite__strip {
+    animation: strip-6 1.4s steps(6, jump-none) both;
+  }
+
+  .sprite--untie.is-in .sprite__strip {
+    animation: strip-6 1.4s steps(6, jump-none) 0.4s reverse both;
+  }
+
+  /* Verdict: worried, looks up, hand on the chest, once, when seen. */
+  .verdict__mood.is-in .sprite__strip {
+    animation: mood-ease 2.6s steps(1, end) 0.3s both;
+  }
+
+  /* Privacy path: a letter walks from the first post to the last. */
+  .path__walker {
+    animation: walk-road 10s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flyer,
+  .how__ripples,
+  .how__part--1,
+  .path__walker {
+    display: none;
+  }
+
+  .packet-prop,
+  .seal-prop,
+  .basin__float,
+  .basin__float img {
+    transition: none;
+  }
+}

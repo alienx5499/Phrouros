@@ -1,0 +1,130 @@
+/* 1930: a laterite field, the number at full size, and a reply card that
+   the section crops at its foot. */
+.helpline {
+  overflow: hidden;
+  padding-top: var(--section);
+  background: var(--ochre);
+  color: var(--on-ochre);
+}
+
+.helpline__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(32px, 5vw, 96px);
+  align-items: end;
+}
+
+.helpline__copy {
+  display: grid;
+  gap: 20px;
+  padding-bottom: var(--section);
+}
+
+.helpline__number {
+  font-size: clamp(6rem, 2.5rem + 11vw, 14rem);
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+}
+
+.reply-card {
+  display: grid;
+  gap: 14px;
+  padding: clamp(16px, 2vw, 28px);
+  padding-bottom: 96px;
+  margin-bottom: -56px;
+  background: var(--card);
+  color: var(--ink);
+  rotate: 2deg;
+}
+
+.reply-card__img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .helpline__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .helpline__copy {
+    padding-bottom: 0;
+  }
+
+  .reply-card {
+    rotate: 1deg;
+    width: 94%;
+    justify-self: center;
+  }
+}
+
+/* Questions: three tiles beside their heading; they turn turmeric when open. */
+.faq {
+  padding-block: calc(var(--section) * 0.7);
+  background: var(--leaf);
+}
+
+.faq__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(24px, 5vw, 96px);
+  align-items: start;
+}
+
+.faq__list {
+  display: grid;
+  gap: 10px;
+}
+
+.faq__item {
+  background: var(--card);
+}
+
+.faq__item summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 64px;
+  padding: 14px 64px 14px 22px;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  line-height: 1.35;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary::after {
+  content: "";
+  position: absolute;
+  right: 26px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid currentColor;
+  border-bottom: 3px solid currentColor;
+  transform: translateY(-70%) rotate(45deg);
+  transition: transform 200ms var(--ease);
+}
+
+.faq__item[open] summary {
+  background: var(--turmeric);
+}
+
+.faq__item[open] summary::after {
+  transform: translateY(-30%) rotate(-135deg);
+}
+
+.faq__item p {
+  padding: 16px 22px 22px;
+}
+
+@media (max-width: 900px) {
+  .faq__grid {
+    grid-template-columns: 1fr;
+  }
+}
