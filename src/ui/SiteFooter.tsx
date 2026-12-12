@@ -35,6 +35,25 @@ const BUILT_WITH = [
     use: "gemini",
   },
   {
+    name: "Gnani.ai",
+    href: "https://www.gnani.ai",
+    logo: "gnani.svg",
+    use: "gnani",
+    mark: true,
+  },
+  {
+    name: "Graphify",
+    href: "https://graphify.com",
+    logo: "graphify.svg",
+    use: "graphify",
+  },
+  {
+    name: "Vercel",
+    href: "https://vercel.com",
+    logo: "vercel.svg",
+    use: "vercel",
+  },
+  {
     name: "Next.js",
     href: "https://nextjs.org",
     logo: "nextjs.svg",
@@ -73,7 +92,8 @@ const COLUMNS = [
   {
     key: "footer.use",
     links: [
-      { href: "/#check", key: "action.check" },
+      { href: "/check", key: "action.check" },
+      { href: "/check?mode=call", key: "nav.call" },
       { href: "/paid", key: "nav.paid" },
       { href: "/decrypt", key: "nav.decrypt" },
     ],
