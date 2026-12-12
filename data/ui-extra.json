@@ -1,0 +1,770 @@
+{
+  "nav.paid": {
+    "en": "I already paid",
+    "or": "ଟଙ୍କା ପଠେଇ ଦେଲିଣି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.decrypt": {
+    "en": "Open family share",
+    "or": "ପରିବାର ଫାଇଲ ଖୋଲନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.privacy": {
+    "en": "Privacy",
+    "or": "ଗୋପନୀୟତା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "verdict.why": {
+    "en": "Why this looks suspicious",
+    "or": "ଏହା କାହିଁକି ସନ୍ଦେହଜନକ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "verdict.whatToDo": {
+    "en": "What to do now",
+    "or": "ଏବେ କ'ଣ କରିବେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "verdict.ruleStep1": {
+    "en": "Do not reply, click any link, or share an OTP or PIN.",
+    "or": "ଉତ୍ତର ଦିଅନ୍ତୁ ନାହିଁ, ଲିଙ୍କରେ କ୍ଲିକ କରନ୍ତୁ ନାହିଁ, ବା OTP/PIN ଦିଅନ୍ତୁ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "verdict.ruleStep2": {
+    "en": "Call your bank or family on a number you already know to check.",
+    "or": "ଆପଣଙ୍କ ପାଖରେ ଥିବା ଜଣାଶୁଣା ନମ୍ବରରେ ବ୍ୟାଙ୍କ ବା ପରିବାରକୁ ଫୋନ କରି ଯାଞ୍ଚ କରନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "receipt.label": {
+    "en": "Prune receipt",
+    "or": "Prune ରସିଦ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "receipt.verified": {
+    "en": "signature verified",
+    "or": "ଦସ୍ତଖତ ଯାଞ୍ଚ ସଫଳ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "receipt.notVerified": {
+    "en": "not verified",
+    "or": "ଯାଞ୍ଚ ହୋଇନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "receipt.verifyLink": {
+    "en": "Verify at withprune.com",
+    "or": "withprune.com ରେ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.title": {
+    "en": "Golden-hour rescue",
+    "or": "ତୁରନ୍ତ ଉଦ୍ଧାର ସହାୟତା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.call1930": {
+    "en": "Call 1930 now",
+    "or": "ଏବେ 1930କୁ ଫୋନ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.bankLabel": {
+    "en": "Bank or wallet name",
+    "or": "ବ୍ୟାଙ୍କ ବା ୱାଲେଟ ନାମ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.messageLabel": {
+    "en": "Scam message (optional)",
+    "or": "ଠକେଇ ମେସେଜ୍ (ଇଚ୍ଛାଧୀନ)",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.stepsTitle": {
+    "en": "Steps in order",
+    "or": "କ୍ରମ ଅନୁସାରେ ପଦକ୍ଷେପ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.maskPanelTitle": {
+    "en": "What stayed on your phone vs what Prune shielded",
+    "or": "ଆପଣଙ୍କ ଫୋନରେ କ'ଣ ଲୁଚାଗଲା ଏବଂ Prune କ'ଣ ସୁରକ୍ଷିତ କଲା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.rawCol": {
+    "en": "Original on your phone",
+    "or": "ଆପଣଙ୍କ ଫୋନରେ ମୂଳ ତଥ୍ୟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.maskedCol": {
+    "en": "Masked for sharing",
+    "or": "ପଠାଇବା ପାଇଁ ଲୁଚାଯାଇଥିବା ତଥ୍ୟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.maskedByDevice": {
+    "en": "masked on your phone",
+    "or": "ଆପଣଙ୍କ ଫୋନରେ ଲୁଚାଗଲା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.maskedByPrune": {
+    "en": "masked by Prune shield",
+    "or": "Prune shield ଦ୍ୱାରା ଲୁଚାଗଲା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "packet.fingerprint": {
+    "en": "SHA-256 tamper-evident fingerprint",
+    "or": "SHA-256 ସୁରକ୍ଷା ଚିହ୍ନ (fingerprint)",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.title": {
+    "en": "Encrypted family share",
+    "or": "ପରିବାର ପାଇଁ ଏନକ୍ରିପ୍ଟ ସେୟାର",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.hint": {
+    "en": "Locked in your browser with AES-256-GCM. The 6-word key and encrypted packet never touch our server.",
+    "or": "ଆପଣଙ୍କ ବ୍ରାଉଜରରେ AES-256-GCM ଦ୍ୱାରା ତାଲା ପଡ଼ିଛି। 6ଟି ଶବ୍ଦ ଓ ତଥ୍ୟ ଆମ ସର୍ଭରକୁ ଯାଏ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.generate": {
+    "en": "Create encrypted family share",
+    "or": "ଏନକ୍ରିପ୍ଟ ପରିବାର ସେୟାର ତିଆରି କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.wordsLabel": {
+    "en": "6-word secret key (read over phone to family)",
+    "or": "6ଟି ଗୋପନ ଶବ୍ଦ (ପରିବାରକୁ ଫୋନରେ କୁହନ୍ତୁ)",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.copyLink": {
+    "en": "Copy encrypted link",
+    "or": "ଏନକ୍ରିପ୍ଟ ଲିଙ୍କ କପି କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.downloadFile": {
+    "en": "Download encrypted file",
+    "or": "ଏନକ୍ରିପ୍ଟ ଫାଇଲ ଡାଉନଲୋଡ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.title": {
+    "en": "Open a family share",
+    "or": "ପରିବାର ସେୟାର ଖୋଲନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.intro": {
+    "en": "Enter the 6 words your family member read to you. Everything unlocks inside your browser.",
+    "or": "ପରିବାର ଲୋକ କହିଥିବା 6ଟି ଶବ୍ଦ ଏଠାରେ ଲେଖନ୍ତୁ। ସବୁକିଛି ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ଖୋଲିବ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.wordsLabel": {
+    "en": "6-word key",
+    "or": "6ଟି ଶବ୍ଦ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.fileLabel": {
+    "en": "Or choose an encrypted .phrouros.json file",
+    "or": "କିମ୍ବା .phrouros.json ଫାଇଲ ବାଛନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.submit": {
+    "en": "Unlock packet",
+    "or": "ତଥ୍ୟ ଖୋଲନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.error": {
+    "en": "Could not unlock. Check the 6 words or the encrypted file.",
+    "or": "ଖୋଲି ପାରିଲା ନାହିଁ। 6ଟି ଶବ୍ଦ ବା ଫାଇଲ ଯାଞ୍ଚ କରନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "flag.asks_money_to_verify": {
+    "en": "Asks you to send money to verify or clear a case",
+    "or": "ଯାଞ୍ଚ ବା ମାମଲା ବନ୍ଦ କରିବା ପାଇଁ ଟଙ୍କା ମାଗୁଛି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "privacy.title": {
+    "en": "Privacy and safety",
+    "or": "ଗୋପନୀୟତା ଓ ସୁରକ୍ଷା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "notFound.title": {
+    "en": "Page not found",
+    "or": "ପୃଷ୍ଠା ମିଳିଲା ନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "notFound.body": {
+    "en": "This link does not exist. You can go back to check a message or start a 1930 rescue.",
+    "or": "ଏହି ଲିଙ୍କ ନାହିଁ। ଫେରି ଯାଇ ଏକ ମେସେଜ୍ ଯାଞ୍ଚ କରନ୍ତୁ, ବା 1930 ଉଦ୍ଧାର ଆରମ୍ଭ କରନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "notFound.home": {
+    "en": "Go to home",
+    "or": "ମୂଳ ପୃଷ୍ଠାକୁ ଯାଆନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.skip": {
+    "en": "Skip to content",
+    "or": "ମୁଖ୍ୟ ଅଂଶକୁ ଯାଆନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "home.scamsTitle": {
+    "en": "Scams it knows",
+    "or": "ଏହା ଚିହ୍ନୁଥିବା ଠକେଇ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "home.scamsMore": {
+    "en": "It also knows",
+    "or": "ଏହା ଆହୁରି ଚିହ୍ନେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "home.faqTitle": {
+    "en": "Questions people ask",
+    "or": "ଲୋକେ ପଚାରୁଥିବା ପ୍ରଶ୍ନ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "faq.safe.q": {
+    "en": "Can Phrouros tell me a message is safe?",
+    "or": "Phrouros କ'ଣ କହିପାରିବ ଯେ ମେସେଜ୍ ସୁରକ୍ଷିତ?",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "faq.file.q": {
+    "en": "Does Phrouros file the police complaint?",
+    "or": "Phrouros କ'ଣ ପୋଲିସ ଅଭିଯୋଗ ଦାଖଲ କରେ?",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "faq.odia.q": {
+    "en": "Who checks the Odia text?",
+    "or": "ଓଡ଼ିଆ ଲେଖା କିଏ ଯାଞ୍ଚ କରେ?",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use": {
+    "en": "Use it",
+    "or": "ବ୍ୟବହାର କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.learn": {
+    "en": "Learn",
+    "or": "ଜାଣନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.help": {
+    "en": "Get help",
+    "or": "ସାହାଯ୍ୟ ପାଆନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.builtWith": {
+    "en": "Built with",
+    "or": "ଯେଉଁଥିରେ ତିଆରି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.sources": {
+    "en": "Where the scam patterns come from",
+    "or": "ଠକେଇ ଲକ୍ଷଣର ଉତ୍ସ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.home": {
+    "en": "Phrouros home",
+    "or": "Phrouros ମୂଳ ପୃଷ୍ଠା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.main": {
+    "en": "Main navigation",
+    "or": "ମୁଖ୍ୟ ମେନୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "faq.odia.a": {
+    "en": "Every Odia line is marked for review by a native Odia writer before it ships. Until then the site says so at the foot of each page.",
+    "or": "ପ୍ରତ୍ୟେକ ଓଡ଼ିଆ ଧାଡ଼ି ଜଣେ ଓଡ଼ିଆ ଲେଖକଙ୍କ ଯାଞ୍ଚ ପାଇଁ ଚିହ୍ନିତ। ସେ ପର୍ଯ୍ୟନ୍ତ ପ୍ରତି ପୃଷ୍ଠାର ତଳେ ଏହା ଲେଖାଥାଏ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.prune": {
+    "en": "Model gateway, PII shield and signed receipts",
+    "or": "ମଡେଲ ଗେଟୱେ, PII shield ଓ ଦସ୍ତଖତ ଥିବା ରସିଦ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.gemini": {
+    "en": "Reads unclear messages, masked first",
+    "or": "ଅସ୍ପଷ୍ଟ ମେସେଜ୍ ପଢ଼େ, ଆଗରୁ ଲୁଚାଇ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.gnani": {
+    "en": "Speech to text for the call recording check",
+    "or": "କଲ ରେକର୍ଡିଂ ଯାଞ୍ଚ ପାଇଁ ସ୍ପିଚ ଟୁ ଟେକ୍ସଟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.graphify": {
+    "en": "Maps the code into a knowledge graph",
+    "or": "କୋଡକୁ ନଲେଜ ଗ୍ରାଫରେ ମାପେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.vercel": {
+    "en": "Hosting",
+    "or": "ହୋଷ୍ଟିଂ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.next": {
+    "en": "The web app",
+    "or": "ୱେବ ଆପ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.react": {
+    "en": "The screens",
+    "or": "ସ୍କ୍ରିନ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.ts": {
+    "en": "Typed code",
+    "or": "ଟାଇପ ଥିବା କୋଡ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.bun": {
+    "en": "Runtime and scripts",
+    "or": "ରନଟାଇମ ଓ ସ୍କ୍ରିପ୍ଟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.vitest": {
+    "en": "Unit tests",
+    "or": "ୟୁନିଟ ଟେଷ୍ଟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.biome": {
+    "en": "Lint and format",
+    "or": "ଲିଣ୍ଟ ଓ ଫର୍ମାଟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "footer.use.noto": {
+    "en": "Odia and Latin type",
+    "or": "ଓଡ଼ିଆ ଓ ଲାଟିନ ଅକ୍ଷର",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "picker.banks": {
+    "en": "Banks",
+    "or": "ବ୍ୟାଙ୍କ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "picker.apps": {
+    "en": "Payment apps",
+    "or": "ପେମେଣ୍ଟ ଆପ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "picker.other": {
+    "en": "Other: keep what I typed",
+    "or": "ଅନ୍ୟ: ମୁଁ ଲେଖିଥିବା ନାମ ରଖନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "picker.hint": {
+    "en": "Type to search, or pick from the list.",
+    "or": "ଖୋଜିବାକୁ ଲେଖନ୍ତୁ, ବା ତାଲିକାରୁ ବାଛନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.utr.upi": {
+    "en": "A UPI or IMPS reference has exactly 12 digits, with no spaces or letters.",
+    "or": "UPI ବା IMPS ରେଫରେନ୍ସରେ ଠିକ 12ଟି ଅଙ୍କ ଥାଏ, ମଝିରେ ସ୍ପେସ ବା ଅକ୍ଷର ନଥାଏ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.utr.neft": {
+    "en": "An NEFT UTR has 16 letters or digits, with no spaces or symbols.",
+    "or": "NEFT UTRରେ 16ଟି ଅକ୍ଷର ବା ଅଙ୍କ ଥାଏ, ସ୍ପେସ ବା ଚିହ୍ନ ନଥାଏ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.utr.rtgs": {
+    "en": "An RTGS UTR has 22 letters or digits, with no spaces or symbols.",
+    "or": "RTGS UTRରେ 22ଟି ଅକ୍ଷର ବା ଅଙ୍କ ଥାଏ, ସ୍ପେସ ବା ଚିହ୍ନ ନଥାଏ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.utr.other": {
+    "en": "Use letters and digits only, 6 to 30 of them, with no spaces or symbols.",
+    "or": "କେବଳ ଅକ୍ଷର ଓ ଅଙ୍କ, 6 ରୁ 30ଟି, ସ୍ପେସ ବା ଚିହ୍ନ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.amount": {
+    "en": "Write the amount in rupees with digits only, for example 25,000.",
+    "or": "ଟଙ୍କା ପରିମାଣ କେବଳ ଅଙ୍କରେ ଲେଖନ୍ତୁ, ଯେପରି 25,000।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.contact": {
+    "en": "Write a 10 digit mobile number, a 9 to 18 digit account number, or a UPI ID like name@bank.",
+    "or": "10 ଅଙ୍କର ମୋବାଇଲ ନମ୍ବର, 9 ରୁ 18 ଅଙ୍କର ଖାତା ନମ୍ବର, ବା name@bank ପରି UPI ID ଲେଖନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "input.fix": {
+    "en": "Please fix the marked boxes, then try again.",
+    "or": "ଚିହ୍ନିତ ଘରଗୁଡ଼ିକ ଠିକ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "rescue.timeUnknownShort": {
+    "en": "Time not given",
+    "or": "ସମୟ ଦିଆଯାଇନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "rescue.hourBarEnd": {
+    "en": "1 hour",
+    "or": "1 ଘଣ୍ଟା",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "rescue.timerHint": {
+    "en": "Add the time you paid in the form to start the clock.",
+    "or": "ଘଣ୍ଟା ଚାଲୁ କରିବାକୁ ଫର୍ମରେ ଟଙ୍କା ଦେବା ସମୟ ଲେଖନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.shieldUnavailable": {
+    "en": "Prune's shield did not answer in time, so only the masking on your phone was used. Nothing was stored.",
+    "or": "Prune shield ସମୟରେ ଉତ୍ତର ଦେଲା ନାହିଁ, ତେଣୁ କେବଳ ଆପଣଙ୍କ ଫୋନରେ ଲୁଚାଯାଇଛି। କିଛି ସେଭ ହୋଇନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.lead": {
+    "en": "Pick one to see a real message of that kind, the words that give it away, what the scammer wants, and what to do.",
+    "or": "ଗୋଟିଏ ବାଛନ୍ତୁ: ସେହି ପ୍ରକାରର ଏକ ପ୍ରକୃତ ମେସେଜ୍, ଧରାପଡ଼ୁଥିବା ଶବ୍ଦ, ଠକ କ'ଣ ଚାହେଁ, ଆଉ କ'ଣ କରିବେ ଦେଖନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.example": {
+    "en": "A real message of this kind, with the words Phrouros flags marked",
+    "or": "ଏହି ପ୍ରକାରର ଏକ ପ୍ରକୃତ ମେସେଜ୍, Phrouros ଧରୁଥିବା ଶବ୍ଦ ଚିହ୍ନିତ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.words": {
+    "en": "Words that give it away",
+    "or": "ଧରାପଡ଼ୁଥିବା ଶବ୍ଦ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.asks": {
+    "en": "What they ask for",
+    "or": "ସେମାନେ କ'ଣ ମାଗନ୍ତି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.warns": {
+    "en": "Other warning signs",
+    "or": "ଅନ୍ୟ ବିପଦ ସଙ୍କେତ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.do": {
+    "en": "What to do",
+    "or": "କ'ଣ କରିବେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.source": {
+    "en": "Source:",
+    "or": "ଉତ୍ସ:",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.title": {
+    "en": "The path of a message",
+    "or": "ଏକ ମେସେଜର ବାଟ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.lead": {
+    "en": "A message passes five posts. Each has a guard; this is what each one does.",
+    "or": "ଏକ ମେସେଜ୍ ପାଞ୍ଚଟି ଅଟକ ଦେଇ ଯାଏ। ପ୍ରତି ଅଟକରେ ଜଣେ ପହରାଦାର; କିଏ କ'ଣ କରେ ଦେଖନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.more": {
+    "en": "Read the full privacy page",
+    "or": "ପୂରା ଗୋପନୀୟତା ପୃଷ୍ଠା ପଢ଼ନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.phone.t": {
+    "en": "Your phone",
+    "or": "ଆପଣଙ୍କ ଫୋନ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.phone.b": {
+    "en": "Account, UTR and card numbers (10 to 18 digits) are hidden here, before the complaint details leave.",
+    "or": "ଖାତା, UTR ଓ କାର୍ଡ ନମ୍ବର (10 ରୁ 18 ଅଙ୍କ) ଏଠାରେ ହିଁ ଲୁଚାଯାଏ, ଅଭିଯୋଗ ବିବରଣୀ ବାହାରକୁ ଯିବା ଆଗରୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.server.t": {
+    "en": "Phrouros server",
+    "or": "Phrouros ସର୍ଭର",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.server.b": {
+    "en": "Checks the words against 8 known scam patterns. Nothing you type or paste is stored.",
+    "or": "8ଟି ଜଣାଶୁଣା ଠକେଇ ଲକ୍ଷଣ ସହ ଶବ୍ଦ ମିଳାଏ। ଆପଣ ଲେଖିଥିବା ବା ପେଷ୍ଟ କରିଥିବା କିଛି ସେଭ ହୁଏ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.prune.t": {
+    "en": "Prune shield",
+    "or": "Prune shield",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.prune.b": {
+    "en": "Masks phone numbers and emails before any model sees them, and signs a receipt for every answer.",
+    "or": "କୌଣସି ମଡେଲ ଦେଖିବା ଆଗରୁ ଫୋନ ନମ୍ବର ଓ ଇମେଲ ଲୁଚାଏ, ଆଉ ପ୍ରତି ଉତ୍ତର ପାଇଁ ଦସ୍ତଖତ ଥିବା ରସିଦ ଦିଏ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.model.t": {
+    "en": "Gemini model",
+    "or": "Gemini ମଡେଲ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.model.b": {
+    "en": "Reads only the masked text, and only when the word check is unsure.",
+    "or": "କେବଳ ଲୁଚାଯାଇଥିବା ଲେଖା ପଢ଼େ, ଆଉ କେବଳ ଶବ୍ଦ ଯାଞ୍ଚ ନିଶ୍ଚିତ ନଥିଲେ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.home.t": {
+    "en": "Back to you",
+    "or": "ପୁଣି ଆପଣଙ୍କ ପାଖକୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.home.b": {
+    "en": "The answer stays on your screen. A family share is locked in your browser; its key never reaches the server.",
+    "or": "ଉତ୍ତର ଆପଣଙ୍କ ସ୍କ୍ରିନରେ ରହେ। ପରିବାର ସେୟାର ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ତାଲା ପଡ଼େ; ଚାବି କେବେ ସର୍ଭରକୁ ଯାଏ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.never.stored": {
+    "en": "Not stored on a server",
+    "or": "ସର୍ଭରରେ ସେଭ ହୁଏ ନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.never.analytics": {
+    "en": "No analytics",
+    "or": "କୌଣସି ଆନାଲିଟିକ୍ସ ନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.never.cookies": {
+    "en": "No tracking cookies",
+    "or": "ଟ୍ରାକିଂ କୁକି ନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "path.never.keys": {
+    "en": "No API keys in the browser",
+    "or": "ବ୍ରାଉଜରରେ API key ନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.1.t": {
+    "en": "Paste the message",
+    "or": "ମେସେଜ୍ ପେଷ୍ଟ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.1.b": {
+    "en": "Type or paste what the message or the caller said, in Odia, English or both.",
+    "or": "ମେସେଜ୍ ବା ଫୋନ କଲରେ କ'ଣ କହିଲା, ଓଡ଼ିଆ, ଇଂରାଜୀ ବା ଦୁଇଟିରେ ଲେଖନ୍ତୁ ବା ପେଷ୍ଟ କରନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.2.t": {
+    "en": "See the warning signs",
+    "or": "ବିପଦ ସଙ୍କେତ ଦେଖନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.2.b": {
+    "en": "Phrouros marks the words that match one of 8 known scam patterns. It never says a message is safe.",
+    "or": "Phrouros 8ଟି ଜଣାଶୁଣା ଠକେଇ ଲକ୍ଷଣ ସହ ମେଳ ଖାଉଥିବା ଶବ୍ଦ ଚିହ୍ନିତ କରେ। ଏହା କେବେ କହେ ନାହିଁ ଯେ ମେସେଜ୍ ସୁରକ୍ଷିତ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.3.t": {
+    "en": "Already paid? Use the first hour",
+    "or": "ଟଙ୍କା ଗଲା? ପ୍ରଥମ ଘଣ୍ଟାକୁ କାମରେ ଲଗାନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.3.b": {
+    "en": "Call 1930, then follow the steps while the clock runs.",
+    "or": "1930କୁ ଫୋନ କରନ୍ତୁ, ତା'ପରେ ଘଣ୍ଟା ଚାଲୁଥିବା ବେଳେ ପଦକ୍ଷେପ ମାନନ୍ତୁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.4.t": {
+    "en": "Get the complaint ready",
+    "or": "ଅଭିଯୋଗ ପ୍ରସ୍ତୁତ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "how.4.b": {
+    "en": "A masked summary to paste into cybercrime.gov.in, and a locked copy for family.",
+    "or": "cybercrime.gov.in ରେ ପେଷ୍ଟ କରିବାକୁ ଲୁଚାଯାଇଥିବା ସାରାଂଶ, ଆଉ ପରିବାର ପାଇଁ ତାଲା ପଡ଼ିଥିବା କପି।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.trio.1": {
+    "en": "Read the six words over the phone",
+    "or": "6ଟି ଶବ୍ଦ ଫୋନରେ ପଢ଼ି ଶୁଣାନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.trio.2": {
+    "en": "Family types them in here",
+    "or": "ପରିବାର ଏଠାରେ ଲେଖନ୍ତି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "share.trio.3": {
+    "en": "The details open in their browser",
+    "or": "ତାଙ୍କ ବ୍ରାଉଜରରେ ବିବରଣୀ ଖୋଲେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "rescue.stageNow": {
+    "en": "Inside the first hour: money is easiest to stop now.",
+    "or": "ପ୍ରଥମ ଘଣ୍ଟା ଭିତରେ: ଏବେ ଟଙ୍କା ଅଟକାଇବା ସବୁଠୁ ସହଜ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.choose": {
+    "en": "Choose file",
+    "or": "ଫାଇଲ ବାଛନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "decrypt.noFile": {
+    "en": "No file chosen",
+    "or": "କୌଣସି ଫାଇଲ ବଛାଯାଇନାହିଁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "check.pendingNote": {
+    "en": "Checking your message. This takes a few seconds.",
+    "or": "ଆପଣଙ୍କ ମେସେଜ୍ ଯାଞ୍ଚ ହେଉଛି। କିଛି ସେକେଣ୍ଡ ଲାଗିବ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "paid.whenHint": {
+    "en": "Use the time on your payment message. It cannot be later than now.",
+    "or": "ଆପଣଙ୍କ ପେମେଣ୍ଟ ମେସେଜ୍‌ର ସମୟ ଦିଅନ୍ତୁ। ଏବେଠାରୁ ପରର ସମୟ ଦେଇ ହେବ ନାହିଁ।",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "rescue.since": {
+    "en": "Paid at {t}",
+    "or": "{t} ବେଳେ ଦେଇଥିଲେ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "scams.hidden": {
+    "en": "hidden",
+    "or": "ଲୁଚାଯାଇଛି",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "nav.call": {
+    "en": "Check a call",
+    "or": "ଏକ କଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "check.title": {
+    "en": "Check a message or call",
+    "or": "ଏକ ମେସେଜ୍ ବା କଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "check.tabMessage": {
+    "en": "Message",
+    "or": "ମେସେଜ୍",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "check.tabCall": {
+    "en": "Call",
+    "or": "କଲ୍",
+    "reviewed": false,
+    "status": "needs-native-review"
+  },
+  "home.primary": {
+    "en": "Check a message or call",
+    "or": "ଏକ ମେସେଜ୍ ବା କଲ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "reviewed": false,
+    "status": "needs-native-review"
+  }
+}
