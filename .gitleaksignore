@@ -1,0 +1,2 @@
+# Prune's Ed25519 PUBLIC key, pinned to verify receipt signatures (not a secret).
+0d6b292d6f7def143cd4cf4d66117c76e4e669f9:src/adapters/receiptVerify.ts:generic-api-key:4
