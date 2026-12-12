@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```json\n{\n  \"pattern\": \"digital_arrest\",\n  \"flags\": [\n    \"claims_police_or_agency\",\n    \"stay_on_video_call\",\n    \"demands_secrecy\"\n  ],\n  \"explanation_en\": \"The message impersonates telecom and police authorities, demanding isolation on a video call under a fake national security claim.\",\n  \"explanation_or\": \"ଏହି ବାର୍ତ୍ତା ଟେଲିକମ୍ ଏବଂ ପୋଲିସ୍ ଅଧିକାରୀଙ୍କ ନାମ ନେଇ ଭିଡିଓ କଲରେ ଏକାନ୍ତରେ ରହିବାକୁ ବାଧ୍ୟ କରୁଛି।\"\n}\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "modelVersion": "gemini-3.5-flash-lite",
+  "prune_metadata": {
+    "cache_hit": false,
+    "cache_type": "miss",
+    "provider": "gemini",
+    "original_model": "gemini-3.5-flash-lite",
+    "pii_mode": "redact",
+    "pii_entities_redacted": 0,
+    "vault_guard": {
+      "redacted": [],
+      "actions": [],
+      "entities": 0,
+      "mode": "redact"
+    },
+    "receipt_fields_version": "v2",
+    "receipt_request_id": "c1e00597-b369-43df-b299-f4b197cf2e9b",
+    "receipt_signing_key_id": "d4c5e8e9",
+    "receipt_signed_at": "2026-12-08T15:20:22.858019+00:00",
+    "receipt_signature": "sanitised-signature-for-offline-test"
+  }
+}
